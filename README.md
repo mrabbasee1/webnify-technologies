@@ -36,7 +36,7 @@ Testimonials · Contact · "Request a quote" modal.
   scrolls in; cards, stats, steps, reviews, form fields and footer columns
   stagger in; the About photo opens with a clip-path reveal; the process line
   draws itself; desktop adds parallax depth, a hero that drifts away on scroll
-  and magnetic buttons; a thin violet reading-progress bar sits on top.
+  and magnetic buttons; a thin cyan reading-progress bar sits on top.
   Respects `prefers-reduced-motion` (no GSAP is even downloaded then) and falls
   back to the original CSS reveals if the scripts cannot load.
 - Count-up stats, sticky header, connected-dots canvas network in the hero
@@ -48,9 +48,9 @@ Testimonials · Contact · "Request a quote" modal.
   for phones, portfolio captures loaded only when the Work section is near,
   GSAP fetched after the page has loaded, canvases and marquees pause off
   screen, smooth scrolling (Lenis) only on mouse/trackpad devices
-- Brand: Deep Navy `#0B2D5B`, Royal Violet `#8B74FF` (CSS `--accent`; darker
-  `--accent2` `#6648F2`, light text on navy `--accent-hi` `#A995FF`, text on
-  white `--accent-ink` `#5B3FE0`, buttons `--grad`), Light Gray `#F5F7FA`,
+- Brand: Deep Navy `#0B2D5B`, Electric Cyan `#22D3EE` (CSS `--accent`; darker
+  `--accent2` `#06B6D4`, light text on navy `--accent-hi` `#67E8F9`, text on
+  white `--accent-ink` `#0E7490`, buttons `--grad` with navy text), Light Gray `#F5F7FA`,
   Sora headings, Poppins body. The WhatsApp widget keeps WhatsApp's own green.
 
 ## Deploy
