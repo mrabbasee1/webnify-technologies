@@ -1,0 +1,32 @@
+# Jekyll config. GitHub Pages builds the site from this on every push to main.
+title: Webnify Technologies
+url: https://www.webnifytechnologies.com
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  projects:
+    output: false
+  blog:
+    output: true
+
+defaults:
+  - scope:
+      path: "_blog/en"
+    values:
+      layout: post
+      lang: en
+      permalink: /blog/:name/
+  - scope:
+      path: "_blog/hu"
+    values:
+      layout: post
+      lang: hu
+      permalink: /hu/blog/:name/
+
+exclude:
+  - README.md
+  - .htaccess
+  - node_modules

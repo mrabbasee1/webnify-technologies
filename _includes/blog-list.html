@@ -1,0 +1,30 @@
+{%- assign lang = page.lang -%}{%- assign t = site.data.i18n[lang] -%}
+{%- assign posts = site.blog | where: "lang", lang | where_exp: "p", "p.unlisted != true" | sort: "date" | reverse -%}
+{%- assign cat_str = "" -%}
+{%- for p in posts -%}{%- for c in p.categories -%}{%- assign cat_str = cat_str | append: c | append: "||" -%}{%- endfor -%}{%- endfor -%}
+{%- assign cats = cat_str | split: "||" | uniq | sort -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ t.blog }}</span>
+  <h1>{{ t.blog_title }}</h1>
+  <p>{{ t.blog_intro }}</p>
+</div></section>
+<section class="blist"><div class="wrap">
+{% if posts.size > 0 %}
+  {% if cats.size > 0 %}<div class="bfilter" id="bfilter" role="group" aria-label="{{ t.blog }}"><button type="button" class="fchip active" data-f="">{{ t.all }}</button>{% for c in cats %}<button type="button" class="fchip" data-f="{{ c | slugify }}">{{ c | escape }}</button>{% endfor %}</div>{% endif %}
+  <p class="bnote" id="bnote" hidden></p>
+  <div class="pgrid" id="pgrid">
+  {% for p in posts %}{% include post-card.html post=p lang=lang read=t.read %}{% endfor %}
+  </div>
+  <p class="bempty" id="bempty" hidden>{{ t.no_match }}</p>
+<script>
+(function(){var g=document.getElementById('pgrid'),cards=[].slice.call(g.children),chips=[].slice.call(document.querySelectorAll('.fchip')),note=document.getElementById('bnote'),empty=document.getElementById('bempty');
+function apply(kind,val){var n=0;cards.forEach(function(c){var ok=!val||(c.getAttribute(kind==='tag'?'data-tags':'data-cats').indexOf('|'+val+'|')>-1);c.hidden=!ok;if(ok)n++});empty.hidden=n>0;
+chips.forEach(function(b){b.classList.toggle('active',kind!=='tag'&&b.getAttribute('data-f')===(val||''))});
+if(kind==='tag'&&val){note.hidden=false;note.textContent='#'+val}else{note.hidden=true}}
+chips.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-f');apply('category',v);try{history.replaceState(null,'',v?'?category='+encodeURIComponent(v):location.pathname)}catch(e){}})});
+var q=new URLSearchParams(location.search);if(q.get('tag'))apply('tag',q.get('tag'));else if(q.get('category'))apply('category',q.get('category'));})();
+</script>
+{% else %}
+  <p class="bempty">{{ t.empty }}</p>
+{% endif %}
+</div></section>

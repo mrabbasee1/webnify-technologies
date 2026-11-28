@@ -1,0 +1,94 @@
+# Webnify admin panel (Sveltia CMS). Open /admin/ on the live site.
+# Only GitHub users with write access to the repository can sign in.
+backend:
+  name: github
+  repo: mrabbasee1/webnify-technologies
+  branch: main
+  commit_messages:
+    create: "Panel: add {{collection}} “{{slug}}”"
+    update: "Panel: update {{collection}} “{{slug}}”"
+    delete: "Panel: delete {{collection}} “{{slug}}”"
+    uploadMedia: "Panel: upload “{{path}}”"
+    deleteMedia: "Panel: delete “{{path}}”"
+
+site_url: https://www.webnifytechnologies.com
+display_url: https://www.webnifytechnologies.com
+logo_url: /assets/img/site-icon.svg
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+# Uploaded photos are converted to WebP and resized in the browser to keep the site fast.
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 12000
+
+i18n:
+  structure: multiple_folders
+  locales: [en, hu]
+  default_locale: en
+  initial_locales: [en]
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: projects
+    label: Projects
+    label_singular: Project
+    description: Websites shown in the "Live websites we have built" section on the homepage (English and Hungarian).
+    folder: _projects
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}} ({{platform}})"
+    sortable_fields: [order, title, platform]
+    fields:
+      - { name: title, label: Project name, widget: string }
+      - name: platform
+        label: Platform
+        widget: select
+        options: [Shopify, Shopify B2B, Shopify Plus, WordPress, WooCommerce, Webflow, Wix, Squarespace, Next.js, React, Custom Website, Landing Page, SEO]
+        default: Shopify
+      - { name: url, label: Live website link, widget: string, required: false, hint: "Full link, for example https://example.com" }
+      - { name: image, label: Full-page screenshot, widget: image, hint: "A long, full-page screenshot of the site works best (about 1200px wide)." }
+      - { name: description_en, label: Short description (English), widget: string }
+      - { name: description_hu, label: Short description (Hungarian), widget: string, required: false, hint: "If left empty, the English text is shown on the Hungarian page." }
+      - { name: order, label: Order, widget: number, value_type: int, default: 100, hint: "Lower numbers come first." }
+      - { name: published, label: Show on website, widget: boolean, default: true }
+
+  - name: blog
+    label: Blog
+    label_singular: Blog post
+    description: Blog articles. Write in English, and add the Hungarian version from the language switch in the editor.
+    folder: _blog
+    extension: md
+    format: frontmatter
+    create: true
+    i18n: true
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: description, label: Short summary (also the Google description), widget: text, i18n: true, hint: "1 to 2 sentences, about 150 characters." }
+      - { name: date, label: Publish date, widget: datetime, i18n: duplicate }
+      - { name: author, label: Author, widget: string, default: Webnify Technologies, i18n: duplicate }
+      - { name: image, label: Cover image, widget: image, required: false, i18n: duplicate, hint: "Wide image, 16:9 (for example 1600 x 900)." }
+      - { name: image_alt, label: Cover image description, widget: string, required: false, i18n: true }
+      - { name: categories, label: Categories, widget: list, required: false, i18n: true, hint: "For example: Shopify, SEO. Use the same spelling every time." }
+      - { name: tags, label: Tags, widget: list, required: false, i18n: true }
+      - { name: seo_title, label: SEO title (optional), widget: string, required: false, i18n: true, hint: "Shown in Google instead of the title, if filled." }
+      - { name: published, label: Published, widget: boolean, default: true, i18n: duplicate, hint: "Turn off to save as a draft." }
+      - { name: body, label: Content, widget: markdown, i18n: true }

@@ -1,0 +1,54 @@
+en:
+  home: Home
+  services: Services
+  portfolio: Portfolio
+  about: About
+  contact: Contact
+  blog: Blog
+  quote: Get a Quote
+  menu: Menu
+  blog_title: Webnify Blog
+  blog_meta_title: "Blog: Web Development, CMS and SEO | Webnify Technologies"
+  blog_intro: Practical guides on web development, Shopify, WordPress, speed and SEO from the Webnify team.
+  all: All
+  empty: New articles are on the way. Check back soon.
+  no_match: No articles in this topic yet.
+  read: Read article
+  min: min read
+  by: By
+  tags: Tags
+  back: All articles
+  more: More articles
+  cta_h: Need a website that performs?
+  cta_p: Tell us about your project and we will send you a plan and a quote within 24 hours.
+  cta_b: Get a Free Quote
+  foot_tag: Fast, high-converting websites, CMS platforms and online stores, plus the SEO to help brands grow.
+  rights: All rights reserved.
+  skip: Skip to content
+hu:
+  home: Főoldal
+  services: Szolgáltatások
+  portfolio: Portfólió
+  about: Rólunk
+  contact: Kapcsolat
+  blog: Blog
+  quote: Ajánlatkérés
+  menu: Menü
+  blog_title: Webnify Blog
+  blog_meta_title: "Blog: webfejlesztés, CMS és SEO | Webnify Technologies"
+  blog_intro: Gyakorlati útmutatók webfejlesztésről, Shopifyról, WordPressről, sebességről és SEO-ról a Webnify csapatától.
+  all: Összes
+  empty: Hamarosan új cikkekkel jelentkezünk.
+  no_match: Ebben a témában még nincs cikk.
+  read: Cikk elolvasása
+  min: perc olvasás
+  by: Szerző
+  tags: Címkék
+  back: Összes cikk
+  more: További cikkek
+  cta_h: Jól teljesítő weboldalra van szüksége?
+  cta_p: Írja meg, mire van szüksége, és 24 órán belül tervet és árajánlatot küldünk.
+  cta_b: Ingyenes ajánlatkérés
+  foot_tag: Gyors, jól konvertáló weboldalak, CMS-platformok és webáruházak, valamint SEO a márkák növekedéséhez.
+  rights: Minden jog fenntartva.
+  skip: Ugrás a tartalomra

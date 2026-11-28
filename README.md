@@ -82,3 +82,23 @@ file name (on Hostinger, `.htaccess` lets browsers keep assets for 30 days).
 ---
 
 © 2026 Webnify Technologies. Code scaffolded with Claude.
+
+## Admin panel, projects and blog
+
+The site is built by GitHub Pages' built-in Jekyll on every push to `main`
+(no Actions, no extra hosting).
+
+- **Panel:** `/admin/` (Sveltia CMS, `admin/config.yml`). Sign in with a GitHub
+  account that has write access to this repository. Saving in the panel commits
+  to `main`; the change is live after the Pages build (about 1 to 2 minutes).
+- **Projects:** one file per project in `_projects/`. The homepage Work section
+  (EN and HU) is rendered from them by `_includes/projects.html`.
+- **Blog:** posts live in `_blog/en/` and `_blog/hu/` (same file name = same
+  article in both languages). URLs are `/blog/<slug>/` and `/hu/blog/<slug>/`.
+  Layouts: `_layouts/default.html`, `_layouts/post.html`; list:
+  `_includes/blog-list.html`; styles: `assets/css/blog.css`; UI strings:
+  `_data/i18n.yml`. Categories and tags filter the list page
+  (`?category=` / `?tag=`). `published: false` keeps a post as a draft.
+- The Blog link in the navigation appears only when a published post exists
+  in that language. `sitemap.xml` is generated and includes posts.
+- Uploads from the panel go to `assets/uploads/` (converted to WebP).

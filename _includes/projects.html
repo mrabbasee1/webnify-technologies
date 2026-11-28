@@ -1,0 +1,18 @@
+{%- assign wk_items = site.projects | sort: "order" -%}
+{%- for wk_pass in (1..2) -%}
+{%- for p in wk_items -%}
+{%- if include.lang == "hu" -%}
+  {%- assign wk_desc = p.description_hu | default: p.description_en -%}
+  {%- assign wk_alt = p.title | append: " weboldal, amelyet a Webnify Technologies épített" -%}
+  {%- assign wk_live = "élő" -%}{%- assign wk_hint = "Görgessen a felfedezéshez" -%}{%- assign wk_visit = "Élő oldal megtekintése" -%}
+{%- else -%}
+  {%- assign wk_desc = p.description_en -%}
+  {%- assign wk_alt = p.title | append: " website built by Webnify Technologies" -%}
+  {%- assign wk_live = "live" -%}{%- assign wk_hint = "Scroll to explore" -%}{%- assign wk_visit = "Visit live site" -%}
+{%- endif -%}
+<article class="wk"{% if wk_pass == 2 %} aria-hidden="true"{% endif %}><div class="wk-browser"><div class="bx-bar"><span style="background:#ED6A5E"></span><span style="background:#F5BE4F"></span><span style="background:#61C554"></span><i>{{ p.url | escape }}</i><em class="bx-live">{{ wk_live }}</em></div>
+<div class="wk-view" data-lenis-prevent><div class="wk-img">{% if p.image %}<img src="{{ p.image | escape }}" alt="{{ wk_alt | escape }}" loading="lazy" decoding="async">{% endif %}</div></div><span class="wk-hint"><svg class="lucide lucide-mouse" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="7" /><path d="M12 6v4" /></svg> {{ wk_hint }}</span></div>
+<div class="wk-meta"><div class="work-head"><h3>{{ p.title | escape }}</h3><span class="tag">{{ p.platform | escape }}</span></div><p>{{ wk_desc | escape }}</p>
+{% if p.url %}<a href="{{ p.url | escape }}" target="_blank" rel="noopener" class="work-link"{% if wk_pass == 2 %} tabindex="-1"{% endif %}>{{ wk_visit }} <svg class="lucide lucide-arrow-up-right" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00E5FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>{% endif %}</div></article>
+{%- endfor -%}
+{%- endfor -%}
