@@ -48,8 +48,8 @@ Testimonials · Contact · "Request a quote" modal.
   for phones, portfolio captures loaded only when the Work section is near,
   GSAP fetched after the page has loaded, canvases and marquees pause off
   screen, smooth scrolling (Lenis) only on mouse/trackpad devices
-- Brand: Deep Navy `#0B2D5B`, Electric Cyan `#22D3EE` (CSS `--accent`; darker
-  `--accent2` `#06B6D4`, light text on navy `--accent-hi` `#67E8F9`, text on
+- Brand: Deep Navy `#0B2D5B`, Electric Cyan `#00E5FF` (CSS `--accent`; darker
+  `--accent2` `#00CFF5`, light text on navy `--accent-hi` `#7DF3FF`, text on
   white `--accent-ink` `#0E7490`, buttons `--grad` with navy text), Light Gray `#F5F7FA`,
   Sora headings, Poppins body. The WhatsApp widget keeps WhatsApp's own green.
 
