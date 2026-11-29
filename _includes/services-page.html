@@ -1,0 +1,53 @@
+{%- assign L = include.lang -%}
+{%- if L == "hu" -%}
+  {%- assign s_eyebrow = "Szolgáltatások" -%}{%- assign s_h1 = "Minden, amire márkájának szüksége van az online növekedéshez" -%}{%- assign s_lead = "Öt szakterület egy csapattól. Válasszon egyetlen szolgáltatást, vagy kombináljon többet egy közös cél érdekében." -%}
+  {%- assign s_quote = "Ajánlatot kérek" -%}{%- assign s_count = "szolgáltatás" -%}{%- assign s_jump = "Szakterületek" -%}
+  {%- assign w_h = "Miért a Webnify?" -%}
+  {%- assign w1_h = "Egy csapat, egy kapcsolattartó" -%}{%- assign w1_p = "Az áruház, a marketing, a dizájn és a fejlesztés egy helyen van, így nem kell több beszállítót összehangolnia." -%}
+  {%- assign w2_h = "Világos feladatkör" -%}{%- assign w2_p = "Minden munka jóváhagyott feladatkörrel és ütemtervvel indul, meglepetések nélkül." -%}
+  {%- assign w3_h = "Közérthető riportok" -%}{%- assign w3_p = "Rendszeresen megmutatjuk, mi készült el, és milyen eredményt hozott." -%}
+  {%- assign contact_url = "/hu/contact/" -%}
+{%- else -%}
+  {%- assign s_eyebrow = "Services" -%}{%- assign s_h1 = "Everything your brand needs to sell and grow online" -%}{%- assign s_lead = "Five areas of work from one team. Pick a single service or combine several around one goal." -%}
+  {%- assign s_quote = "Get a Quote" -%}{%- assign s_count = "services" -%}{%- assign s_jump = "Service areas" -%}
+  {%- assign w_h = "Why work with Webnify?" -%}
+  {%- assign w1_h = "One team, one point of contact" -%}{%- assign w1_p = "Store, marketing, design and development sit in one place, so you do not have to coordinate several vendors." -%}
+  {%- assign w2_h = "A clear scope" -%}{%- assign w2_p = "Every job starts with an agreed scope and timeline, with no surprises." -%}
+  {%- assign w3_h = "Plain-language reporting" -%}{%- assign w3_p = "You see regularly what was done and what it brought in." -%}
+  {%- assign contact_url = "/contact/" -%}
+{%- endif -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ s_eyebrow }}</span>
+  <h1>{{ s_h1 }}</h1>
+  <p>{{ s_lead }}</p>
+</div></section>
+<nav class="sjump" aria-label="{{ s_jump }}"><div class="wrap sjump-in">
+{%- for s in site.data.services -%}
+<a href="#{{ s.id }}"><span class="sjump-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icon }}</svg></span>{{ s[L].name }}</a>
+{%- endfor -%}
+</div></nav>
+{%- for s in site.data.services -%}
+<section class="scat{% cycle '', ' scat-alt' %}" id="{{ s.id }}"><div class="wrap">
+  <div class="scat-head">
+    <div class="scat-title"><span class="scat-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icon }}</svg></span><div><span class="scat-n">0{{ forloop.index }} · {{ s.subs.size }} {{ s_count }}</span><h2>{{ s[L].name }}</h2></div></div>
+    <p>{{ s[L].desc }}</p>
+    <a class="btn btn-primary" href="{{ contact_url }}?service={{ s.id }}">{{ s_quote }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+  <div class="sgrid">
+  {%- for sub in s.subs -%}
+    <article class="sc" id="{{ sub.slug }}"><span class="sc-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ sub[L] }}</h3><p>{{ site.data.service_details[sub.slug][L] }}</p><a class="sc-link" href="{{ contact_url }}?service={{ sub.slug }}" aria-label="{{ s_quote }}: {{ sub[L] }}">{{ s_quote }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
+  {%- endfor -%}
+  </div>
+</div></section>
+{%- endfor -%}
+<section class="cnext"><div class="wrap">
+  <h2>{{ w_h }}</h2>
+  <div class="cnext-grid">
+    <div class="cnext-c"><span>01</span><h3>{{ w1_h }}</h3><p>{{ w1_p }}</p></div>
+    <div class="cnext-c"><span>02</span><h3>{{ w2_h }}</h3><p>{{ w2_p }}</p></div>
+    <div class="cnext-c"><span>03</span><h3>{{ w3_h }}</h3><p>{{ w3_p }}</p></div>
+  </div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":{{ page.title | jsonify }},"itemListElement":[{% for s in site.data.services %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Service","name":{{ s[L].name | jsonify }},"description":{{ s[L].desc | jsonify }},"url":"{{ site.url }}{{ page.url }}#{{ s.id }}","provider":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/"}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

@@ -1,0 +1,100 @@
+# One short description per sub-service, keyed by the slug in services.yml (EN + HU).
+amazon-account-management:
+  en: Day-to-day running of your Seller Central account, including listings, inventory, account health, advertising and reporting.
+  hu: A Seller Central fiók napi működtetése, beleértve a terméklistákat, a készletet, a fiók állapotát, a hirdetéseket és a riportokat.
+amazon-private-label:
+  en: Product research, supplier sourcing, branding and launch for your own-brand products on Amazon.
+  hu: Termékkutatás, beszállítók felkutatása, márkaépítés és bevezetés saját márkás Amazon-termékekhez.
+amazon-wholesale-fba:
+  en: Brand and distributor sourcing, approvals, pricing and FBA shipments for a wholesale catalogue.
+  hu: Márkák és forgalmazók felkutatása, jóváhagyások, árazás és FBA-szállítmányok nagykereskedelmi kínálathoz.
+walmart-account-management:
+  en: Full management of your Walmart Marketplace store, covering listings, pricing, orders, performance and ads.
+  hu: A Walmart Marketplace áruház teljes körű kezelése, a terméklistáktól az árazáson és rendeléseken át a teljesítményig és a hirdetésekig.
+walmart-private-label:
+  en: Launch and grow your own brand on Walmart, from product selection to optimized listings.
+  hu: Saját márka bevezetése és növelése a Walmarton, a termékválasztástól az optimalizált terméklistákig.
+walmart-dropshipping:
+  en: Supplier setup, product listing, order routing and tracking for a Walmart dropshipping store.
+  hu: Beszállítók beállítása, termékfeltöltés, rendelések továbbítása és követése Walmart dropshipping áruházhoz.
+walmart-wholesale:
+  en: Sourcing authorised brand products and managing stock, pricing and replenishment on Walmart.
+  hu: Engedélyezett márkatermékek beszerzése, valamint a készlet, az árazás és az utánrendelés kezelése a Walmarton.
+ebay-store-management:
+  en: Store setup, listing templates, pricing, promotions and customer messages handled for you on eBay.
+  hu: Áruházbeállítás, listázási sablonok, árazás, promóciók és vásárlói üzenetek kezelése az eBayen.
+etsy-store-management:
+  en: Shop setup, listing SEO, photography guidance and order handling for handmade and custom products.
+  hu: Bolt beállítása, terméklisták keresőoptimalizálása, fotózási útmutató és rendeléskezelés kézműves és egyedi termékekhez.
+shopify-store-development:
+  en: Custom Shopify themes and stores built for speed and conversion, with apps, payments and shipping set up.
+  hu: Egyedi, gyors és konverzióra tervezett Shopify-sablonok és áruházak, beállított alkalmazásokkal, fizetéssel és szállítással.
+tiktok-shop-development:
+  en: TikTok Shop setup, product catalogue, creator and affiliate programme, and shoppable content planning.
+  hu: TikTok Shop beállítása, termékkatalógus, alkotói és affiliate program, valamint vásárolható tartalmak tervezése.
+seo:
+  en: Technical fixes, keyword research, on-page optimization and content that help your pages rank and bring in buyers.
+  hu: Technikai javítások, kulcsszókutatás, on-page optimalizálás és tartalom, hogy oldalai jó helyezést érjenek el és vásárlókat hozzanak.
+ppc-campaigns:
+  en: Google, Meta and marketplace ad campaigns planned, tracked and optimized around your cost per sale.
+  hu: Google-, Meta- és piactéri hirdetési kampányok tervezése, mérése és optimalizálása az eladásonkénti költség alapján.
+social-media-marketing:
+  en: Content calendars, posts, community replies and reporting for the platforms your customers use.
+  hu: Tartalomnaptár, bejegyzések, közösségi válaszok és riportok azokon a platformokon, amelyeket vásárlói használnak.
+content-marketing:
+  en: Blog articles, guides and landing pages written around the questions your buyers search for.
+  hu: Blogcikkek, útmutatók és landing oldalak azokra a kérdésekre építve, amelyekre vásárlói keresnek.
+email-marketing:
+  en: Welcome, abandoned-cart and win-back flows plus regular campaigns that bring customers back.
+  hu: Üdvözlő, kosárelhagyó és visszahívó automatizmusok, valamint rendszeres kampányok, amelyek visszahozzák a vásárlókat.
+conversion-rate-optimization:
+  en: Audits, page improvements and A/B tests that turn more of your existing visitors into customers.
+  hu: Auditok, oldaljavítások és A/B tesztek, amelyek a meglévő látogatók nagyobb részéből csinálnak vásárlót.
+a-plus-ebc-content-design:
+  en: Amazon A+ and Enhanced Brand Content modules that explain the product and answer questions before purchase.
+  hu: Amazon A+ és Enhanced Brand Content modulok, amelyek bemutatják a terméket, és még vásárlás előtt választ adnak a kérdésekre.
+listing-store-optimization:
+  en: Main images, infographics, titles and bullet points designed to raise click-through and conversion.
+  hu: Főképek, infografikák, címek és felsorolások, amelyek növelik az átkattintást és a konverziót.
+brand-story-design:
+  en: Brand Story and storefront layouts that present who you are and guide shoppers through your range.
+  hu: Márkatörténet- és áruházoldal-elrendezések, amelyek bemutatják a márkát, és végigvezetik a vásárlót a kínálaton.
+custom-marketing-materials:
+  en: Brochures, packaging inserts, banners and presentations in one consistent look.
+  hu: Brosúrák, csomagolásba helyezhető kártyák, bannerek és prezentációk egységes megjelenéssel.
+social-media-ad-graphics:
+  en: Post templates, story sets and ad creatives sized correctly for every platform.
+  hu: Bejegyzéssablonok, sztorikészletek és hirdetési kreatívok minden platform méretéhez igazítva.
+brand-identity-design:
+  en: Logo, colour palette, typography and brand guidelines that keep everything recognisably yours.
+  hu: Logó, színpaletta, tipográfia és arculati útmutató, hogy minden felismerhetően az Öné legyen.
+custom-website-development:
+  en: Hand-coded business websites designed around your brand, fast to load and easy to update.
+  hu: Egyedileg kódolt, a márkájára tervezett céges weboldalak, amelyek gyorsan töltenek és könnyen frissíthetők.
+ecommerce-store-development:
+  en: Shopify and WooCommerce stores with clear navigation, fast checkout and the integrations you need.
+  hu: Shopify- és WooCommerce-áruházak átlátható navigációval, gyors fizetéssel és a szükséges integrációkkal.
+website-maintenance-optimization:
+  en: Updates, backups, security checks, speed work and fixes on a regular schedule.
+  hu: Frissítések, biztonsági mentések, biztonsági ellenőrzések, sebességoptimalizálás és javítások rendszeres ütemezéssel.
+website-builder-integration:
+  en: Setup and customisation on WordPress, Elementor, Webflow, Wix or Squarespace, connected to your tools.
+  hu: Beállítás és testreszabás WordPress, Elementor, Webflow, Wix vagy Squarespace rendszeren, az eszközeivel összekötve.
+ai-powered-website-design:
+  en: AI-assisted design and content workflows, plus chat assistants and smart search added to your site.
+  hu: MI-vel támogatott tervezési és tartalomkészítési folyamatok, valamint chat asszisztens és intelligens keresés a weboldalán.
+crm-pipeline-setup:
+  en: Contacts, pipelines and custom fields configured so every lead has a clear next step.
+  hu: Kapcsolatok, értékesítési folyamatok és egyedi mezők beállítása, hogy minden érdeklődőnek világos legyen a következő lépése.
+lead-capture-funnels:
+  en: Landing pages, forms and surveys that send new enquiries straight into your CRM.
+  hu: Landing oldalak, űrlapok és kérdőívek, amelyek az új érdeklődőket közvetlenül a CRM-be küldik.
+follow-up-automation:
+  en: Email, SMS and WhatsApp sequences that reply to new leads at once and keep following up.
+  hu: E-mail-, SMS- és WhatsApp-sorozatok, amelyek azonnal válaszolnak az új érdeklődőknek, és folytatják az utánkövetést.
+appointment-booking:
+  en: Online calendars with confirmations and reminders, so fewer bookings turn into no-shows.
+  hu: Online naptárak visszaigazolással és emlékeztetőkkel, hogy kevesebb lefoglalt időpont maradjon el.
+reviews-reputation:
+  en: Automatic review requests after each job and one place to monitor and answer reviews.
+  hu: Automatikus értékeléskérés minden munka után, és egy felület az értékelések figyelésére és megválaszolására.

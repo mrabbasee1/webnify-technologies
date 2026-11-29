@@ -119,3 +119,7 @@ files in this repository.
   homepage header or footer run `python3 _tools/sync_chrome.py`.
 - On the homepage "Contact" scrolls to the contact section; on every other
   page it opens the contact page.
+- `services/` and `hu/services/` use `_includes/services-page.html`. Sub-service
+  descriptions are in `_data/service_details.yml` (keyed by slug). "Get a Quote"
+  links open the contact page with `?service=<id or slug>`, which preselects
+  the Service field.

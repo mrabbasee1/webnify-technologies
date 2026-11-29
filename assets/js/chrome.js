@@ -45,3 +45,5 @@ function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabl
 /* WhatsApp chat widget */
 function waToggle(){document.getElementById('wa').classList.toggle('open')}
 function waSend(){var w=document.getElementById('wa'),i=document.getElementById('waMsg'),m=(i.value||'').trim(),t=m||w.getAttribute('data-text')||'';window.open('https://wa.me/923251491501?text='+encodeURIComponent(t),'_blank','noopener');i.value=''}
+/* contact form: preselect the service passed as ?service=<id or slug> */
+(function(){try{var k=new URLSearchParams(location.search).get('service');if(!k)return;var o=document.querySelector('#cf-svc option[data-key="'+k.replace(/[^a-z0-9-]/gi,'')+'"]');if(o)o.selected=true}catch(e){}})();

@@ -20,10 +20,12 @@ def block(s, start, end, include_end=True):
 def adapt(html, lang):
     html = re.sub(r'src="(?:\.\./)?assets/', 'src="/assets/', html)
     html = html.replace('href="#contact"', 'href="{{ include.contact }}"')
+    html = html.replace('href="#services"', 'href="{{ include.services }}"')
+    html = html.replace('href="#svc-{{ s.id }}"', 'href="{{ include.services }}#{{ s.id }}"')
     html = html.replace('href="#', 'href="{{ include.home }}#')
     html = re.sub(r'(<a class="lsw[^"]*" )href="[^"]*"( onclick="wl\(\'en\'\)")', r'\1href="{{ include.alt_en }}"\2', html)
     html = re.sub(r'(<a class="lsw[^"]*" )href="[^"]*"( onclick="wl\(\'hu\'\)")', r'\1href="{{ include.alt_hu }}"\2', html)
-    html = html.replace('{% include svc-mega.html lang="' + lang + '" %}', '{% include svc-mega.html lang="' + lang + '" home=include.home %}')
+    html = html.replace('{% include svc-mega.html lang="' + lang + '" %}', '{% include svc-mega.html lang="' + lang + '" home=include.home inner=true %}')
     return html
 
 parts = {}
