@@ -1,7 +1,7 @@
 ---
 title: "Driftly Digital"
 platform: "WordPress"
-url: "https://driftlydigital.com/en/"
+link: "https://driftlydigital.com/en/"
 image: /assets/img/work-driftly.webp
 description_en: "Lead-generation site for an online marketing agency, with consultation booking."
 description_hu: "Érdeklődőszerző oldal egy online marketing ügynökségnek, konzultációfoglalással."
