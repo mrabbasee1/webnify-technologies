@@ -20,6 +20,7 @@ layout: default
 </div></div>
 <section class="sv"><div class="wrap sv-grid">
   <div class="sv-main">
+    <figure class="sv-img"><img src="/assets/img/pages/svc-{{ cat.id }}.webp" alt="{{ sub[L] }}" decoding="async" width="1200" height="750"></figure>
     <span class="eyebrow eyebrow-ink">{{ cat[L].name }}</span>
     <h2>{{ t_inc }}</h2>
     <ul class="sv-list">{% for i in inc %}<li><span class="sv-ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>{{ i }}</li>{% endfor %}</ul>
