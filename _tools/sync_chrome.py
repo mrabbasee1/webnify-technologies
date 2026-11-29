@@ -22,6 +22,7 @@ def adapt(html, lang):
     html = html.replace('href="#contact"', 'href="{{ include.contact }}"')
     html = html.replace('href="#services"', 'href="{{ include.services }}"')
     html = html.replace('href="#work"', 'href="{{ include.portfolio }}"')
+    html = html.replace('href="#about"', 'href="{{ include.about }}"')
     html = html.replace('href="#svc-{{ s.id }}"', 'href="{{ include.services }}#{{ s.id }}"')
     html = html.replace('href="#', 'href="{{ include.home }}#')
     html = re.sub(r'(<a class="lsw[^"]*" )href="[^"]*"( onclick="wl\(\'en\'\)")', r'\1href="{{ include.alt_en }}"\2', html)

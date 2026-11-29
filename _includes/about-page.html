@@ -1,0 +1,70 @@
+{%- assign L = include.lang -%}
+{%- if L == "hu" -%}
+  {%- assign a_eyebrow = "Rólunk" -%}{%- assign a_h1 = "Egy csapat az értékesítéshez, a marketinghez és a fejlesztéshez" -%}{%- assign a_lead = "A Webnify Technologies teljes körű e-kereskedelmi és digitális ügynökség olyan márkáknak, amelyek online szeretnének növekedni." -%}
+  {%- assign w_eyebrow = "Kik vagyunk" -%}{%- assign w_h = "Ügynökség, amely az egész online jelenlétét kézben tartja" -%}
+  {%- assign w_p1 = "Áruházakat kezelünk az Amazon, a Walmart, az eBay, az Etsy, a Shopify és a TikTok Shop felületein, végezzük a vásárlókat hozó marketinget, és megtervezzük, megépítjük a márka mögött álló weboldalakat és vizuális anyagokat." -%}
+  {%- assign w_p2 = "Öt beszállító helyett egy csapattal dolgozik. Minden projekt világos feladatkörrel indul, az Ön céljaira épül, és közérthető riportot kap róla, így mindig tudja, mi készült el, és mit hozott." -%}
+  {%- assign st1 = "Év tapasztalat" -%}{%- assign st2 = "Elkészült weboldal" -%}{%- assign st3 = "Kiszolgált ország" -%}
+  {%- assign f_eyebrow = "Alapító" -%}{%- assign f_role = "Alapító, Webnify Technologies" -%}
+  {%- assign f_p1 = "Muhammad Asmar alapította a Webnify Technologies ügynökséget, hogy a márkáknak egyetlen csapatuk legyen az áruházakhoz, a marketinghez, a dizájnhoz és a webfejlesztéshez." -%}
+  {%- assign f_p2 = "Közvetlenül dolgozik az ügyfelekkel, az első egyeztetéstől az indulásig, és azt tartja szem előtt, hogy minden munka világos, átlátható és mérhető legyen." -%}
+  {%- assign f_btn = "Beszéljünk" -%}{%- assign f_alt = "Muhammad Asmar, a Webnify Technologies alapítója" -%}
+  {%- assign v_h = "Ahogyan dolgozunk" -%}
+  {%- assign v1_h = "Világos feladatkör" -%}{%- assign v1_p = "Minden munka jóváhagyott feladatkörrel és ütemtervvel indul." -%}
+  {%- assign v2_h = "Egy kapcsolattartó" -%}{%- assign v2_p = "Egy csapattal és egy kapcsolattartóval dolgozik, nem több beszállítóval." -%}
+  {%- assign v3_h = "Mérhető eredmények" -%}{%- assign v3_p = "Közérthető riportokban mutatjuk meg, mi készült el, és mit hozott." -%}
+  {%- assign s_btn = "Szolgáltatásaink" -%}{%- assign p_btn = "Munkáink" -%}{%- assign services_url = "/hu/services/" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- assign contact_url = "/hu/contact/" -%}
+{%- else -%}
+  {%- assign a_eyebrow = "About" -%}{%- assign a_h1 = "One team to sell, market and build online" -%}{%- assign a_lead = "Webnify Technologies is a full-service e-commerce and digital agency for brands that want to grow online." -%}
+  {%- assign w_eyebrow = "Who we are" -%}{%- assign w_h = "An agency that looks after your whole online presence" -%}
+  {%- assign w_p1 = "We manage stores on Amazon, Walmart, eBay, Etsy, Shopify and TikTok Shop, run the marketing that brings buyers in, and design and build the websites and visuals behind the brand." -%}
+  {%- assign w_p2 = "You work with one team instead of five vendors. Every project starts with a clear scope, is planned around your goals, and is reported on in plain language, so you always know what was done and what it brought in." -%}
+  {%- assign st1 = "Years of experience" -%}{%- assign st2 = "Websites built" -%}{%- assign st3 = "Countries served" -%}
+  {%- assign f_eyebrow = "Founder" -%}{%- assign f_role = "Founder, Webnify Technologies" -%}
+  {%- assign f_p1 = "Muhammad Asmar founded Webnify Technologies to give brands a single team for their stores, marketing, design and web development." -%}
+  {%- assign f_p2 = "He works directly with clients from the first conversation to launch, and keeps every job clear, transparent and measurable." -%}
+  {%- assign f_btn = "Let’s Talk" -%}{%- assign f_alt = "Muhammad Asmar, founder of Webnify Technologies" -%}
+  {%- assign v_h = "How we work" -%}
+  {%- assign v1_h = "A clear scope" -%}{%- assign v1_p = "Every job starts with an agreed scope and timeline." -%}
+  {%- assign v2_h = "One point of contact" -%}{%- assign v2_p = "You deal with one team and one contact, not several vendors." -%}
+  {%- assign v3_h = "Measurable results" -%}{%- assign v3_p = "Plain-language reports show what was done and what it brought in." -%}
+  {%- assign s_btn = "Our Services" -%}{%- assign p_btn = "Our Work" -%}{%- assign services_url = "/services/" -%}{%- assign portfolio_url = "/portfolio/" -%}{%- assign contact_url = "/contact/" -%}
+{%- endif -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ a_eyebrow }}</span>
+  <h1>{{ a_h1 }}</h1>
+  <p>{{ a_lead }}</p>
+</div></section>
+<section class="ab"><div class="wrap ab-grid">
+  <div class="ab-img"><img src="/assets/img/about-team.webp" alt="Webnify Technologies" loading="lazy" decoding="async" width="900" height="900"></div>
+  <div class="ab-text">
+    <span class="eyebrow eyebrow-ink">{{ w_eyebrow }}</span>
+    <h2>{{ w_h }}</h2>
+    <p>{{ w_p1 }}</p>
+    <p>{{ w_p2 }}</p>
+    <div class="ab-stats"><div><b>5+</b><span>{{ st1 }}</span></div><div><b>250+</b><span>{{ st2 }}</span></div><div><b>12</b><span>{{ st3 }}</span></div></div>
+    <div class="ab-btns"><a class="btn btn-primary" href="{{ services_url }}">{{ s_btn }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn btn-line" href="{{ portfolio_url }}">{{ p_btn }}</a></div>
+  </div>
+</div></section>
+<section class="fd"><div class="wrap fd-grid">
+  <div class="fd-photo"><img src="/assets/img/founder-muhammad-asmar.webp" alt="{{ f_alt }}" loading="lazy" decoding="async" width="1000" height="1200"></div>
+  <div class="fd-text">
+    <span class="eyebrow">{{ f_eyebrow }}</span>
+    <h2>Muhammad Asmar</h2>
+    <p class="fd-role">{{ f_role }}</p>
+    <p>{{ f_p1 }}</p>
+    <p>{{ f_p2 }}</p>
+    <a class="btn btn-primary" href="{{ contact_url }}">{{ f_btn }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+</div></section>
+<section class="cnext"><div class="wrap">
+  <h2>{{ v_h }}</h2>
+  <div class="cnext-grid">
+    <div class="cnext-c"><span>01</span><h3>{{ v1_h }}</h3><p>{{ v1_p }}</p></div>
+    <div class="cnext-c"><span>02</span><h3>{{ v2_h }}</h3><p>{{ v2_p }}</p></div>
+    <div class="cnext-c"><span>03</span><h3>{{ v3_h }}</h3><p>{{ v3_p }}</p></div>
+  </div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AboutPage","name":{{ page.title | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ L }}","mainEntity":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/","founder":{"@type":"Person","name":"Muhammad Asmar","jobTitle":"Founder","image":"{{ site.url }}/assets/img/founder-muhammad-asmar.webp"}}}
+</script>
