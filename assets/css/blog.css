@@ -297,3 +297,4 @@ html{scroll-padding-top:150px}
 @media(max-width:640px){.sv-list{grid-template-columns:1fr}}
 .hb-cta{display:flex;justify-content:center;margin-top:40px}
 .sv-img{border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:var(--gray);box-shadow:0 24px 56px rgba(11,45,91,.14);margin-bottom:38px}.sv-img img{width:100%;height:100%;object-fit:cover}
+main:has(> section.scat:last-of-type)+.bcta{padding-top:0}
