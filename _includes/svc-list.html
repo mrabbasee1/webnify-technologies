@@ -1,0 +1,4 @@
+{%- assign L = include.lang -%}
+{%- for s in site.data.services -%}
+<button type="button" class="svcx-item{% if forloop.first %} active{% endif %}" data-i="{{ forloop.index0 }}"><span class="svcx-n"><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icon }}</svg></span><span class="svcx-it"><b>{{ s[L].name }}</b><em>{{ s[L].tag }}</em></span><span class="svcx-ar"><svg class="lucide lucide-arrow-right" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></button>
+{%- endfor -%}

@@ -121,14 +121,9 @@
       if (badge) hide(badge, { y: 40 });
       on(av, 'top 82%', function () {
         gsap.to(av, { clipPath: 'inset(0% 0% 0% 0% round 26px)', duration: 1.5, ease: 'expo.inOut', clearProps: 'clipPath' });
-        if (ph) gsap.to(ph, { scale: desk ? 1.12 : 1, duration: 2, ease: EASE, delay: 0.15 });
+        if (ph) gsap.to(ph, { scale: 1, duration: 2, ease: EASE, delay: 0.15 });
         if (badge) show(badge, { duration: 0.9, delay: 0.95 });
       });
-    } else if (ph && desk) {
-      gsap.set(ph, { scale: 1.12 });
-    }
-    if (ph && desk) {
-      scrub(gsap.fromTo(ph, { yPercent: -5 }, { yPercent: 5, ease: 'none', paused: true }), av, 'top bottom', 'bottom top');
     }
     head($('.about .wrap > .reveal:not(.about-visual)'), ':scope > p, :scope > ul > li, :scope > .btn');
 
@@ -173,7 +168,8 @@
     }
 
     // ---------- reviews ----------
-    rise($$('.rev').slice(0, desk ? 4 : 2), { y: 60 * Y }, { stagger: 0.08 }, $('.rev-marq'));
+    // desktop only: on phones the cards are never hidden, the marquee just runs
+    if (desk) rise($$('.rev').slice(0, 4), { y: 60 * Y }, { stagger: 0.08 }, $('.rev-marq'));
 
     // ---------- contact ----------
     head($('.contact .wrap > .reveal'), ':scope > p, :scope > .ci, :scope > .c-soc, :scope > .c-btn');
@@ -209,9 +205,6 @@
         if (shot) htl.to(shot, { y: -50, ease: 'none' }, 0);
         scrub(htl, hero, 'top top', 'bottom top', 0.5);
       }
-      $$('.statband .mesh, .cta .mesh').forEach(function (m) {
-        scrub(gsap.fromTo(m, { yPercent: -10 }, { yPercent: 10, ease: 'none', paused: true }), m.parentNode, 'top bottom', 'bottom top');
-      });
     }
 
     // ---------- reading progress bar ----------

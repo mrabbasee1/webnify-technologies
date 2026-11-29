@@ -1,0 +1,6 @@
+{%- assign L = include.lang -%}
+{%- if L == "hu" -%}{%- assign o_gen = "általános érdeklődés" -%}{%- assign o_other = "Egyéb / Nem biztos" -%}{%- else -%}{%- assign o_gen = "general enquiry" -%}{%- assign o_other = "Other / Not sure" -%}{%- endif -%}
+{%- for s in site.data.services -%}
+<optgroup label="{{ s[L].name }}"><option value="{{ s.en.name }}" data-svc-opt="{{ forloop.index0 }}">{{ s[L].name }} ({{ o_gen }})</option>{% for sub in s.subs %}<option value="{{ s.en.name }}: {{ sub.en }}">{{ sub[L] }}</option>{% endfor %}</optgroup>
+{%- endfor -%}
+<option value="Other / Not sure">{{ o_other }}</option>

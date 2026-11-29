@@ -23,7 +23,7 @@ https://www.webnifytechnologies.com/hu/ (Hungarian).
 
 Hero (connected-dots animated background + interactive project showcase) ·
 Trust strip · Stats · Services · Selected work · Process · About · Team ·
-Testimonials · Contact · "Request a quote" modal.
+Testimonials · Latest from the blog · Contact · "Request a quote" modal.
 
 ## Tech / features
 
@@ -35,8 +35,8 @@ Testimonials · Contact · "Request a quote" modal.
   for JavaScript); every section heading rises word by word out of a mask as it
   scrolls in; cards, stats, steps, reviews, form fields and footer columns
   stagger in; the About photo opens with a clip-path reveal; the process line
-  draws itself; desktop adds parallax depth, a hero that drifts away on scroll
-  and magnetic buttons; a thin cyan reading-progress bar sits on top.
+  draws itself; desktop adds a hero that drifts away on scroll and magnetic
+  buttons (section backgrounds stay still, no parallax); a thin cyan reading-progress bar sits on top.
   Respects `prefers-reduced-motion` (no GSAP is even downloaded then) and falls
   back to the original CSS reveals if the scripts cannot load.
 - Count-up stats, sticky header, connected-dots canvas network in the hero
@@ -48,7 +48,7 @@ Testimonials · Contact · "Request a quote" modal.
   for phones, portfolio captures loaded only when the Work section is near,
   GSAP fetched after the page has loaded, canvases and marquees pause off
   screen, smooth scrolling (Lenis) only on mouse/trackpad devices
-- Brand: Deep Navy `#0B2D5B`, Electric Cyan `#00E5FF` (CSS `--accent`; darker
+- Brand: Deep Navy `#0B2D5B`, Neon Cyan `#00E5FF` (CSS `--accent`; darker
   `--accent2` `#00CFF5`, light text on navy `--accent-hi` `#7DF3FF`, text on
   white `--accent-ink` `#0E7490`, buttons `--grad` with navy text), Light Gray `#F5F7FA`,
   Sora headings, Poppins body. The WhatsApp widget keeps WhatsApp's own green.
@@ -83,22 +83,28 @@ file name (on Hostinger, `.htaccess` lets browsers keep assets for 30 days).
 
 © 2026 Webnify Technologies. Code scaffolded with Claude.
 
-## Admin panel, projects and blog
+## Projects, services and blog
 
 The site is built by GitHub Pages' built-in Jekyll on every push to `main`
-(no Actions, no extra hosting).
+(no Actions, no extra hosting). There is no admin panel: content is edited as
+files in this repository.
 
-- **Panel:** `/admin/` (Sveltia CMS, `admin/config.yml`). Sign in with a GitHub
-  account that has write access to this repository. Saving in the panel commits
-  to `main`; the change is live after the Pages build (about 1 to 2 minutes).
 - **Projects:** one file per project in `_projects/`. The homepage Work section
   (EN and HU) is rendered from them by `_includes/projects.html`.
+- **Services:** `_data/services.yml` holds the five service categories and their
+  sub-services in both languages (no prices). It feeds the homepage Services
+  section, the desktop mega menu (`_includes/svc-mega.html`), the mobile menu,
+  the footer list and the Service dropdown of both forms
+  (`_includes/svc-options.html`). Menu links are `#svc-<id>` hash links that
+  open the matching service on the homepage; they will point to the service
+  pages once those exist.
 - **Blog:** posts live in `_blog/en/` and `_blog/hu/` (same file name = same
   article in both languages). URLs are `/blog/<slug>/` and `/hu/blog/<slug>/`.
   Layouts: `_layouts/default.html`, `_layouts/post.html`; list:
   `_includes/blog-list.html`; styles: `assets/css/blog.css`; UI strings:
   `_data/i18n.yml`. Categories and tags filter the list page
   (`?category=` / `?tag=`). `published: false` keeps a post as a draft.
-- The Blog link in the navigation appears only when a published post exists
-  in that language. `sitemap.xml` is generated and includes posts.
-- Uploads from the panel go to `assets/uploads/` (converted to WebP).
+  Cover images are in `assets/img/blog/` (1600 x 900).
+- The homepage "Latest from the blog" section shows the three newest posts of
+  that language automatically. The Blog link in the navigation appears when a
+  published post exists. `sitemap.xml` is generated and includes posts.

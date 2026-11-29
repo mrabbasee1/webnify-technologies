@@ -1,0 +1,90 @@
+# Service catalogue. Drives the mega menu, the homepage Services section,
+# the footer list and the Service field in both forms (EN + HU).
+- id: ecommerce
+  icon: '<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>'
+  en:
+    name: E-Commerce Solutions
+    tag: Marketplaces and online stores, managed
+    desc: Store and marketplace operations across Amazon, Walmart, eBay, Etsy, Shopify and TikTok Shop. Listings, account health, advertising and growth are handled by one team, so you can focus on the product.
+  hu:
+    name: E-kereskedelmi megoldások
+    tag: Piacterek és webáruházak kezelése
+    desc: Áruház- és piactér-üzemeltetés az Amazon, a Walmart, az eBay, az Etsy, a Shopify és a TikTok Shop felületein. A terméklistákat, a fiók állapotát, a hirdetéseket és a növekedést egy csapat kezeli, így Ön a termékre figyelhet.
+  subs:
+    - { slug: amazon-account-management, en: Amazon Account Management, hu: Amazon-fiókkezelés }
+    - { slug: amazon-private-label, en: Amazon Private Label, hu: Amazon Private Label }
+    - { slug: amazon-wholesale-fba, en: Amazon Wholesale FBA, hu: Amazon Wholesale FBA }
+    - { slug: walmart-account-management, en: Walmart Account Management, hu: Walmart-fiókkezelés }
+    - { slug: walmart-private-label, en: Walmart Private Label, hu: Walmart Private Label }
+    - { slug: walmart-dropshipping, en: Walmart Dropshipping, hu: Walmart Dropshipping }
+    - { slug: walmart-wholesale, en: Walmart Wholesale, hu: Walmart Wholesale }
+    - { slug: ebay-store-management, en: eBay Store Management, hu: eBay-áruház kezelése }
+    - { slug: etsy-store-management, en: Etsy Store Management, hu: Etsy-áruház kezelése }
+    - { slug: shopify-store-development, en: Shopify Store Development, hu: Shopify-áruház fejlesztése }
+    - { slug: tiktok-shop-development, en: TikTok Shop Development, hu: TikTok Shop fejlesztése }
+- id: digital-marketing
+  icon: '<path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>'
+  en:
+    name: Digital Marketing
+    tag: SEO, ads, social, content and email
+    desc: SEO, paid media, social, content, email and conversion optimization planned together around one goal, more of the right customers. Every channel is measured, so you can see what each one brings in.
+  hu:
+    name: Digitális marketing
+    tag: SEO, hirdetések, közösségi média, tartalom és e-mail
+    desc: SEO, fizetett hirdetések, közösségi média, tartalom, e-mail és konverzióoptimalizálás egyetlen cél köré tervezve, hogy több megfelelő vásárlót érjen el. Minden csatornát mérünk, így látható, melyik mit hoz.
+  subs:
+    - { slug: seo, en: Search Engine Optimization (SEO), hu: Keresőoptimalizálás (SEO) }
+    - { slug: ppc-campaigns, en: Pay-Per-Click (PPC) Campaigns, hu: PPC-kampányok }
+    - { slug: social-media-marketing, en: Social Media Marketing, hu: Közösségimédia-marketing }
+    - { slug: content-marketing, en: Content Marketing, hu: Tartalommarketing }
+    - { slug: email-marketing, en: Email Marketing, hu: E-mail marketing }
+    - { slug: conversion-rate-optimization, en: Conversion Rate Optimization (CRO), hu: Konverzióoptimalizálás (CRO) }
+- id: graphic-design
+  icon: '<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>'
+  en:
+    name: Graphic Design
+    tag: Brand, listing and campaign visuals
+    desc: Consistent visuals for your brand, listings and campaigns. From A+ content and brand stories to ad creatives and a full visual identity, everything is designed to look like one brand wherever customers see it.
+  hu:
+    name: Grafikai tervezés
+    tag: Márka-, terméklista- és kampányvizuálok
+    desc: Egységes vizuális megjelenés a márkának, a terméklistáknak és a kampányoknak. Az A+ tartalomtól és a márkatörténettől a hirdetési kreatívokig és a teljes arculatig minden úgy készül, hogy a márka mindenhol egységes legyen.
+  subs:
+    - { slug: a-plus-ebc-content-design, en: A+ / EBC Content Design, hu: A+ / EBC tartalomtervezés }
+    - { slug: listing-store-optimization, en: Listing & Store Optimization, hu: Terméklista- és áruházoptimalizálás }
+    - { slug: brand-story-design, en: Brand Story Design, hu: Márkatörténet-tervezés }
+    - { slug: custom-marketing-materials, en: Custom Marketing Materials, hu: Egyedi marketinganyagok }
+    - { slug: social-media-ad-graphics, en: Social Media & Ad Graphics, hu: Közösségimédia- és hirdetésgrafikák }
+    - { slug: brand-identity-design, en: Brand Identity Design, hu: Márkaarculat-tervezés }
+- id: web-development
+  icon: '<path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/>'
+  en:
+    name: Web Development
+    tag: Custom websites and online stores
+    desc: Custom websites and online stores in clean, fast code, not page-builder templates. We design, build, integrate and maintain, with speed, SEO and conversion built in from the first line.
+  hu:
+    name: Webfejlesztés
+    tag: Egyedi weboldalak és webáruházak
+    desc: Egyedi weboldalak és webáruházak tiszta, gyors kóddal, nem oldalépítő sablonokkal. Tervezünk, építünk, integrálunk és karbantartunk, a sebesség, a SEO és a konverzió pedig az első sortól része a munkának.
+  subs:
+    - { slug: custom-website-development, en: Custom Website Development, hu: Egyedi weboldalfejlesztés }
+    - { slug: ecommerce-store-development, en: E-Commerce Store Development, hu: Webáruház-fejlesztés }
+    - { slug: website-maintenance-optimization, en: Website Maintenance & Optimization, hu: Weboldal-karbantartás és optimalizálás }
+    - { slug: website-builder-integration, en: Website Builder Integration, hu: Weboldalépítő-integráció }
+    - { slug: ai-powered-website-design, en: AI-Powered Website Design, hu: MI-alapú weboldaltervezés }
+- id: gohighlevel-automation
+  icon: '<rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/>'
+  en:
+    name: GoHighLevel Automation
+    tag: Leads, follow-up and bookings in one system
+    desc: Lead capture, follow-up, pipelines, appointments, reviews and payments connected in one GoHighLevel system. Enquiries get answered and followed up automatically instead of slipping through.
+  hu:
+    name: GoHighLevel automatizálás
+    tag: Érdeklődők, utánkövetés és foglalások egy rendszerben
+    desc: Érdeklődőgyűjtés, utánkövetés, értékesítési folyamatok, időpontok, értékelések és fizetések egyetlen GoHighLevel rendszerben összekötve. Az érdeklődők automatikusan választ és utánkövetést kapnak, így senki sem vész el.
+  subs:
+    - { slug: crm-pipeline-setup, en: CRM & Pipeline Setup, hu: CRM és értékesítési folyamat beállítása }
+    - { slug: lead-capture-funnels, en: Lead Capture Funnels, hu: Érdeklődőgyűjtő tölcsérek }
+    - { slug: follow-up-automation, en: Follow-up Automation, hu: Utánkövetés automatizálása }
+    - { slug: appointment-booking, en: Appointment Booking, hu: Időpontfoglalás }
+    - { slug: reviews-reputation, en: Reviews & Reputation, hu: Értékelések és hírnévkezelés }
