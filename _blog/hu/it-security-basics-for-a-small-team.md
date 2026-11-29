@@ -39,4 +39,4 @@ A sürgős fizetési kérés, az e-mailből megnyitott belépőoldal és a vára
 
 ## Hol kezdje
 
-Ha a lista hosszúnak tűnik, az első kettőt tegye meg még ezen a héten. Ezek a mindennapi fióklopások nagy részét megelőzik. Ha weboldalára frissítés és biztonsági átvizsgálás fér, [vegye fel velünk a kapcsolatot](/hu/#contact).
+Ha a lista hosszúnak tűnik, az első kettőt tegye meg még ezen a héten. Ezek a mindennapi fióklopások nagy részét megelőzik. Ha weboldalára frissítés és biztonsági átvizsgálás fér, [vegye fel velünk a kapcsolatot](/hu/contact/).

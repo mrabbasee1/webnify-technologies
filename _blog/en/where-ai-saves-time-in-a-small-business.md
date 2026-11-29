@@ -32,4 +32,4 @@ Most small teams do not need an AI strategy. They need two or three repeated tas
 
 ## The short version
 
-AI works best as an assistant for routine work, with a person checking the output. If you want a chat assistant on your website or automation between your tools, [tell us what you have in mind](/#contact).
+AI works best as an assistant for routine work, with a person checking the output. If you want a chat assistant on your website or automation between your tools, [tell us what you have in mind](/contact/).

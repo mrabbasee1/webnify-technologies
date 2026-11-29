@@ -39,4 +39,4 @@ Write a one-page plan: who to call, where the backups are, how to lock an accoun
 
 ## Where to begin
 
-If this list feels long, do the first two this week. They prevent a large share of everyday account takeovers. If your website needs an update and security review, [get in touch](/#contact).
+If this list feels long, do the first two this week. They prevent a large share of everyday account takeovers. If your website needs an update and security review, [get in touch](/contact/).

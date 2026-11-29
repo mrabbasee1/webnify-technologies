@@ -42,4 +42,4 @@ A Google akkor tekint megfelelőnek egy oldalt, ha a valódi látogatások legal
 
 Egyetlen oldalhoz használja a PageSpeed Insights eszközt, a teljes webhelyhez pedig a Google Search Console Core Web Vitals jelentését. A valós látogatói adat többet számít, mint egyetlen laborpontszám, és 28 napos időablakban frissül, ezért egy javítás megítélésével várjon néhány hetet.
 
-Szeretné, ha átnéznénk weboldala sebességét? [Küldje el az URL-t](/hu/#contact).
+Szeretné, ha átnéznénk weboldala sebességét? [Küldje el az URL-t](/hu/contact/).

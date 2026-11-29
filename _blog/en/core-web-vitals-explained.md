@@ -42,4 +42,4 @@ Google counts a page as passing when at least 75% of real visits meet the target
 
 Use PageSpeed Insights for a single page, and the Core Web Vitals report in Google Search Console for the whole site. Field data (real visitors) matters more than a single lab score, and it updates over a 28-day window, so give a fix a few weeks before judging it.
 
-Want a speed review of your site? [Send us the URL](/#contact).
+Want a speed review of your site? [Send us the URL](/contact/).

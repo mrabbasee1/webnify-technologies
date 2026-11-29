@@ -15,7 +15,7 @@
 {%- assign og_image = site.url | append: "/og.jpg?v=4" -%}
 {%- if page.image -%}{%- assign og_image = site.url | append: page.image -%}{%- endif -%}
 <!doctype html>
-<html lang="{{ lang }}" data-home="{{ home }}">
+<html lang="{{ lang }}" data-home="{{ home }}" data-contact="{{ contact_url }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -40,21 +40,22 @@
 <link rel="shortcut icon" href="/favicon.ico?v=4">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=4">
 <link rel="preload" href="/assets/fonts/sora-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+{%- if lang == "hu" -%}{%- assign contact_url = "/hu/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
 <link rel="stylesheet" href="/assets/css/chrome.css?v=1">
-<link rel="stylesheet" href="/assets/css/blog.css?v=7">
+<link rel="stylesheet" href="/assets/css/blog.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
-{% include site-header.html lang=lang home=home alt_en=alt_en_url alt_hu=alt_hu_url %}
+{% include site-header.html lang=lang home=home contact=contact_url alt_en=alt_en_url alt_hu=alt_hu_url %}
 <main id="main">
 {{ content }}
 </main>
-<section class="bcta"><div class="wrap"><div class="bcta-in">
+{% unless page.hide_cta %}<section class="bcta"><div class="wrap"><div class="bcta-in">
   <h2>{{ t.cta_h }}</h2><p>{{ t.cta_p }}</p>
-  <a class="btn btn-primary" href="{{ home }}#contact">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-</div></div></section>
-{% include site-footer.html lang=lang home=home %}
-<script src="/assets/js/chrome.js?v=2" defer></script>
+  <a class="btn btn-primary" href="{{ contact_url }}">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</div></div></section>{% endunless %}
+{% include site-footer.html lang=lang home=home contact=contact_url %}
+<script src="/assets/js/chrome.js?v=3" defer></script>
 </body>
 </html>

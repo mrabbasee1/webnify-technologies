@@ -1,0 +1,67 @@
+{%- assign L = include.lang -%}
+{%- if L == "hu" -%}
+  {%- assign c_eyebrow = "Kapcsolat" -%}{%- assign c_h1 = "Beszéljünk a projektjéről" -%}{%- assign c_lead = "Írja meg, mivel foglalkozik a vállalkozása, és melyik szolgáltatásra van szüksége. Egy munkanapon belül válaszolunk." -%}
+  {%- assign c_reach = "Elérhetőségeink" -%}{%- assign c_reach_p = "Válassza azt a csatornát, amelyik Önnek kényelmes. Minden üzenetre személyesen válaszolunk." -%}
+  {%- assign c_email = "E-mail" -%}{%- assign c_wa = "WhatsApp" -%}{%- assign c_addr = "Cím" -%}{%- assign c_addr_v = "Lahore, Pakisztán" -%}{%- assign c_reply = "Válaszidő" -%}{%- assign c_reply_v = "Egy munkanapon belül" -%}{%- assign c_follow = "Kövessen minket" -%}
+  {%- assign c_form_h = "Küldjön üzenetet" -%}{%- assign c_form_p = "Néhány adat, és már küldjük is a javaslatunkat." -%}
+  {%- assign f_name = "Név" -%}{%- assign f_name_ph = "Az Ön neve" -%}{%- assign f_mail_ph = "on@email.com" -%}{%- assign f_phone = "Telefon vagy WhatsApp (nem kötelező)" -%}{%- assign f_url = "Weboldal vagy áruház URL" -%}{%- assign f_svc = "Szolgáltatás" -%}{%- assign f_msg = "Meséljen a projektjéről" -%}{%- assign f_msg_ph = "Mit szeretne építeni vagy javítani?" -%}{%- assign f_send = "Üzenet küldése" -%}
+  {%- assign f_ok_h = "Köszönjük!" -%}{%- assign f_ok_p = "Megkaptuk az üzenetét, egy munkanapon belül jelentkezünk." -%}{%- assign f_subject = "Új kapcsolatfelvétel — Webnify Technologies (HU)" -%}
+  {%- assign n_h = "Mi történik ezután?" -%}
+  {%- assign n1_h = "Elolvassuk az üzenetét" -%}{%- assign n1_p = "Egy munkanapon belül válaszolunk, és ha kell, felteszünk néhány tisztázó kérdést." -%}
+  {%- assign n2_h = "Rövid egyeztetés" -%}{%- assign n2_p = "Átbeszéljük a céljait e-mailben, WhatsAppon vagy hívásban, ahogy Önnek kényelmes." -%}
+  {%- assign n3_h = "Terv és ajánlat" -%}{%- assign n3_p = "Világos feladatkört, ütemtervet és ajánlatot kap, kötelezettség nélkül." -%}
+{%- else -%}
+  {%- assign c_eyebrow = "Contact" -%}{%- assign c_h1 = "Let’s talk about your project" -%}{%- assign c_lead = "Tell us about your business and which service you need. We reply within one business day." -%}
+  {%- assign c_reach = "Ways to reach us" -%}{%- assign c_reach_p = "Pick the channel that suits you. Every message gets a personal reply." -%}
+  {%- assign c_email = "Email" -%}{%- assign c_wa = "WhatsApp" -%}{%- assign c_addr = "Address" -%}{%- assign c_addr_v = "Lahore, Pakistan" -%}{%- assign c_reply = "Response time" -%}{%- assign c_reply_v = "Within one business day" -%}{%- assign c_follow = "Follow us" -%}
+  {%- assign c_form_h = "Send us a message" -%}{%- assign c_form_p = "A few details and we will come back with a plan." -%}
+  {%- assign f_name = "Name" -%}{%- assign f_name_ph = "Your name" -%}{%- assign f_mail_ph = "you@email.com" -%}{%- assign f_phone = "Phone or WhatsApp (optional)" -%}{%- assign f_url = "Website or store URL" -%}{%- assign f_svc = "Service" -%}{%- assign f_msg = "Tell us about your project" -%}{%- assign f_msg_ph = "What are you looking to build or improve?" -%}{%- assign f_send = "Send Message" -%}
+  {%- assign f_ok_h = "Thank you!" -%}{%- assign f_ok_p = "We have received your message and will be in touch within one business day." -%}{%- assign f_subject = "New contact page enquiry — Webnify Technologies" -%}
+  {%- assign n_h = "What happens next?" -%}
+  {%- assign n1_h = "We read your message" -%}{%- assign n1_p = "You get a reply within one business day, with a few questions if we need more detail." -%}
+  {%- assign n2_h = "A short conversation" -%}{%- assign n2_p = "We go through your goals by email, WhatsApp or a call, whichever suits you." -%}
+  {%- assign n3_h = "A plan and a quote" -%}{%- assign n3_p = "You receive a clear scope, timeline and quote, with no obligation." -%}
+{%- endif -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ c_eyebrow }}</span>
+  <h1>{{ c_h1 }}</h1>
+  <p>{{ c_lead }}</p>
+</div></section>
+<section class="cp"><div class="wrap cp-grid">
+  <div class="cp-info">
+    <h2>{{ c_reach }}</h2>
+    <p class="cp-sub">{{ c_reach_p }}</p>
+    <a class="cp-item" href="mailto:info@webnifytechnologies.com"><span class="cp-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span><b>{{ c_email }}</b><em>info@webnifytechnologies.com</em></span></a>
+    <a class="cp-item" href="https://wa.me/923251491501" target="_blank" rel="noopener"><span class="cp-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span><b>{{ c_wa }}</b><em>+92 325 1491501</em></span></a>
+    <div class="cp-item"><span class="cp-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>{{ c_addr }}</b><em>{{ c_addr_v }}</em></span></div>
+    <div class="cp-item"><span class="cp-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span><b>{{ c_reply }}</b><em>{{ c_reply_v }}</em></span></div>
+    <div class="cp-follow"><span>{{ c_follow }}</span>
+      <a href="https://www.facebook.com/webnifytechnologies" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      <a href="https://www.linkedin.com/company/webnifytechnologies" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a href="https://www.instagram.com/webnifytechnologies" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+    </div>
+  </div>
+  <div class="cp-form">
+    <h2>{{ c_form_h }}</h2>
+    <p class="cp-sub">{{ c_form_p }}</p>
+    <form class="js-form" data-ok-h="{{ f_ok_h }}" data-ok-p="{{ f_ok_p }}" onsubmit="event.preventDefault();sendForm(this)">
+      <input type="hidden" name="_subject" value="{{ f_subject }}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <div class="row2"><div class="fld"><label for="cf-name">{{ f_name }}</label><input id="cf-name" name="Name" required autocomplete="name" placeholder="{{ f_name_ph }}"></div><div class="fld"><label for="cf-mail">{{ c_email }}</label><input id="cf-mail" name="Email" type="email" required autocomplete="email" placeholder="{{ f_mail_ph }}"></div></div>
+      <div class="row2"><div class="fld"><label for="cf-phone">{{ f_phone }}</label><input id="cf-phone" name="Phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000"></div><div class="fld"><label for="cf-url">{{ f_url }}</label><input id="cf-url" name="Website URL" placeholder="yoursite.com"></div></div>
+      <div class="fld"><label for="cf-svc">{{ f_svc }}</label><select id="cf-svc" name="Service">{% include svc-options.html lang=L %}</select></div>
+      <div class="fld"><label for="cf-msg">{{ f_msg }}</label><textarea id="cf-msg" name="Message" required placeholder="{{ f_msg_ph }}"></textarea></div>
+      <button type="submit" class="btn btn-primary cp-send">{{ f_send }} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+    </form>
+  </div>
+</div></section>
+<section class="cnext"><div class="wrap">
+  <h2>{{ n_h }}</h2>
+  <div class="cnext-grid">
+    <div class="cnext-c"><span>01</span><h3>{{ n1_h }}</h3><p>{{ n1_p }}</p></div>
+    <div class="cnext-c"><span>02</span><h3>{{ n2_h }}</h3><p>{{ n2_p }}</p></div>
+    <div class="cnext-c"><span>03</span><h3>{{ n3_h }}</h3><p>{{ n3_p }}</p></div>
+  </div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ContactPage","name":{{ page.title | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ L }}","mainEntity":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/","email":"info@webnifytechnologies.com","telephone":"+923251491501","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}}}
+</script>

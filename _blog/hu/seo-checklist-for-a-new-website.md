@@ -44,4 +44,4 @@ Egy új weboldal nem kerül az első napon a találatok élére, de az első nap
 
 Az első hetekben figyelje a Search Console indexelési hibáit, majd nézze át, mely keresések hoznak látogatót, és javítsa azokat az oldalakat, amelyek közel vannak az első találati oldalhoz.
 
-Új weboldalt vagy megújítást tervez? [Kérjen tőlünk SEO beállítást](/hu/#contact).
+Új weboldalt vagy megújítást tervez? [Kérjen tőlünk SEO beállítást](/hu/contact/).

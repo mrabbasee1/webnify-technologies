@@ -44,4 +44,4 @@ A new website does not rank on day one, but the setup on day one decides how qui
 
 Watch Search Console for indexing errors during the first weeks, then review which searches bring visitors and improve the pages that are close to the first page.
 
-Planning a new site or a relaunch? [Ask us for an SEO setup](/#contact).
+Planning a new site or a relaunch? [Ask us for an SEO setup](/contact/).

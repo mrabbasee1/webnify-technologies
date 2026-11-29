@@ -35,4 +35,4 @@ With your own store you own the customer relationship: the email list, the brand
 
 Many sellers start where demand already exists, learn which products and prices work, then build their own store so repeat customers buy directly. Keep stock and orders in sync between channels from the start, so growth does not create overselling.
 
-Not sure which fits your product? [Tell us what you sell](/#contact) and we will suggest a setup.
+Not sure which fits your product? [Tell us what you sell](/contact/) and we will suggest a setup.

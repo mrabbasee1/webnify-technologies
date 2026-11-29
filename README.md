@@ -108,3 +108,14 @@ files in this repository.
 - The homepage "Latest from the blog" section shows the three newest posts of
   that language automatically. The Blog link in the navigation appears when a
   published post exists. `sitemap.xml` is generated and includes posts.
+
+## Inner pages
+
+- `contact/` and `hu/contact/` use `_includes/contact-page.html` (same form
+  endpoint as the homepage).
+- Inner pages share the homepage header, mobile menu and footer through
+  `_includes/site-header.html`, `_includes/site-footer.html` and
+  `assets/css/chrome.css`. These three are generated: after changing the
+  homepage header or footer run `python3 _tools/sync_chrome.py`.
+- On the homepage "Contact" scrolls to the contact section; on every other
+  page it opens the contact page.

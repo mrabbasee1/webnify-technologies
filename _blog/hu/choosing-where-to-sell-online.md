@@ -35,4 +35,4 @@ Az **Amazon, a Walmart, az eBay, az Etsy és a TikTok Shop** kész vásárlókö
 
 Sok eladó ott kezd, ahol a kereslet már megvan, megtanulja, mely termékek és árak működnek, majd saját áruházat épít, hogy a visszatérő vásárlók közvetlenül vásároljanak. A készletet és a rendeléseket kezdettől tartsa szinkronban a csatornák között, hogy a növekedés ne vezessen túlértékesítéshez.
 
-Nem biztos benne, melyik illik a termékéhez? [Írja meg, mit értékesít](/hu/#contact), és javaslunk egy felépítést.
+Nem biztos benne, melyik illik a termékéhez? [Írja meg, mit értékesít](/hu/contact/), és javaslunk egy felépítést.

@@ -32,4 +32,4 @@ A legtöbb kis csapatnak nincs szüksége MI-stratégiára. Arra van szüksége,
 
 ## Röviden
 
-Az MI rutinmunkában, asszisztensként működik a legjobban, úgy, hogy az eredményt ember ellenőrzi. Ha chat asszisztenst szeretne a weboldalára, vagy automatizálást az eszközei között, [írja meg, mire gondolt](/hu/#contact).
+Az MI rutinmunkában, asszisztensként működik a legjobban, úgy, hogy az eredményt ember ellenőrzi. Ha chat asszisztenst szeretne a weboldalára, vagy automatizálást az eszközei között, [írja meg, mire gondolt](/hu/contact/).

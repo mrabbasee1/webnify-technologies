@@ -2,7 +2,7 @@
 function wl(l){try{localStorage.setItem('wl',l)}catch(e){}}
 function openM(){document.getElementById('mnav').classList.add('open');document.getElementById('mnavov').classList.add('open');document.body.style.overflow='hidden'}
 function closeM(){document.getElementById('mnav').classList.remove('open');var o=document.getElementById('mnavov');if(o)o.classList.remove('open');document.body.style.overflow=''}
-function openQuote(){location.href=(document.documentElement.getAttribute('data-home')||'/')+'#contact'}
+function openQuote(){location.href=document.documentElement.getAttribute('data-contact')||'/contact/'}
 function toTop(){scrollTo({top:0,behavior:'smooth'})}
 (function(){
   var hdr=document.getElementById('hdr'),ly=0;
@@ -38,3 +38,7 @@ function toTop(){scrollTo({top:0,behavior:'smooth'})}
   if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!raf&&!RM)raf=requestAnimationFrame(draw)}).observe(c);
   resize();draw();var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){cancelAnimationFrame(raf);resize();draw()},200)});
 })();
+/* forms on inner pages: same endpoint as the homepage form */
+function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.style.opacity='.7'}
+  var done=function(){var d=document.createElement('div');d.className='cp-done';var h=document.createElement('h3');h.textContent=f.getAttribute('data-ok-h')||'Thank you!';var p=document.createElement('p');p.textContent=f.getAttribute('data-ok-p')||'';d.appendChild(h);d.appendChild(p);f.replaceWith(d)};
+  fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(done,done)}
