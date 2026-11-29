@@ -103,5 +103,3 @@ h1,h2,h3{font-family:'Sora',sans-serif;color:var(--navy);line-height:1.18;letter
 @media(max-width:640px){.pgrid{grid-template-columns:1fr}.wrap{padding:0 18px}.bhero{padding:48px 0 44px}.phead{padding:40px 0 44px}.prose{font-size:16.5px;padding-top:32px}.prose h2{font-size:24px}.pcover{margin-top:-22px;border-radius:14px}.bf-in{grid-template-columns:1fr;gap:26px}.bcta-in{padding:42px 20px}.bh-logo img{height:34px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* English pages: buttons and navigation links in title case */
-html[lang="en"] .btn,html[lang="en"] .bh-nav a,html[lang="en"] .pc-link,html[lang="en"] .pback,html[lang="en"] .bf-links a{text-transform:capitalize}

@@ -4,8 +4,8 @@ description: "Miben különbözik a saját webáruház az Amazon, a Walmart, az 
 date: 2026-11-10 09:00:00 +0100
 categories: [E-kereskedelem]
 tags: [Shopify, WooCommerce, piacterek]
-image: /assets/img/blog/ecommerce.jpg
-image_alt: "Üzletportál és bevásárlótáska absztrakt illusztrációja"
+image: /assets/img/blog/ecommerce-photo.jpg
+image_alt: "Két üzlettulajdonos laptopot néz egy ruhaüzletben"
 ---
 Online kétféleképpen lehet értékesíteni: saját webáruházban, vagy olyan piactéren, ahol a vásárlók már ott vannak. A legtöbb növekvő márka végül mindkettőt használja, de a sorrend számít.
 

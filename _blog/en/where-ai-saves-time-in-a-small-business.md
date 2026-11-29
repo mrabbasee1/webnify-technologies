@@ -4,8 +4,8 @@ description: "A practical look at the everyday tasks where AI tools pay off for 
 date: 2026-11-26 09:00:00 +0100
 categories: [AI]
 tags: [AI tools, automation, productivity]
-image: /assets/img/blog/ai.jpg
-image_alt: "Abstract illustration of a neural network"
+image: /assets/img/blog/ai-photo.jpg
+image_alt: "Three colleagues looking at an AI visualisation on a laptop"
 ---
 Most small teams do not need an AI strategy. They need two or three repeated tasks to take less time. Start there, measure the result, then decide whether to go further.
 

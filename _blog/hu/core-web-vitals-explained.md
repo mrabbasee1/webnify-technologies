@@ -4,8 +4,8 @@ description: "LCP, INP és CLS közérthetően, a Google által ajánlott célé
 date: 2026-11-18 09:00:00 +0100
 categories: [Webfejlesztés]
 tags: [teljesítmény, Core Web Vitals, oldalsebesség]
-image: /assets/img/blog/web.jpg
-image_alt: "Böngészőablak és sebességmérő absztrakt illusztrációja"
+image: /assets/img/blog/web-photo.jpg
+image_alt: "Fejlesztő két monitoron dolgozik a kódon"
 ---
 A Core Web Vitals három mérőszám, amellyel a Google leírja, milyennek érzi az oldalt egy valódi látogató: milyen gyorsan jelenik meg, milyen gyorsan reagál, és mennyire marad stabil betöltés közben.
 

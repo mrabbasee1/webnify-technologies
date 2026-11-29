@@ -4,8 +4,8 @@ description: "Most break-ins at small companies use simple gaps. These seven hab
 date: 2026-11-22 09:00:00 +0100
 categories: [IT]
 tags: [security, backups, passwords]
-image: /assets/img/blog/it.jpg
-image_alt: "Abstract illustration of a shield and server racks"
+image: /assets/img/blog/it-photo.jpg
+image_alt: "Laptop showing a padlock shield, with a security key and a phone beside it"
 ---
 Attackers rarely pick a small business by name. They scan for easy openings: a reused password, an outdated plugin, an inbox without two-step login. The seven habits below close the most common ones.
 

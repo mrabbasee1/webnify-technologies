@@ -1,6 +1,6 @@
 {%- assign L = include.lang -%}
 {%- if L == "hu" -%}{%- assign m_note = "Nem biztos benne, melyikre van szüksége? Írja meg, mit szeretne elérni." -%}{%- assign m_all = "Összes szolgáltatás" -%}{%- assign m_quote = "Ajánlatkérés" -%}{%- assign m_label = "Szolgáltatások" -%}
-{%- else -%}{%- assign m_note = "Not sure which one you need? Tell us what you want to achieve." -%}{%- assign m_all = "View all services" -%}{%- assign m_quote = "Get a Quote" -%}{%- assign m_label = "Services" -%}{%- endif -%}
+{%- else -%}{%- assign m_note = "Not sure which one you need? Tell us what you want to achieve." -%}{%- assign m_all = "View All Services" -%}{%- assign m_quote = "Get a Quote" -%}{%- assign m_label = "Services" -%}{%- endif -%}
 <div class="mega" id="mega" role="region" aria-label="{{ m_label }}"><div class="mega-in"><div class="mega-cols">
 {%- for s in site.data.services -%}
 {%- assign si = forloop.index0 -%}
