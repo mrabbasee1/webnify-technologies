@@ -42,3 +42,6 @@ function toTop(){scrollTo({top:0,behavior:'smooth'})}
 function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.style.opacity='.7'}
   var done=function(){var d=document.createElement('div');d.className='cp-done';var h=document.createElement('h3');h.textContent=f.getAttribute('data-ok-h')||'Thank you!';var p=document.createElement('p');p.textContent=f.getAttribute('data-ok-p')||'';d.appendChild(h);d.appendChild(p);f.replaceWith(d)};
   fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(done,done)}
+/* WhatsApp chat widget */
+function waToggle(){document.getElementById('wa').classList.toggle('open')}
+function waSend(){var w=document.getElementById('wa'),i=document.getElementById('waMsg'),m=(i.value||'').trim(),t=m||w.getAttribute('data-text')||'';window.open('https://wa.me/923251491501?text='+encodeURIComponent(t),'_blank','noopener');i.value=''}

@@ -28,12 +28,14 @@
 <meta name="theme-color" content="#06183A">
 <meta property="og:type" content="{% if page.collection == 'blog' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="Webnify Technologies">
-<meta property="og:title" content="{{ page.title | default: t.blog_title | escape }}">
+<meta property="og:title" content="{{ meta_title | escape }}">
 <meta property="og:description" content="{{ meta_desc | strip_html | strip_newlines | truncate: 200 | escape }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ og_image }}">
 <meta property="og:locale" content="{% if lang == 'hu' %}hu_HU{% else %}en_US{% endif %}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ meta_title | escape }}">
+<meta name="twitter:description" content="{{ meta_desc | strip_html | strip_newlines | truncate: 200 | escape }}">
 <meta name="twitter:image" content="{{ og_image }}">
 <link rel="icon" type="image/svg+xml" href="/assets/img/site-icon.svg?v=4">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96.png?v=4">
@@ -42,7 +44,7 @@
 <link rel="preload" href="/assets/fonts/sora-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 {%- if lang == "hu" -%}{%- assign contact_url = "/hu/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
-<link rel="stylesheet" href="/assets/css/chrome.css?v=1">
+<link rel="stylesheet" href="/assets/css/chrome.css?v=2">
 <link rel="stylesheet" href="/assets/css/blog.css?v=8">
 </head>
 <body>
@@ -56,6 +58,6 @@
   <a class="btn btn-primary" href="{{ contact_url }}">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
 </div></div></section>{% endunless %}
 {% include site-footer.html lang=lang home=home contact=contact_url %}
-<script src="/assets/js/chrome.js?v=3" defer></script>
+<script src="/assets/js/chrome.js?v=4" defer></script>
 </body>
 </html>
