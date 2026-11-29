@@ -137,3 +137,10 @@ files in this repository.
 - Service FAQs live in `_data/faqs/<category-id>.yml` (three per service, EN + HU). They show on the service page and in FAQPage schema.
 - Google Analytics 4 is off until `ga_id` is set in `_config.yml`. The snippet is `_includes/analytics.html`.
 - `404.html` is the not-found page; it switches to Hungarian text on `/hu/` URLs.
+
+## Quote popup, cookie consent, loader
+
+- The quote popup on inner pages is copied from the homepage by `_tools/sync_chrome.py` (it is part of `_includes/site-footer.html`). `openQuote()` in `assets/js/chrome.js` opens it.
+- `_includes/consent.html` shows the cookie banner and `_includes/analytics.html` loads GA4 only after the visitor accepts. Both are off until `ga_id` is set in `_config.yml`.
+- The loading screen is on the two homepages only and shows once per browser session (`#pl`, inline in `index.html` and `hu/index.html`).
+- Blog covers named `assets/img/blog/cover-<slug>.jpg` are generated placeholders. Replace with a photo and update `image:` in the post.
