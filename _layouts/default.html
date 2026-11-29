@@ -44,13 +44,14 @@
 <link rel="preload" href="/assets/fonts/sora-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 {%- if lang == "hu" -%}{%- assign contact_url = "/hu/contact/" -%}{%- else -%}{%- assign contact_url = "/contact/" -%}{%- endif -%}
 {%- if lang == "hu" -%}{%- assign services_url = "/hu/services/" -%}{%- else -%}{%- assign services_url = "/services/" -%}{%- endif -%}
+{%- if lang == "hu" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- else -%}{%- assign portfolio_url = "/portfolio/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
 <link rel="stylesheet" href="/assets/css/chrome.css?v=3">
-<link rel="stylesheet" href="/assets/css/blog.css?v=9">
+<link rel="stylesheet" href="/assets/css/blog.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
-{% include site-header.html lang=lang home=home contact=contact_url services=services_url alt_en=alt_en_url alt_hu=alt_hu_url %}
+{% include site-header.html lang=lang home=home contact=contact_url services=services_url portfolio=portfolio_url alt_en=alt_en_url alt_hu=alt_hu_url %}
 <main id="main">
 {{ content }}
 </main>
@@ -58,7 +59,7 @@
   <h2>{{ t.cta_h }}</h2><p>{{ t.cta_p }}</p>
   <a class="btn btn-primary" href="{{ contact_url }}">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
 </div></div></section>{% endunless %}
-{% include site-footer.html lang=lang home=home contact=contact_url services=services_url %}
+{% include site-footer.html lang=lang home=home contact=contact_url services=services_url portfolio=portfolio_url %}
 <script src="/assets/js/chrome.js?v=5" defer></script>
 </body>
 </html>
