@@ -45,7 +45,7 @@
     <h2>{{ c_form_h }}</h2>
     <p class="cp-sub">{{ c_form_p }}</p>
     <form class="js-form" data-ok-h="{{ f_ok_h }}" data-ok-p="{{ f_ok_p }}" onsubmit="event.preventDefault();sendForm(this)">
-      <input type="hidden" name="_subject" value="{{ f_subject }}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="{{ f_subject }}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="row2"><div class="fld"><label for="cf-name">{{ f_name }}</label><input id="cf-name" name="Name" required autocomplete="name" placeholder="{{ f_name_ph }}"></div><div class="fld"><label for="cf-mail">{{ c_email }}</label><input id="cf-mail" name="Email" type="email" required autocomplete="email" placeholder="{{ f_mail_ph }}"></div></div>
       <div class="row2"><div class="fld"><label for="cf-phone">{{ f_phone }}</label><input id="cf-phone" name="Phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000"></div><div class="fld"><label for="cf-url">{{ f_url }}</label><input id="cf-url" name="Website URL" placeholder="yoursite.com"></div></div>
       <div class="fld"><label for="cf-svc">{{ f_svc }}</label><select id="cf-svc" name="Service">{% include svc-options.html lang=L %}</select></div>

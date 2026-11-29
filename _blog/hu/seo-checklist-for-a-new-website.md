@@ -1,5 +1,6 @@
 ---
 title: "SEO ellenőrzőlista új weboldalhoz: mit kell beállítani indulás előtt"
+meta_title: "SEO ellenőrzőlista új weboldalhoz indulás előtt | Webnify"
 description: "A technikai és oldalon belüli alapok, amelyek segítik egy új webhely indexelését és megtalálását, abban a sorrendben, ahogy mi is beállítjuk őket."
 date: 2026-11-14 09:00:00 +0100
 categories: [Keresőoptimalizálás]

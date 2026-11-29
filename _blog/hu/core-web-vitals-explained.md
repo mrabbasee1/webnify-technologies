@@ -1,5 +1,6 @@
 ---
 title: "Core Web Vitals érthetően: mit mérnek, és hogyan javíthatók"
+meta_title: "Core Web Vitals érthetően: mérés és javítás | Webnify"
 description: "LCP, INP és CLS közérthetően, a Google által ajánlott célértékek, és azok a javítások, amelyek általában elmozdítják az egyes számokat."
 date: 2026-11-18 09:00:00 +0100
 categories: [Webfejlesztés]

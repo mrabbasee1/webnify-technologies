@@ -9,3 +9,6 @@ layout: default
 <section class="legal"><div class="wrap"><div class="prose">
 {{ content }}
 </div></div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | jsonify }},"description":{{ page.description | default: "" | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ page.lang | default: 'en' }}","isPartOf":{"@id":"{{ site.url }}/#website"},"publisher":{"@id":"{{ site.url }}/#org"}}
+</script>

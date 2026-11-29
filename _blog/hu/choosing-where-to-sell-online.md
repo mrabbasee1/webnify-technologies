@@ -1,5 +1,6 @@
 ---
 title: "Shopify, WooCommerce vagy piactér: hol érdemes online értékesíteni"
+meta_title: "Shopify, WooCommerce vagy piactér: hol érdemes eladni? | Webnify"
 description: "Miben különbözik a saját webáruház az Amazon, a Walmart, az eBay, az Etsy és a TikTok Shop piactereitől, és hogyan döntse el, melyikkel kezdjen."
 date: 2026-11-10 09:00:00 +0100
 categories: [E-kereskedelem]

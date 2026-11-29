@@ -1,5 +1,6 @@
 ---
 title: "Seven IT security basics every small team should have in place"
+meta_title: "Seven IT Security Basics for a Small Team | Webnify"
 description: "Most break-ins at small companies use simple gaps. These seven habits close the common ones without a dedicated IT department."
 date: 2026-11-22 09:00:00 +0100
 categories: [Information Technology]

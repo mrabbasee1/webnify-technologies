@@ -1,5 +1,6 @@
 ---
 title: "Core Web Vitals explained: what they measure and how to improve them"
+meta_title: "Core Web Vitals Explained and How to Improve Them | Webnify"
 description: "LCP, INP and CLS in plain language, the targets Google recommends, and the fixes that usually move each number."
 date: 2026-11-18 09:00:00 +0100
 categories: [Web Development]

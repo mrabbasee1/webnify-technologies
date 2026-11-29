@@ -1,5 +1,6 @@
 ---
 title: "Shopify, WooCommerce or a marketplace: choosing where to sell online"
+meta_title: "Shopify, WooCommerce or a Marketplace: Where to Sell | Webnify"
 description: "How your own store compares with Amazon, Walmart, eBay, Etsy and TikTok Shop, and how to decide which to start with."
 date: 2026-11-10 09:00:00 +0100
 categories: [E-Commerce]

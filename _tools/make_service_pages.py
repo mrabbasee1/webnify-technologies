@@ -15,6 +15,8 @@ for c in svc:
             name = s[lang]; d = det[s['slug']][lang]
             short = re.sub(r'\s*\([A-Z]+\)$', '', name)
             title = (name + ' | Webnify Technologies')
+            if lang == 'hu' and s['hu'] == s['en']:
+                title = name + ' szolgáltatás | Webnify Technologies'
             fm = ['---', 'layout: service', 'lang: ' + lang, 'title: ' + json.dumps(name, ensure_ascii=False),
                   'meta_title: ' + json.dumps(title, ensure_ascii=False), 'description: ' + json.dumps(d, ensure_ascii=False),
                   'cat: ' + c['id'], 'svc: ' + s['slug'], 'alt_en: /services/%s/' % s['slug'], 'alt_hu: /hu/services/%s/' % s['slug'], '---', '']

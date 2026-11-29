@@ -1,5 +1,6 @@
 ---
 title: "Hét IT-biztonsági alapszabály, amelynek minden kis csapatnál működnie kell"
+meta_title: "Hét IT-biztonsági alapszabály kis csapatoknak | Webnify"
 description: "A kisvállalkozásokat érő betörések többsége egyszerű réseket használ ki. Ez a hét szokás IT-részleg nélkül is bezárja a leggyakoribbakat."
 date: 2026-11-22 09:00:00 +0100
 categories: [Informatika]

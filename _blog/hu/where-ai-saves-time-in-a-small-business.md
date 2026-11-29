@@ -1,5 +1,6 @@
 ---
 title: "Hol spórol időt a mesterséges intelligencia egy kisvállalkozásban (és hol nem)"
+meta_title: "Hol spórol időt az MI egy kisvállalkozásban? | Webnify"
 description: "Gyakorlati áttekintés: mely mindennapi feladatoknál térül meg az MI egy kis csapat számára, és melyekhez kell továbbra is ember."
 date: 2026-11-26 09:00:00 +0100
 categories: [Mesterséges intelligencia]

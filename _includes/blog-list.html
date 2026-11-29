@@ -28,3 +28,7 @@ var q=new URLSearchParams(location.search);if(q.get('tag'))apply('tag',q.get('ta
   <p class="bempty">{{ t.empty }}</p>
 {% endif %}
 </div></section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Blog","name":{{ t.blog_title | jsonify }},"description":{{ t.blog_intro | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ lang }}","publisher":{"@id":"{{ site.url }}/#org"},"blogPost":[{% for p in posts %}{"@type":"BlogPosting","headline":{{ p.title | jsonify }},"url":"{{ site.url }}{{ p.url }}","datePublished":"{{ p.date | date_to_xmlschema }}"}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

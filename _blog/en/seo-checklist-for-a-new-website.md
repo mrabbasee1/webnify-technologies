@@ -1,5 +1,6 @@
 ---
 title: "SEO checklist for a new website: what to set up before launch"
+meta_title: "SEO Checklist for a New Website Before Launch | Webnify"
 description: "The technical and on-page basics that help a new site get indexed and found, in the order we set them up."
 date: 2026-11-14 09:00:00 +0100
 categories: [Search Engine Optimization]
