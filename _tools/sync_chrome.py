@@ -39,7 +39,8 @@ for lang, f in (('en', 'index.html'), ('hu', 'hu/index.html')):
     wa = block(s, '<div class="wa"', '<script', include_end=False).rstrip()
     wa_text = re.search(r"t=m\|\|'([^']*)'", s).group(1)
     wa = wa.replace('<div class="wa" id="wa">', '<div class="wa" id="wa" data-text="' + wa_text + '">', 1)
-    foot = foot + '\n' + wa
+    qm = block(s, '<div class="qm" id="qm"', '<div class="wa"', include_end=False).rstrip()
+    foot = foot + '\n' + qm + '\n' + wa
     posts = '{% assign nav_posts = site.blog | where: "lang", "' + lang + '" | where_exp: "p", "p.unlisted != true" %}'
     parts[lang] = (adapt(head + '\n' + mnav, lang), posts + adapt(foot, lang))
 
@@ -50,7 +51,7 @@ for i, name in ((0, 'site-header.html'), (1, 'site-footer.html')):
 # ---- CSS: the rules the header, menus, footer and buttons need ----
 css = re.search(r'<style[^>]*>(.*?)</style>', rd('index.html'), re.S).group(1)
 css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
-KEEP = re.compile(r'(^|[\s,>+~])(header|footer)\b|\.nav\b|\.nav-right|\.mega|\.mnav|\.burger|\.langsw|\.lsw|\.foot\b|\.foot-|\.to-top|\.has-mega|\.lg\b|\.btn|\.fc-ic|\.chev|\.wa\b|\.wa-')
+KEEP = re.compile(r'(^|[\s,>+~])(header|footer)\b|\.nav\b|\.nav-right|\.mega|\.mnav|\.burger|\.langsw|\.lsw|\.foot\b|\.foot-|\.to-top|\.has-mega|\.lg\b|\.btn|\.fc-ic|\.chev|\.wa\b|\.wa-|\.qm\b|\.qm-')
 
 def rules(text):
     out, i, n = [], 0, len(text)

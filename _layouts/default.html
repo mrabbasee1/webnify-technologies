@@ -47,8 +47,8 @@
 {%- if lang == "hu" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- else -%}{%- assign portfolio_url = "/portfolio/" -%}{%- endif -%}
 {%- if lang == "hu" -%}{%- assign about_url = "/hu/about/" -%}{%- else -%}{%- assign about_url = "/about/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
-<link rel="stylesheet" href="/assets/css/chrome.css?v=7">
-<link rel="stylesheet" href="/assets/css/blog.css?v=20">
+<link rel="stylesheet" href="/assets/css/chrome.css?v=8">
+<link rel="stylesheet" href="/assets/css/blog.css?v=21">
 {% include analytics.html %}
 </head>
 <body>
@@ -62,6 +62,7 @@
   <a class="btn btn-primary" href="{{ contact_url }}">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
 </div></div></section>{% endunless %}
 {% include site-footer.html lang=lang home=home contact=contact_url services=services_url portfolio=portfolio_url about=about_url %}
-<script src="/assets/js/chrome.js?v=5" defer></script>
+<script src="/assets/js/chrome.js?v=6" defer></script>
+{% include consent.html lang=lang %}
 </body>
 </html>

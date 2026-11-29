@@ -13,7 +13,7 @@
   {%- assign v1_h = "Világos feladatkör" -%}{%- assign v1_p = "Minden munka jóváhagyott feladatkörrel és ütemtervvel indul." -%}
   {%- assign v2_h = "Egy kapcsolattartó" -%}{%- assign v2_p = "Egy csapattal és egy kapcsolattartóval dolgozik, nem több beszállítóval." -%}
   {%- assign v3_h = "Mérhető eredmények" -%}{%- assign v3_p = "Közérthető riportokban mutatjuk meg, mi készült el, és mit hozott." -%}
-  {%- assign s_btn = "Szolgáltatásaink" -%}{%- assign p_btn = "Munkáink" -%}{%- assign services_url = "/hu/services/" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- assign contact_url = "/hu/contact/" -%}
+  {%- assign s_btn = "Szolgáltatásaink" -%}{%- assign p_btn = "Munkáink" -%}{%- assign services_url = "/hu/services/" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- assign contact_url = "/hu/contact/" -%}{%- assign d_eyebrow = "Amit csinálunk" -%}{%- assign d_h = "Öt szakterület egy csapattól" -%}{%- assign d_n = "szolgáltatás" -%}{%- assign b1 = "Egy csapat" -%}{%- assign b2 = "öt szakterület" -%}{%- assign pr_btn = "Folyamatunk" -%}{%- assign process_url = "/hu/process/" -%}
 {%- else -%}
   {%- assign a_eyebrow = "About" -%}{%- assign a_h1 = "One team to sell, market and build online" -%}{%- assign a_lead = "Webnify Technologies is a full-service e-commerce and digital agency for brands that want to grow online." -%}
   {%- assign w_eyebrow = "Who we are" -%}{%- assign w_h = "An agency that looks after your whole online presence" -%}
@@ -28,7 +28,7 @@
   {%- assign v1_h = "A clear scope" -%}{%- assign v1_p = "Every job starts with an agreed scope and timeline." -%}
   {%- assign v2_h = "One point of contact" -%}{%- assign v2_p = "You deal with one team and one contact, not several vendors." -%}
   {%- assign v3_h = "Measurable results" -%}{%- assign v3_p = "Plain-language reports show what was done and what it brought in." -%}
-  {%- assign s_btn = "Our Services" -%}{%- assign p_btn = "Our Work" -%}{%- assign services_url = "/services/" -%}{%- assign portfolio_url = "/portfolio/" -%}{%- assign contact_url = "/contact/" -%}
+  {%- assign s_btn = "Our Services" -%}{%- assign p_btn = "Our Work" -%}{%- assign services_url = "/services/" -%}{%- assign portfolio_url = "/portfolio/" -%}{%- assign contact_url = "/contact/" -%}{%- assign d_eyebrow = "What we do" -%}{%- assign d_h = "Five areas of work from one team" -%}{%- assign d_n = "services" -%}{%- assign b1 = "One team" -%}{%- assign b2 = "five service areas" -%}{%- assign pr_btn = "See Our Process" -%}{%- assign process_url = "/process/" -%}
 {%- endif -%}
 <section class="bhero"><div class="wrap">
   <span class="eyebrow">{{ a_eyebrow }}</span>
@@ -36,7 +36,7 @@
   <p>{{ a_lead }}</p>
 </div></section>
 <section class="ab"><div class="wrap ab-grid">
-  <div class="ab-img"><img src="/assets/img/pages/about-team.webp" alt="{{ w_h }}" decoding="async" width="1000" height="1000"></div>
+  <div class="ab-img"><img src="/assets/img/pages/about-team.webp" alt="{{ w_h }}" decoding="async" width="1000" height="1000"><span class="ab-badge"><b>{{ b1 }}</b>{{ b2 }}</span></div>
   <div class="ab-text">
     <span class="eyebrow eyebrow-ink">{{ w_eyebrow }}</span>
     <h2>{{ w_h }}</h2>
@@ -44,6 +44,14 @@
     <p>{{ w_p2 }}</p>
     <div class="ab-stats"><div><b>5+</b><span>{{ st1 }}</span></div><div><b>250+</b><span>{{ st2 }}</span></div><div><b>12</b><span>{{ st3 }}</span></div></div>
     <div class="ab-btns"><a class="btn btn-primary" href="{{ services_url }}">{{ s_btn }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn btn-line" href="{{ portfolio_url }}">{{ p_btn }}</a></div>
+  </div>
+</div></section>
+<section class="abs"><div class="wrap">
+  <div class="abs-head"><span class="eyebrow eyebrow-ink">{{ d_eyebrow }}</span><h2>{{ d_h }}</h2></div>
+  <div class="abs-grid">
+  {%- for c in site.data.services %}
+    <a class="abs-c" href="{{ services_url }}#{{ c.id }}"><span class="abs-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ c.icon }}</svg></span><h3>{{ c[L].name }}</h3><p>{{ c[L].tag }}</p><span class="abs-n">{{ c.subs.size }} {{ d_n }} <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a>
+  {%- endfor %}
   </div>
 </div></section>
 <section class="fd"><div class="wrap fd-grid">
@@ -64,6 +72,7 @@
     <div class="cnext-c"><span>02</span><h3>{{ v2_h }}</h3><p>{{ v2_p }}</p></div>
     <div class="cnext-c"><span>03</span><h3>{{ v3_h }}</h3><p>{{ v3_p }}</p></div>
   </div>
+  <div class="hb-cta"><a class="btn btn-line" href="{{ process_url }}">{{ pr_btn }}</a></div>
 </div></section>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AboutPage","name":{{ page.title | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ L }}","mainEntity":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/","founder":{"@type":"Person","name":"Muhammad Asmar","jobTitle":"Founder","image":"{{ site.url }}/assets/img/founder-muhammad-asmar.webp"}}}

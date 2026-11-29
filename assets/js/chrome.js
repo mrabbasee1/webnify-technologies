@@ -2,7 +2,9 @@
 function wl(l){try{localStorage.setItem('wl',l)}catch(e){}}
 function openM(){document.getElementById('mnav').classList.add('open');document.getElementById('mnavov').classList.add('open');document.body.style.overflow='hidden'}
 function closeM(){document.getElementById('mnav').classList.remove('open');var o=document.getElementById('mnavov');if(o)o.classList.remove('open');document.body.style.overflow=''}
-function openQuote(){location.href=document.documentElement.getAttribute('data-contact')||'/contact/'}
+function openQuote(){var q=document.getElementById('qm');if(!q){location.href=document.documentElement.getAttribute('data-contact')||'/contact/';return}q.classList.add('open');q.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var i=q.querySelector('input[name=Name]');if(i)setTimeout(function(){i.focus()},60)}
+function closeQuote(){var q=document.getElementById('qm');if(!q)return;q.classList.remove('open');q.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+addEventListener('keydown',function(e){if(e.key==='Escape')closeQuote()});
 function toTop(){scrollTo({top:0,behavior:'smooth'})}
 (function(){
   var hdr=document.getElementById('hdr'),ly=0;
@@ -40,7 +42,7 @@ function toTop(){scrollTo({top:0,behavior:'smooth'})}
 })();
 /* forms on inner pages: same endpoint as the homepage form */
 function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.style.opacity='.7'}
-  var done=function(){var d=document.createElement('div');d.className='cp-done';var h=document.createElement('h3');h.textContent=f.getAttribute('data-ok-h')||'Thank you!';var p=document.createElement('p');p.textContent=f.getAttribute('data-ok-p')||'';d.appendChild(h);d.appendChild(p);f.replaceWith(d)};
+  var done=function(){var d=document.createElement('div');d.className='cp-done';var h=document.createElement('h3');var hu=document.documentElement.lang==='hu';h.textContent=f.getAttribute('data-ok-h')||(hu?'Köszönjük!':'Thank you!');var p=document.createElement('p');p.textContent=f.getAttribute('data-ok-p')||(hu?'Megkaptuk üzenetét, és egy munkanapon belül jelentkezünk.':'We have received your message and will be in touch within one business day.');d.appendChild(h);d.appendChild(p);f.replaceWith(d)};
   fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(done,done)}
 /* WhatsApp chat widget */
 function waToggle(){document.getElementById('wa').classList.toggle('open')}
