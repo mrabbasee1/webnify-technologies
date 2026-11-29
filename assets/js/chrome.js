@@ -17,18 +17,24 @@ function toTop(){scrollTo({top:0,behavior:'smooth'})}
     a.addEventListener('click',function(e){if(matchMedia('(hover:none)').matches&&!li.classList.contains('open')){e.preventDefault();set(true)}});
     addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);a.focus()}});
     document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});}
-  /* banner: slow connected-dots network, paused off screen and for reduced motion */
-  var host=document.querySelector('.bhero,.phead');
-  if(!host||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  /* banner: the same connected-dots network as the homepage hero, with cursor interaction */
+  var host=document.querySelector('.bhero,.phead');if(!host)return;
   var c=document.createElement('canvas');c.className='bnet';c.setAttribute('aria-hidden','true');host.insertBefore(c,host.firstChild);
-  var x=c.getContext('2d'),W=0,H=0,P=[],vis=true,run=false,D=Math.min(devicePixelRatio||1,2);
-  function size(){W=host.offsetWidth;H=host.offsetHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);var n=Math.max(18,Math.min(70,Math.round(W*H/16000)));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:1+Math.random()*1.6})}
-  function tick(){if(!vis){run=false;return}x.clearRect(0,0,W,H);var i,j,p,q,dx,dy,d;
-    for(i=0;i<P.length;i++){p=P[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
-      for(j=i+1;j<P.length;j++){q=P[j];dx=p.x-q.x;dy=p.y-q.y;d=dx*dx+dy*dy;if(d<19600){x.strokeStyle='rgba(0,229,255,'+(.2*(1-d/19600)).toFixed(3)+')';x.lineWidth=1;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
-      x.fillStyle='rgba(125,243,255,.6)';x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}
-    requestAnimationFrame(tick)}
-  size();addEventListener('resize',size);
-  if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!run){run=true;requestAnimationFrame(tick)}}).observe(host);
-  run=true;requestAnimationFrame(tick);
+  var ctx=c.getContext('2d'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches,w=0,h=0,pts=[],raf=0,dpr=Math.min(devicePixelRatio||1,2),mx=null,my=null,GRAB=185,vis=true;
+  function resize(){var r=c.getBoundingClientRect();w=r.width;h=r.height;c.width=w*dpr;c.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.round(Math.min(104,Math.max(40,w*h/9000)));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28})}
+  host.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+  host.addEventListener('mouseleave',function(){mx=my=null});
+  function draw(){ctx.clearRect(0,0,w,h);var i,j,p,q,dx,dy,d,o,sp;
+    for(i=0;i<pts.length;i++){p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+      if(mx!=null){dx=mx-p.x;dy=my-p.y;d=Math.hypot(dx,dy)||1;if(d<GRAB){p.vx+=dx/d*.013;p.vy+=dy/d*.013}}
+      sp=Math.hypot(p.vx,p.vy);if(sp>1.3){p.vx*=1.3/sp;p.vy*=1.3/sp}}
+    for(i=0;i<pts.length;i++)for(j=i+1;j<pts.length;j++){p=pts[i];q=pts[j];d=Math.hypot(p.x-q.x,p.y-q.y);
+      if(d<138){o=(1-d/138)*.55;ctx.strokeStyle='rgba(0,229,255,'+o.toFixed(3)+')';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}}
+    if(mx!=null){for(i=0;i<pts.length;i++){p=pts[i];d=Math.hypot(mx-p.x,my-p.y);if(d<GRAB){o=(1-d/GRAB)*.8;ctx.strokeStyle='rgba(125,243,255,'+o.toFixed(3)+')';ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mx,my);ctx.stroke()}}
+      ctx.fillStyle='rgba(125,243,255,.95)';ctx.beginPath();ctx.arc(mx,my,3,0,6.283);ctx.fill()}
+    for(i=0;i<pts.length;i++){p=pts[i];ctx.fillStyle='rgba(160,205,255,.62)';ctx.beginPath();ctx.arc(p.x,p.y,1.8,0,6.283);ctx.fill()}
+    if(!RM&&vis)raf=requestAnimationFrame(draw);else raf=0}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!raf&&!RM)raf=requestAnimationFrame(draw)}).observe(c);
+  resize();draw();var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){cancelAnimationFrame(raf);resize();draw()},200)});
 })();
