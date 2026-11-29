@@ -5,12 +5,12 @@ layout: default
 {%- if lang == "hu" -%}{%- assign blog_url = "/hu/blog/" -%}{%- else -%}{%- assign blog_url = "/blog/" -%}{%- endif -%}
 {%- assign words = content | strip_html | number_of_words -%}{%- assign mins = words | divided_by: 200 | plus: 1 -%}
 <article class="post">
-  <header class="phead"><div class="wrap wrap-n">
+  <div class="phead"><div class="wrap wrap-n">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ blog_url }}">{{ t.blog }}</a>{% for c in page.categories limit: 1 %}<span aria-hidden="true">/</span><a href="{{ blog_url }}?category={{ c | slugify }}">{{ c | escape }}</a>{% endfor %}</nav>
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="plede">{{ page.description | escape }}</p>{% endif %}
     <div class="pmeta"><span>{{ t.by }} {{ page.author | default: "Webnify Technologies" | escape }}</span><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if lang == "hu" %}{{ page.date | date: "%Y. %m. %d." }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time><span>{{ mins }} {{ t.min }}</span></div>
-  </div></header>
+  </div></div>
   <div class="wrap wrap-n">
     {% if page.image %}<figure class="pcover"><img src="{{ page.image | escape }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high" decoding="async"></figure>{% endif %}
     <div class="prose">
