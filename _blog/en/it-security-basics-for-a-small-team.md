@@ -2,7 +2,7 @@
 title: "Seven IT security basics every small team should have in place"
 description: "Most break-ins at small companies use simple gaps. These seven habits close the common ones without a dedicated IT department."
 date: 2026-11-22 09:00:00 +0100
-categories: [IT]
+categories: [Information Technology]
 tags: [security, backups, passwords]
 image: /assets/img/blog/it-photo.jpg
 image_alt: "Laptop showing a padlock shield, with a security key and a phone beside it"

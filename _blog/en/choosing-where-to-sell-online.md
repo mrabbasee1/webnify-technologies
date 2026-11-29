@@ -2,7 +2,7 @@
 title: "Shopify, WooCommerce or a marketplace: choosing where to sell online"
 description: "How your own store compares with Amazon, Walmart, eBay, Etsy and TikTok Shop, and how to decide which to start with."
 date: 2026-11-10 09:00:00 +0100
-categories: [E-commerce]
+categories: [E-Commerce]
 tags: [Shopify, WooCommerce, marketplaces]
 image: /assets/img/blog/ecommerce-photo.jpg
 image_alt: "Two shop owners looking at a laptop in a clothing store"

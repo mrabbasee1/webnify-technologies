@@ -2,7 +2,7 @@
 title: "Where AI saves time in a small business (and where it does not)"
 description: "A practical look at the everyday tasks where AI tools pay off for a small team, and the ones that still need a person."
 date: 2026-11-26 09:00:00 +0100
-categories: [AI]
+categories: [Artificial Intelligence]
 tags: [AI tools, automation, productivity]
 image: /assets/img/blog/ai-photo.jpg
 image_alt: "Three colleagues looking at an AI visualisation on a laptop"

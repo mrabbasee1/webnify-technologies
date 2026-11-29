@@ -2,7 +2,7 @@
 title: "Hét IT-biztonsági alapszabály, amelynek minden kis csapatnál működnie kell"
 description: "A kisvállalkozásokat érő betörések többsége egyszerű réseket használ ki. Ez a hét szokás IT-részleg nélkül is bezárja a leggyakoribbakat."
 date: 2026-11-22 09:00:00 +0100
-categories: [IT]
+categories: [Informatika]
 tags: [biztonság, biztonsági mentés, jelszavak]
 image: /assets/img/blog/it-photo.jpg
 image_alt: "Lakatot és pajzsot mutató laptop, mellette biztonsági kulcs és telefon"

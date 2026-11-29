@@ -9,7 +9,7 @@ en:
   menu: Menu
   blog_title: Webnify Blog
   blog_meta_title: "Blog: Web Development, CMS and SEO | Webnify Technologies"
-  blog_intro: Practical guides on AI, IT, web development, SEO and e-commerce from the Webnify team.
+  blog_intro: Practical guides on artificial intelligence, information technology, web development, search engine optimization and e-commerce from the Webnify team.
   all: All
   empty: New articles are on the way. Check back soon.
   no_match: No articles in this topic yet.
@@ -36,7 +36,7 @@ hu:
   menu: Menü
   blog_title: Webnify Blog
   blog_meta_title: "Blog: webfejlesztés, CMS és SEO | Webnify Technologies"
-  blog_intro: Gyakorlati útmutatók MI, IT, webfejlesztés, SEO és e-kereskedelem témában a Webnify csapatától.
+  blog_intro: Gyakorlati útmutatók mesterséges intelligencia, informatika, webfejlesztés, keresőoptimalizálás és e-kereskedelem témában a Webnify csapatától.
   all: Összes
   empty: Hamarosan új cikkekkel jelentkezünk.
   no_match: Ebben a témában még nincs cikk.

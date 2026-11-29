@@ -2,7 +2,7 @@
 title: "SEO checklist for a new website: what to set up before launch"
 description: "The technical and on-page basics that help a new site get indexed and found, in the order we set them up."
 date: 2026-11-14 09:00:00 +0100
-categories: [SEO]
+categories: [Search Engine Optimization]
 tags: [SEO, on-page SEO, technical SEO]
 image: /assets/img/blog/seo-photo.jpg
 image_alt: "Printed analytics charts next to a laptop"

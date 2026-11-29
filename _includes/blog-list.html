@@ -10,7 +10,7 @@
 </div></section>
 <section class="blist"><div class="wrap">
 {% if posts.size > 0 %}
-  {% if cats.size > 0 %}<div class="bfilter" id="bfilter" role="group" aria-label="{{ t.blog }}"><button type="button" class="fchip active" data-f="">{{ t.all }}</button>{% for c in cats %}<button type="button" class="fchip" data-f="{{ c | slugify }}">{{ c | escape }}</button>{% endfor %}</div>{% endif %}
+  {% if cats.size > 0 %}<div class="bfilter" id="bfilter" role="group" aria-label="{{ t.blog }}"><button type="button" class="fchip active" data-f="">{{ t.all }} <span class="fchip-n">{{ posts.size }}</span></button>{% for c in cats %}{% assign cn = 0 %}{% for p in posts %}{% if p.categories contains c %}{% assign cn = cn | plus: 1 %}{% endif %}{% endfor %}<button type="button" class="fchip" data-f="{{ c | slugify }}">{{ c | escape }} <span class="fchip-n">{{ cn }}</span></button>{% endfor %}</div>{% endif %}
   <p class="bnote" id="bnote" hidden></p>
   <div class="pgrid" id="pgrid">
   {% for p in posts %}{% include post-card.html post=p lang=lang read=t.read %}{% endfor %}

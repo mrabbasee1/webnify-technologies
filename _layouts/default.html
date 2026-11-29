@@ -15,7 +15,7 @@
 {%- assign og_image = site.url | append: "/og.jpg?v=4" -%}
 {%- if page.image -%}{%- assign og_image = site.url | append: page.image -%}{%- endif -%}
 <!doctype html>
-<html lang="{{ lang }}">
+<html lang="{{ lang }}" data-home="{{ home }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -40,25 +40,13 @@
 <link rel="shortcut icon" href="/favicon.ico?v=4">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=4">
 <link rel="preload" href="/assets/fonts/sora-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/blog.css?v=5">
+{%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
+<link rel="stylesheet" href="/assets/css/chrome.css?v=1">
+<link rel="stylesheet" href="/assets/css/blog.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
-<header class="bh" id="bh"><div class="wrap bh-in">
-  <a class="bh-logo" href="{{ home }}"><img src="/assets/img/logo.svg" width="1221" height="266" alt="Webnify Technologies"></a>
-  <nav class="bh-nav" id="bhnav" aria-label="Main">
-    <a href="{{ home }}">{{ t.home }}</a>
-    <a href="{{ home }}#services">{{ t.services }}</a>
-    <a href="{{ home }}#work">{{ t.portfolio }}</a>
-    <a href="{{ blog_url }}" aria-current="page">{{ t.blog }}</a>
-    <a href="{{ home }}#contact">{{ t.contact }}</a>
-  </nav>
-  <div class="bh-right">
-    <div class="langsw" aria-label="Language"><a class="lsw{% if lang == 'en' %} active{% endif %}" href="{{ alt_en | default: '/blog/' }}" hreflang="en">EN</a><a class="lsw{% if lang == 'hu' %} active{% endif %}" href="{{ alt_hu | default: '/hu/blog/' }}" hreflang="hu">HU</a></div>
-    <a class="btn btn-primary bh-cta" href="{{ home }}#contact">{{ t.quote }}</a>
-    <button class="bh-burger" type="button" aria-label="{{ t.menu }}" aria-expanded="false" aria-controls="bhnav" onclick="var n=document.getElementById('bh');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
-  </div>
-</div></header>
+{% include site-header.html lang=lang home=home alt_en=alt_en_url alt_hu=alt_hu_url %}
 <main id="main">
 {{ content }}
 </main>
@@ -66,10 +54,7 @@
   <h2>{{ t.cta_h }}</h2><p>{{ t.cta_p }}</p>
   <a class="btn btn-primary" href="{{ home }}#contact">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
 </div></div></section>
-<footer class="bf"><div class="wrap bf-in">
-  <div class="bf-brand"><img src="/assets/img/logo.svg" width="1221" height="266" alt="Webnify Technologies" loading="lazy"><p>{{ t.foot_tag }}</p></div>
-  <nav class="bf-links" aria-label="Footer"><a href="{{ home }}#services">{{ t.services }}</a><a href="{{ home }}#work">{{ t.portfolio }}</a><a href="{{ blog_url }}">{{ t.blog }}</a><a href="{{ home }}#about">{{ t.about }}</a><a href="{{ home }}#contact">{{ t.contact }}</a></nav>
-  <div class="bf-contact"><a href="mailto:info@webnifytechnologies.com">info@webnifytechnologies.com</a><a href="https://wa.me/923251491501" rel="noopener">+92 325 1491501</a><span>Lahore, Pakistan</span></div>
-</div><div class="wrap bf-bottom">© {{ site.time | date: "%Y" }} Webnify Technologies. {{ t.rights }}</div></footer>
+{% include site-footer.html lang=lang home=home %}
+<script src="/assets/js/chrome.js?v=1" defer></script>
 </body>
 </html>
