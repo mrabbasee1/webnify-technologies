@@ -1,6 +1,8 @@
 # Jekyll config. GitHub Pages builds the site from this on every push to main.
 title: Webnify Technologies
 url: https://www.webnifytechnologies.com
+# Google Analytics 4 measurement ID. Leave empty to keep analytics off.
+ga_id: ""
 markdown: kramdown
 kramdown:
   input: GFM

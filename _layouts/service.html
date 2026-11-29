@@ -5,11 +5,11 @@ layout: default
 {%- for c in site.data.services -%}{%- if c.id == page.cat -%}{%- assign cat = c -%}{%- for x in c.subs -%}{%- if x.slug == page.svc -%}{%- assign sub = x -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}
 {%- if L == "hu" -%}
   {%- assign base = "/hu/services/" -%}{%- assign contact_url = "/hu/contact/" -%}{%- assign t_svc = "Szolgáltatások" -%}{%- assign t_inc = "Mit tartalmaz" -%}{%- assign t_quote = "Ajánlatot kérek" -%}{%- assign t_side_h = "Kérjen ajánlatot erre a szolgáltatásra" -%}{%- assign t_side_p = "Írja meg, hol tart most és mit szeretne elérni. Egy munkanapon belül válaszolunk, tervvel és ajánlattal." -%}
-  {%- assign t_how = "Hogyan dolgozunk" -%}{%- assign h1 = "Felmérés" -%}{%- assign h1p = "Megismerjük a céljait, és átnézzük a jelenlegi fiókját, áruházát vagy weboldalát." -%}{%- assign h2 = "Terv és jóváhagyás" -%}{%- assign h2p = "Világos feladatkört, ütemtervet és ajánlatot kap, amelyet a kezdés előtt hagy jóvá." -%}{%- assign h3 = "Megvalósítás és riport" -%}{%- assign h3p = "Elvégezzük a munkát, rendszeresen tájékoztatjuk, és megmutatjuk az eredményeket." -%}
+  {%- assign t_faq = "Gyakori kérdések" -%}{%- assign t_faq_p = "Rövid válaszok azokra a kérdésekre, amelyeket a leggyakrabban kapunk erről a szolgáltatásról." -%}{%- assign t_how = "Hogyan dolgozunk" -%}{%- assign h1 = "Felmérés" -%}{%- assign h1p = "Megismerjük a céljait, és átnézzük a jelenlegi fiókját, áruházát vagy weboldalát." -%}{%- assign h2 = "Terv és jóváhagyás" -%}{%- assign h2p = "Világos feladatkört, ütemtervet és ajánlatot kap, amelyet a kezdés előtt hagy jóvá." -%}{%- assign h3 = "Megvalósítás és riport" -%}{%- assign h3p = "Elvégezzük a munkát, rendszeresen tájékoztatjuk, és megmutatjuk az eredményeket." -%}
   {%- assign t_rel = "További szolgáltatások ebben a kategóriában" -%}{%- assign t_more = "Részletek" -%}{%- assign t_all = "Összes szolgáltatás" -%}{%- assign t_b1 = "Válasz egy munkanapon belül" -%}{%- assign t_b2 = "Jóváhagyott feladatkör a kezdés előtt" -%}{%- assign t_b3 = "Egy csapat, egy kapcsolattartó" -%}
 {%- else -%}
   {%- assign base = "/services/" -%}{%- assign contact_url = "/contact/" -%}{%- assign t_svc = "Services" -%}{%- assign t_inc = "What is included" -%}{%- assign t_quote = "Get a Quote" -%}{%- assign t_side_h = "Get a quote for this service" -%}{%- assign t_side_p = "Tell us where you are now and what you want to achieve. We reply within one business day with a plan and a quote." -%}
-  {%- assign t_how = "How we work" -%}{%- assign h1 = "Discovery" -%}{%- assign h1p = "We learn your goals and review your current account, store or website." -%}{%- assign h2 = "Plan and approval" -%}{%- assign h2p = "You get a clear scope, timeline and quote, and approve them before we start." -%}{%- assign h3 = "Delivery and reporting" -%}{%- assign h3p = "We do the work, keep you updated and show you the results." -%}
+  {%- assign t_faq = "Frequently asked questions" -%}{%- assign t_faq_p = "Short answers to the questions we hear most about this service." -%}{%- assign t_how = "How we work" -%}{%- assign h1 = "Discovery" -%}{%- assign h1p = "We learn your goals and review your current account, store or website." -%}{%- assign h2 = "Plan and approval" -%}{%- assign h2p = "You get a clear scope, timeline and quote, and approve them before we start." -%}{%- assign h3 = "Delivery and reporting" -%}{%- assign h3p = "We do the work, keep you updated and show you the results." -%}
   {%- assign t_rel = "More services in this category" -%}{%- assign t_more = "Learn More" -%}{%- assign t_all = "All Services" -%}{%- assign t_b1 = "Reply within one business day" -%}{%- assign t_b2 = "Scope approved before we start" -%}{%- assign t_b3 = "One team, one point of contact" -%}
 {%- endif -%}
 {%- assign det = site.data.service_details[sub.slug][L] -%}{%- assign inc = site.data.service_includes[sub.slug][L] -%}
@@ -41,6 +41,11 @@ layout: default
     <div class="cnext-c"><span>03</span><h3>{{ h3 }}</h3><p>{{ h3p }}</p></div>
   </div>
 </div></section>
+{%- assign faqs = site.data.faqs[cat.id][sub.slug][L] -%}
+{% if faqs %}<section class="sfaq"><div class="wrap sfaq-grid">
+  <div><span class="eyebrow eyebrow-ink">FAQ</span><h2>{{ t_faq }}</h2><p class="sfaq-lead">{{ t_faq_p }}</p></div>
+  <div class="sfaq-list">{% for f in faqs %}<details class="fq"{% if forloop.first %} open{% endif %}><summary>{{ f.q }}<span class="fq-ic" aria-hidden="true"></span></summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+</div></section>{% endif %}
 <section class="scat"><div class="wrap">
   <h2 class="sv-rel-h">{{ t_rel }}</h2>
   <div class="sgrid">
@@ -52,5 +57,5 @@ layout: default
   <div class="hb-cta"><a class="btn btn-line" href="{{ base }}">{{ t_all }}</a></div>
 </div></section>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Service","name":{{ sub[L] | jsonify }},"description":{{ det | jsonify }},"serviceType":{{ cat.en.name | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":"Worldwide","provider":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ t_svc | jsonify }},"item":"{{ site.url }}{{ base }}"},{"@type":"ListItem","position":2,"name":{{ cat[L].name | jsonify }},"item":"{{ site.url }}{{ base }}#{{ cat.id }}"},{"@type":"ListItem","position":3,"name":{{ sub[L] | jsonify }}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Service","name":{{ sub[L] | jsonify }},"description":{{ det | jsonify }},"serviceType":{{ cat.en.name | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":"Worldwide","provider":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/"}}{% if faqs %},{"@type":"FAQPage","mainEntity":[{% for f in faqs %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endif %},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ t_svc | jsonify }},"item":"{{ site.url }}{{ base }}"},{"@type":"ListItem","position":2,"name":{{ cat[L].name | jsonify }},"item":"{{ site.url }}{{ base }}#{{ cat.id }}"},{"@type":"ListItem","position":3,"name":{{ sub[L] | jsonify }}}]}]}
 </script>

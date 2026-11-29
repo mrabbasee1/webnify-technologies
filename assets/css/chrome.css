@@ -129,5 +129,6 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 .foot-legal a:hover{color:var(--accent-hi)}
 @media(max-width:640px){.foot-legal{margin-left:0;width:100%;flex-direction:column;gap:10px}}
 @media(max-width:980px){.lsw{min-height:32px;display:inline-flex;align-items:center}.foot-legal a{padding:6px 0}.wa-x{min-width:32px;min-height:32px}.fc a,.foot a[href^="mailto"],.foot a[href^="tel"]{padding:4px 0}}
+@media(max-width:980px){.foot a[href^="tel"],.foot a[href^="https://wa.me"]{padding:5px 0}}
 @keyframes wapulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 @keyframes hdrIn{from{transform:translate3d(0,-100%,0)}to{transform:none}}

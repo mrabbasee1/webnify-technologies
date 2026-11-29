@@ -1,0 +1,26 @@
+{%- assign L = include.lang -%}{%- assign d = site.data.process[L] -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ d.eyebrow }}</span>
+  <h1>{{ d.h1 }}</h1>
+  <p>{{ d.lead }}</p>
+</div></section>
+<section class="pr"><div class="wrap">
+  <h2 class="pr-h">{{ d.steps_h }}</h2>
+  <ol class="pr-steps">
+  {%- for s in d.steps %}
+    <li class="pr-step"><span class="pr-n" aria-hidden="true">0{{ forloop.index }}</span>
+      <div class="pr-body"><h3>{{ s.t }}</h3><p>{{ s.p }}</p></div>
+      <div class="pr-get"><span>{{ d.get }}</span><ul>{% for b in s.b %}<li>{{ b }}</li>{% endfor %}</ul></div>
+    </li>
+  {%- endfor %}
+  </ol>
+</div></section>
+<section class="cnext pr-two"><div class="wrap">
+  <div class="pr-cards">
+    <div class="cnext-c"><h2>{{ d.need_h }}</h2><ul class="pr-list">{% for b in d.need %}<li>{{ b }}</li>{% endfor %}</ul></div>
+    <div class="cnext-c"><h2>{{ d.keep_h }}</h2><ul class="pr-list">{% for b in d.keep %}<li>{{ b }}</li>{% endfor %}</ul></div>
+  </div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":{{ d.h1 | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ L }}","isPartOf":{"@id":"{{ site.url }}/#website"},"publisher":{"@id":"{{ site.url }}/#org"}}
+</script>

@@ -1,0 +1,166 @@
+# Three questions per service, EN + HU. Shown on the service page and in FAQPage schema.
+amazon-account-management:
+  en:
+    - q: "What does Amazon account management cover?"
+      a: "The day-to-day running of your Seller Central account: listings, inventory planning, advertising, account health and customer messages, with a regular report on what changed."
+    - q: "Can you take over an account that already has problems?"
+      a: "Yes. We start with an account audit, rank the issues such as suppressed listings or policy warnings, and work through them before we push for growth."
+    - q: "Do I keep ownership of my Amazon account?"
+      a: "Yes. The account stays in your name. We work through user permissions that you grant and can remove at any time."
+  hu:
+    - q: "Mit foglal magában az Amazon-fiókkezelés?"
+      a: "A Seller Central fiók napi működtetését: terméklisták, készlettervezés, hirdetések, fiókállapot és vásárlói üzenetek, rendszeres riporttal a változásokról."
+    - q: "Át tudnak venni olyan fiókot, amelyben már vannak problémák?"
+      a: "Igen. Fiókaudittal kezdünk, fontossági sorrendbe állítjuk a hibákat, például a letiltott terméklistákat vagy a szabályzati figyelmeztetéseket, és ezeket rendezzük a növekedés előtt."
+    - q: "Az Amazon-fiók az én tulajdonomban marad?"
+      a: "Igen. A fiók az Ön nevén marad. Olyan felhasználói jogosultságokkal dolgozunk, amelyeket Ön ad meg, és bármikor visszavonhat."
+amazon-private-label:
+  en:
+    - q: "Do you help choose the product?"
+      a: "Yes. We research demand, competition and margins and give you a shortlist with the numbers behind it. The final choice is yours."
+    - q: "What do I need before starting a private label brand?"
+      a: "A seller account, a budget for the first stock order and, ideally, a registered trademark so the brand can be enrolled in Amazon Brand Registry."
+    - q: "How is a private label launch planned?"
+      a: "We prepare the listing, images and keywords first, then plan launch advertising and early reviews within Amazon's rules, and track the results week by week."
+  hu:
+    - q: "Segítenek a termék kiválasztásában?"
+      a: "Igen. Megvizsgáljuk a keresletet, a versenyt és az árrést, és számokkal alátámasztott szűkített listát adunk. A végső döntés az Öné."
+    - q: "Mire van szükség egy saját márkás termék indításához?"
+      a: "Eladói fiókra, az első készletrendelés költségkeretére és lehetőleg bejegyzett védjegyre, hogy a márka bekerülhessen az Amazon Brand Registry programba."
+    - q: "Hogyan tervezik meg a saját márkás termék bevezetését?"
+      a: "Először a terméklistát, a képeket és a kulcsszavakat készítjük el, majd az Amazon szabályain belül megtervezzük az induló hirdetéseket és az első értékeléseket, és hetente követjük az eredményeket."
+amazon-wholesale-fba:
+  en:
+    - q: "How is wholesale different from private label?"
+      a: "With wholesale you resell existing brands bought from authorised distributors, so there is no product development. The work is in finding profitable products and keeping them in stock."
+    - q: "Do you find suppliers and products?"
+      a: "We research products with steady demand and healthy margins and help you prepare supplier applications. Supplier accounts and purchase orders stay in your business name."
+    - q: "What does FBA mean for my day-to-day work?"
+      a: "Amazon stores, packs and ships the orders. You or your supplier send stock to Amazon's warehouses, and we manage listings, pricing and replenishment planning."
+  hu:
+    - q: "Miben különbözik a wholesale a saját márkás modelltől?"
+      a: "Wholesale esetén meglévő márkákat értékesít tovább hivatalos forgalmazóktól, így nincs termékfejlesztés. A munka a nyereséges termékek megtalálása és a készlet fenntartása."
+    - q: "Segítenek beszállítót és terméket találni?"
+      a: "Stabil keresletű, megfelelő árrésű termékeket kutatunk, és segítünk a beszállítói jelentkezések előkészítésében. A beszállítói fiókok és a megrendelések az Ön cége nevén maradnak."
+    - q: "Mit jelent az FBA a mindennapi munkában?"
+      a: "Az Amazon tárolja, csomagolja és szállítja a rendeléseket. Ön vagy a beszállító küldi be a készletet az Amazon raktáraiba, mi pedig a terméklistákat, az árazást és az utánrendelés tervezését kezeljük."
+walmart-account-management:
+  en:
+    - q: "What does Walmart account management include?"
+      a: "Listing setup and quality, pricing, inventory, order and performance metrics, advertising and regular reporting inside Walmart Seller Center."
+    - q: "Can you help me get approved as a Walmart Marketplace seller?"
+      a: "We help you prepare the application and the business details Walmart asks for. Approval is decided by Walmart, so we cannot promise it."
+    - q: "I already sell on Amazon. Can the same catalogue go on Walmart?"
+      a: "Usually yes. We adapt titles, attributes and images to Walmart's content rules rather than copying them across unchanged."
+  hu:
+    - q: "Mit tartalmaz a Walmart-fiókkezelés?"
+      a: "A terméklisták beállítását és minőségét, az árazást, a készletet, a rendelési és teljesítménymutatókat, a hirdetéseket és a rendszeres riportokat a Walmart Seller Centerben."
+    - q: "Segítenek a Walmart Marketplace eladói jóváhagyásban?"
+      a: "Segítünk előkészíteni a jelentkezést és a Walmart által kért céges adatokat. A jóváhagyásról a Walmart dönt, ezért azt nem tudjuk megígérni."
+    - q: "Már értékesítek az Amazonon. Felkerülhet ugyanaz a katalógus a Walmartra?"
+      a: "Általában igen. A címeket, az attribútumokat és a képeket a Walmart tartalmi szabályaihoz igazítjuk, nem változtatás nélkül másoljuk át."
+walmart-private-label:
+  en:
+    - q: "Is Walmart a good place for my own brand?"
+      a: "It can be, especially in categories with fewer sellers than Amazon. We check demand and competition for your product before recommending it."
+    - q: "What do you prepare for a Walmart private label launch?"
+      a: "Product research, listing content, images, pricing and the launch advertising plan, followed by weekly tracking of sales and listing quality."
+    - q: "Can I run the same brand on Amazon and Walmart?"
+      a: "Yes. Many brands do. We keep the brand consistent while adapting each listing to the rules of its marketplace."
+  hu:
+    - q: "Jó hely a Walmart a saját márkámnak?"
+      a: "Lehet, különösen azokban a kategóriákban, ahol kevesebb az eladó, mint az Amazonon. Javaslat előtt megvizsgáljuk a termék keresletét és a versenyt."
+    - q: "Mit készítenek elő egy Walmart saját márkás bevezetéshez?"
+      a: "Termékkutatást, terméklista-tartalmat, képeket, árazást és az induló hirdetési tervet, majd hetente követjük az eladásokat és a terméklisták minőségét."
+    - q: "Futtathatom ugyanazt a márkát az Amazonon és a Walmarton is?"
+      a: "Igen, sok márka így tesz. A márka egységes marad, a terméklistákat pedig az adott piactér szabályaihoz igazítjuk."
+walmart-dropshipping:
+  en:
+    - q: "Does Walmart allow dropshipping?"
+      a: "Walmart allows it when you are the seller of record and meet its shipping and customer service standards. We set the store up to follow those rules."
+    - q: "Who ships the orders?"
+      a: "Your supplier ships directly to the customer. We manage listings, pricing, stock sync and order tracking so the delivery promises are kept."
+    - q: "What are the main risks with dropshipping?"
+      a: "Late deliveries and stock that runs out at the supplier, because both hurt your seller metrics. We choose suppliers and products with that in mind and monitor orders daily."
+  hu:
+    - q: "Engedélyezi a Walmart a dropshippinget?"
+      a: "Igen, ha Ön a hivatalos eladó, és teljesíti a szállítási és ügyfélszolgálati elvárásokat. Az áruházat e szabályok szerint állítjuk be."
+    - q: "Ki szállítja ki a rendeléseket?"
+      a: "A beszállító közvetlenül a vásárlónak szállít. Mi kezeljük a terméklistákat, az árazást, a készletszinkront és a rendeléskövetést, hogy a szállítási ígéretek teljesüljenek."
+    - q: "Melyek a dropshipping fő kockázatai?"
+      a: "A késedelmes szállítás és a beszállítónál kifogyó készlet, mert mindkettő rontja az eladói mutatókat. Ennek megfelelően választunk beszállítót és terméket, és naponta figyeljük a rendeléseket."
+walmart-wholesale:
+  en:
+    - q: "How does wholesale on Walmart work?"
+      a: "You buy branded products in bulk from authorised distributors and resell them on Walmart Marketplace. We handle product research, listings, pricing and inventory planning."
+    - q: "Can I use Walmart Fulfillment Services?"
+      a: "Yes, if your products qualify. We help you decide which items to send to WFS and which to ship yourself, based on size, margin and sales speed."
+    - q: "How do you choose which products to stock?"
+      a: "By sales history, number of competing sellers, price stability and margin after fees and shipping. You get the figures before you place an order."
+  hu:
+    - q: "Hogyan működik a wholesale a Walmarton?"
+      a: "Márkás termékeket vásárol nagy tételben hivatalos forgalmazóktól, és a Walmart Marketplace-en értékesíti tovább. Mi a termékkutatást, a terméklistákat, az árazást és a készlettervezést kezeljük."
+    - q: "Használhatom a Walmart Fulfillment Services szolgáltatást?"
+      a: "Igen, ha a termékei megfelelnek a feltételeknek. Méret, árrés és forgási sebesség alapján segítünk eldönteni, mit érdemes a WFS-be küldeni, és mit saját szállítással kezelni."
+    - q: "Hogyan választják ki, mely termékeket érdemes készletre venni?"
+      a: "Az eladási előzmények, a versenytárs eladók száma, az árstabilitás és a díjak és szállítás utáni árrés alapján. A számokat megkapja, mielőtt rendelést ad le."
+ebay-store-management:
+  en:
+    - q: "What do you manage in an eBay store?"
+      a: "Listings and item specifics, store categories, pricing, promoted listings, offers, buyer messages and your seller performance standards."
+    - q: "Can you move my listings from another marketplace to eBay?"
+      a: "Yes. We rebuild them with eBay's item specifics and category structure, because listings copied without them are harder for buyers to find."
+    - q: "Do you handle returns and buyer messages?"
+      a: "We can answer messages and manage return requests under the policy you approve. Refund decisions outside that policy come back to you."
+  hu:
+    - q: "Mit kezelnek egy eBay-áruházban?"
+      a: "A terméklistákat és a termékjellemzőket, az áruház-kategóriákat, az árazást, a kiemelt hirdetéseket, az ajánlatokat, a vásárlói üzeneteket és az eladói teljesítménymutatókat."
+    - q: "Át tudják költöztetni a terméklistáimat más piactérről az eBayre?"
+      a: "Igen. Az eBay termékjellemzőivel és kategóriaszerkezetével építjük fel újra őket, mert az ezek nélkül átmásolt listákat a vásárlók nehezebben találják meg."
+    - q: "Kezelik a visszaküldéseket és a vásárlói üzeneteket?"
+      a: "Az Ön által jóváhagyott szabályzat szerint válaszolunk az üzenetekre és kezeljük a visszaküldési kérelmeket. Az ezen kívül eső visszatérítésekről Ön dönt."
+etsy-store-management:
+  en:
+    - q: "Is Etsy right for my products?"
+      a: "Etsy is built for handmade, vintage, custom and craft supply products. If yours fit one of those groups, it is worth testing. If not, we will suggest a better channel."
+    - q: "How do you improve visibility in Etsy search?"
+      a: "Through titles, tags, attributes, photos and shop policies that match how buyers search, and by keeping shipping and review signals healthy."
+    - q: "Do you manage Etsy Ads?"
+      a: "Yes. We set a daily budget with you, choose which listings to advertise and review the spend against the sales it brings."
+  hu:
+    - q: "Megfelelő hely az Etsy a termékeimnek?"
+      a: "Az Etsy kézműves, vintage, egyedi és kreatív alapanyag jellegű termékekre épül. Ha az Ön termékei ide illenek, érdemes kipróbálni. Ha nem, jobb csatornát javaslunk."
+    - q: "Hogyan javítják a láthatóságot az Etsy keresőjében?"
+      a: "Olyan címekkel, címkékkel, attribútumokkal, fotókkal és bolti szabályzatokkal, amelyek illeszkednek a vásárlók keresési szokásaihoz, valamint a szállítási és értékelési mutatók rendben tartásával."
+    - q: "Kezelik az Etsy Ads hirdetéseket?"
+      a: "Igen. Önnel közösen állítjuk be a napi keretet, kiválasztjuk a hirdetendő terméklistákat, és a költést az általa hozott eladásokhoz mérjük."
+shopify-store-development:
+  en:
+    - q: "Do you use a ready-made theme or build a custom one?"
+      a: "Both are possible. A customised theme suits a smaller budget and a faster launch. A custom theme makes sense when the design or features go beyond what a theme offers."
+    - q: "Can you move my store to Shopify from another platform?"
+      a: "Yes. We migrate products, customers, orders and pages, and set up redirects so existing search rankings and links keep working."
+    - q: "Will I be able to edit the store myself?"
+      a: "Yes. Sections are built for the Shopify theme editor, so you can change text, images and layout without touching code."
+  hu:
+    - q: "Kész sablont használnak, vagy egyedit építenek?"
+      a: "Mindkettő lehetséges. A testreszabott sablon kisebb költségkerethez és gyorsabb induláshoz illik. Az egyedi sablon akkor indokolt, ha a dizájn vagy a funkciók túlmutatnak egy kész sablon lehetőségein."
+    - q: "Át tudják költöztetni az áruházamat más platformról a Shopifyra?"
+      a: "Igen. Átvisszük a termékeket, a vásárlókat, a rendeléseket és az oldalakat, és átirányításokat állítunk be, hogy a meglévő keresőhelyezések és hivatkozások tovább működjenek."
+    - q: "Tudom majd magam szerkeszteni az áruházat?"
+      a: "Igen. A szekciók a Shopify sablonszerkesztőjéhez készülnek, így a szöveget, a képeket és az elrendezést kód nélkül módosíthatja."
+tiktok-shop-development:
+  en:
+    - q: "What do you set up for TikTok Shop?"
+      a: "The seller account, product catalogue, shipping and return settings, and the link between the shop and your TikTok profile."
+    - q: "Do I need a large following to sell on TikTok Shop?"
+      a: "No. Sales can come from the shop tab, short videos, live sessions and creators in the affiliate programme, not only from your own followers."
+    - q: "Can TikTok Shop connect to my Shopify store?"
+      a: "Yes. Products, stock and orders can be synced so you manage inventory in one place."
+  hu:
+    - q: "Mit állítanak be a TikTok Shophoz?"
+      a: "Az eladói fiókot, a termékkatalógust, a szállítási és visszaküldési beállításokat, valamint az áruház és a TikTok-profil összekapcsolását."
+    - q: "Sok követő kell ahhoz, hogy a TikTok Shopban értékesítsek?"
+      a: "Nem. Az eladások a shop fülről, a rövid videókból, az élő adásokból és a partnerprogram tartalomkészítőitől is érkezhetnek, nem csak a saját követőktől."
+    - q: "Összeköthető a TikTok Shop a Shopify-áruházammal?"
+      a: "Igen. A termékek, a készlet és a rendelések szinkronizálhatók, így a készletet egy helyen kezelheti."

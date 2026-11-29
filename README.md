@@ -130,3 +130,10 @@ files in this repository.
   ("what is included").
 - Legal pages: `privacy-policy/`, `terms-of-service/` and their `hu/` versions
   (layout `_layouts/legal.html`).
+
+## Process page, service FAQs, analytics
+
+- `process/` and `hu/process/` render `_includes/process-page.html` from `_data/process.yml`.
+- Service FAQs live in `_data/faqs/<category-id>.yml` (three per service, EN + HU). They show on the service page and in FAQPage schema.
+- Google Analytics 4 is off until `ga_id` is set in `_config.yml`. The snippet is `_includes/analytics.html`.
+- `404.html` is the not-found page; it switches to Hungarian text on `/hu/` URLs.

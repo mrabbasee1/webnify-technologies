@@ -1,0 +1,75 @@
+custom-website-development:
+  en:
+    - q: "Which platform will my website be built on?"
+      a: "It depends on what the site has to do. We work with WordPress, Shopify, Webflow and hand-coded sites, and recommend one after the discovery call."
+    - q: "How long does a custom website take?"
+      a: "It depends on the number of pages, the features and how quickly content and feedback arrive. You get a timeline with the scope before work starts."
+    - q: "Will the site work well on phones?"
+      a: "Yes. Every page is designed and tested for phone, tablet and desktop, and checked for loading speed before launch."
+  hu:
+    - q: "Milyen platformra épül a weboldalam?"
+      a: "Ez attól függ, mit kell tudnia az oldalnak. WordPress-, Shopify-, Webflow- és egyedi kódolású oldalakkal dolgozunk, és a felmérő beszélgetés után teszünk javaslatot."
+    - q: "Mennyi ideig tart egy egyedi weboldal elkészítése?"
+      a: "Az oldalak számától, a funkcióktól és attól függ, milyen gyorsan érkezik a tartalom és a visszajelzés. A munka megkezdése előtt a feladatkörrel együtt ütemtervet kap."
+    - q: "Jól működik majd az oldal telefonon?"
+      a: "Igen. Minden oldalt telefonra, tabletre és asztali gépre tervezünk és tesztelünk, indulás előtt pedig a betöltési sebességet is ellenőrizzük."
+ecommerce-store-development:
+  en:
+    - q: "Shopify or WooCommerce: which should I choose?"
+      a: "Shopify is hosted and simpler to run. WooCommerce gives more control if you already use WordPress. We recommend one based on your catalogue, budget and team."
+    - q: "Can you set up payments, shipping and taxes?"
+      a: "Yes. We configure payment providers, shipping zones and rates, and tax settings for the countries you sell to. Tax rules themselves should be confirmed with your accountant."
+    - q: "Can the store connect to my marketplaces or inventory system?"
+      a: "In most cases yes, through apps or integrations that sync products, stock and orders. We confirm what is possible for your tools during discovery."
+  hu:
+    - q: "Shopify vagy WooCommerce: melyiket válasszam?"
+      a: "A Shopify hosztolt és egyszerűbben üzemeltethető. A WooCommerce több kontrollt ad, ha már WordPresst használ. A katalógus, a költségkeret és a csapat alapján teszünk javaslatot."
+    - q: "Beállítják a fizetést, a szállítást és az adókat?"
+      a: "Igen. Beállítjuk a fizetési szolgáltatókat, a szállítási zónákat és díjakat, valamint az adóbeállításokat az értékesítési országokra. Magukat az adószabályokat érdemes a könyvelőjével egyeztetni."
+    - q: "Összeköthető az áruház a piactereimmel vagy a készletkezelő rendszeremmel?"
+      a: "A legtöbb esetben igen, a termékeket, a készletet és a rendeléseket szinkronizáló alkalmazásokkal vagy integrációkkal. A felmérés során megerősítjük, mi lehetséges az Ön eszközeivel."
+website-maintenance-optimization:
+  en:
+    - q: "What does website maintenance include?"
+      a: "Updates to the platform, theme and plugins, backups, security monitoring, uptime checks and small content changes, with a summary of what was done."
+    - q: "Can you speed up a slow website?"
+      a: "Usually yes. We measure the site, find what slows it down, such as large images, heavy scripts or hosting, and fix the items with the biggest effect first."
+    - q: "Do you maintain sites you did not build?"
+      a: "Yes. We start with a review of the current setup so we know its condition before taking responsibility for it."
+  hu:
+    - q: "Mit tartalmaz a weboldal-karbantartás?"
+      a: "A platform, a sablon és a bővítmények frissítését, biztonsági mentéseket, biztonsági felügyeletet, elérhetőség-ellenőrzést és kisebb tartalmi módosításokat, összefoglalóval az elvégzett munkáról."
+    - q: "Fel tudnak gyorsítani egy lassú weboldalt?"
+      a: "Általában igen. Megmérjük az oldalt, megkeressük, mi lassítja, például a nagy képek, a nehéz szkriptek vagy a tárhely, és a legnagyobb hatású elemeket javítjuk először."
+    - q: "Olyan oldalt is karbantartanak, amelyet nem Önök építettek?"
+      a: "Igen. A jelenlegi rendszer áttekintésével kezdünk, hogy ismerjük az állapotát, mielőtt felelősséget vállalunk érte."
+website-builder-integration:
+  en:
+    - q: "Which website builders do you work with?"
+      a: "Wix, Squarespace, Webflow, Shopify, WordPress page builders and similar platforms."
+    - q: "What kind of integrations can you add?"
+      a: "Payment gateways, booking tools, CRM and email platforms, analytics, chat and custom forms, so the site passes data to the tools you already use."
+    - q: "Can you fix or extend a site I built myself?"
+      a: "Yes. We tidy the layout, fix what is broken on mobile and add the features the builder could not give you out of the box."
+  hu:
+    - q: "Mely weboldalépítőkkel dolgoznak?"
+      a: "A Wix, a Squarespace, a Webflow, a Shopify, a WordPress oldalépítői és hasonló platformok felületeivel."
+    - q: "Milyen integrációkat tudnak hozzáadni?"
+      a: "Fizetési kapukat, foglalási eszközöket, CRM- és e-mail platformokat, analitikát, chatet és egyedi űrlapokat, hogy az oldal átadja az adatokat a már használt eszközeinek."
+    - q: "Meg tudják javítani vagy bővíteni a saját magam által épített oldalt?"
+      a: "Igen. Rendbe tesszük az elrendezést, kijavítjuk a mobilon hibás részeket, és hozzáadjuk azokat a funkciókat, amelyeket az oldalépítő alapból nem kínált."
+ai-powered-website-design:
+  en:
+    - q: "What does AI-powered website design mean?"
+      a: "We use AI tools to speed up research, wireframes, draft copy and image concepts. Designers and developers still make the decisions and build the final site."
+    - q: "Is an AI-assisted site cheaper or faster?"
+      a: "The early stages are usually faster, which can shorten the project. The quote depends on the scope, not on the tools."
+    - q: "Can you add AI features such as a chatbot to my site?"
+      a: "Yes. We can add a chat assistant, smart search or product recommendations, and we explain what data each tool uses before it goes live."
+  hu:
+    - q: "Mit jelent az MI-alapú weboldaltervezés?"
+      a: "MI-eszközökkel gyorsítjuk a kutatást, a drótvázakat, a szövegvázlatokat és a képkoncepciókat. A döntéseket továbbra is tervezők és fejlesztők hozzák, és ők építik meg a végleges oldalt."
+    - q: "Olcsóbb vagy gyorsabb az MI-vel támogatott oldal?"
+      a: "A korai szakaszok általában gyorsabbak, ami lerövidítheti a projektet. Az ajánlat a feladatkörtől függ, nem az eszközöktől."
+    - q: "Hozzá tudnak adni MI-funkciókat, például chatbotot az oldalamhoz?"
+      a: "Igen. Chat-asszisztenst, intelligens keresőt vagy termékajánlót is beépítünk, és élesítés előtt elmagyarázzuk, milyen adatokat használ az adott eszköz."

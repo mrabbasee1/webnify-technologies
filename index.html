@@ -460,7 +460,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 @media(max-width:980px){.rev-marq{-webkit-mask-image:none;mask-image:none}.rev-track{will-change:auto}}
 .svcx-acts{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.svcx-all{display:inline-flex;align-items:center;gap:7px;color:var(--accent-hi);font-weight:700;font-size:14.5px;margin-top:26px}.svcx-all:hover{color:#fff}.svcx.pinned .svcx-all{margin-top:20px}a.svcx-tag--more{color:var(--accent-hi);border-color:rgba(0,229,255,.45)}a.svcx-tag--more:hover{background:rgba(0,229,255,.12)}@media(max-width:980px){.svcx.pinned .svcx-all{display:none}}
 .foot-legal{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto;margin-right:10px}.foot-legal a{color:#9FB2CC;font-weight:500;transition:color .2s}.foot-legal a:hover{color:var(--accent-hi)}@media(max-width:640px){.foot-legal{margin-left:0;width:100%;flex-direction:column;gap:10px}}
-@media(max-width:980px){.lsw{min-height:32px;display:inline-flex;align-items:center}.foot-legal a{padding:6px 0}.wa-x{min-width:32px;min-height:32px}.fc a,.foot a[href^="mailto"],.foot a[href^="tel"]{padding:4px 0}}</style><noscript><style>.ws-teuton{background-image:url(assets/img/work-teuton.webp)}.ws-onoure{background-image:url(assets/img/work-onoure.webp)}.ws-koralora{background-image:url(assets/img/work-koralora.webp)}.ws-driftly{background-image:url(assets/img/work-driftly.webp)}.ws-instinct{background-image:url(assets/img/work-instinct.webp)}.ws-ecg{background-image:url(assets/img/work-ecg.webp)}.ws-bheppo{background-image:url(assets/img/work-bheppo.webp)}</style></noscript></head><body>
+@media(max-width:980px){.lsw{min-height:32px;display:inline-flex;align-items:center}.foot-legal a{padding:6px 0}.wa-x{min-width:32px;min-height:32px}.fc a,.foot a[href^="mailto"],.foot a[href^="tel"]{padding:4px 0}}@media(max-width:980px){.crumbs a{display:inline-block;padding:6px 0}.sc-link,.work-link{padding-top:6px;padding-bottom:6px}.foot a[href^="tel"],.foot a[href^="https://wa.me"]{padding:5px 0}}</style><noscript><style>.ws-teuton{background-image:url(assets/img/work-teuton.webp)}.ws-onoure{background-image:url(assets/img/work-onoure.webp)}.ws-koralora{background-image:url(assets/img/work-koralora.webp)}.ws-driftly{background-image:url(assets/img/work-driftly.webp)}.ws-instinct{background-image:url(assets/img/work-instinct.webp)}.ws-ecg{background-image:url(assets/img/work-ecg.webp)}.ws-bheppo{background-image:url(assets/img/work-bheppo.webp)}</style></noscript>{% include analytics.html %}</head><body>
 <header id="hdr"><div class="wrap nav">
   <a href="#home"><img class="lg" src="assets/img/logo.svg" width="1221" height="266" alt="Webnify Technologies"></a>
   <ul><li><a href="#home">Home</a></li><li class="has-mega"><a href="/services/" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Services <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>{% include svc-mega.html lang="en" %}</li><li><a href="/portfolio/">Portfolio</a></li>{% assign nav_posts = site.blog | where: "lang", "en" | where_exp: "p", "p.unlisted != true" %}{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
@@ -659,7 +659,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   <path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" />
 </svg>
-</button><a href="#work" class="btn btn-ghost">View Our Work 
+</button><a href="/portfolio/" class="btn btn-ghost">View Our Work 
 <svg
   class="lucide lucide-arrow-right"
   xmlns="http://www.w3.org/2000/svg"
@@ -2252,7 +2252,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 </svg>
 </a></div></div>
     <div><h4>Services</h4><ul>{% for s in site.data.services %}<li><a href="/services/#{{ s.id }}">{{ s.en.name }}</a></li>{% endfor %}</ul></div>
-    <div><h4>Company</h4><ul><li><a href="/portfolio/">Our Work</a></li>{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="#process">Process</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="/portfolio/">Our Work</a></li>{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="/process/">Process</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     <div><h4>Contact</h4><ul class="foot-ci"><li><span class="fc-ic">
 <svg
   class="lucide lucide-mail"

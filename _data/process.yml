@@ -1,0 +1,46 @@
+en:
+  eyebrow: "Process"
+  h1: "A clear process from first call to launch"
+  lead: "Four steps, one point of contact and a plan you approve before any work starts."
+  steps_h: "How a project runs"
+  get: "You get"
+  steps:
+    - t: "Discovery"
+      p: "We learn your goals, audience and market, then review your current store, website, listings and channels to see where the quickest gains are."
+      b: ["A call to understand the business and its targets", "An audit of what you already have", "A short summary of findings and priorities"]
+    - t: "Plan"
+      p: "You receive a written scope with deliverables, a timeline and a quote. For design and build work this includes the structure or designs for your approval."
+      b: ["Scope, timeline and quote in writing", "Designs or strategy to review", "Nothing starts until you approve it"]
+    - t: "Build"
+      p: "We build the website, store, listings, campaigns or automation, test on real devices and accounts, and share progress at each milestone."
+      b: ["Regular updates at agreed milestones", "A preview link or draft to review", "Revisions inside the agreed scope"]
+    - t: "Launch & Grow"
+      p: "We launch, set up tracking and hand over with notes for your team. For ongoing work, we keep improving results and report on what is working."
+      b: ["Launch checklist and handover notes", "Tracking set up from day one", "Reports in plain language"]
+  need_h: "What we need from you"
+  need: ["Access to the accounts or platforms we will work in", "Brand assets such as logo, colours, photos and product details", "One person who can give feedback and approve work"]
+  keep_h: "How we keep you informed"
+  keep: ["One point of contact for the whole project", "Updates at each milestone, not only at the end", "Replies within one business day"]
+hu:
+  eyebrow: "Folyamat"
+  h1: "Világos folyamat az első beszélgetéstől az indulásig"
+  lead: "Négy lépés, egy kapcsolattartó és egy terv, amelyet Ön hagy jóvá a munka megkezdése előtt."
+  steps_h: "Hogyan zajlik egy projekt"
+  get: "Amit kap"
+  steps:
+    - t: "Felmérés"
+      p: "Megismerjük a céljait, a célközönségét és a piacát, majd átnézzük a jelenlegi áruházát, weboldalát, terméklistáit és csatornáit, hogy lássuk, hol érhető el a leggyorsabb javulás."
+      b: ["Beszélgetés a vállalkozásról és a célokról", "A meglévő rendszerek auditja", "Rövid összefoglaló a megállapításokról és a prioritásokról"]
+    - t: "Terv"
+      p: "Írásos feladatkört kap a leszállítandókkal, ütemtervvel és ajánlattal. Tervezési és fejlesztési munkánál ez a szerkezetet vagy a terveket is tartalmazza jóváhagyásra."
+      b: ["Feladatkör, ütemterv és ajánlat írásban", "Áttekinthető tervek vagy stratégia", "Semmi sem indul el a jóváhagyása nélkül"]
+    - t: "Megvalósítás"
+      p: "Elkészítjük a weboldalt, az áruházat, a terméklistákat, a kampányokat vagy az automatizálást, valós eszközökön és fiókokban tesztelünk, és minden mérföldkőnél beszámolunk."
+      b: ["Rendszeres tájékoztatás az egyeztetett mérföldköveknél", "Előnézeti hivatkozás vagy vázlat áttekintésre", "Módosítások a jóváhagyott feladatkörön belül"]
+    - t: "Indulás és növekedés"
+      p: "Elindítjuk a projektet, beállítjuk a mérést, és jegyzetekkel adjuk át a csapatának. Folyamatos munkánál tovább javítjuk az eredményeket, és riportot adunk arról, mi működik."
+      b: ["Indulási ellenőrzőlista és átadási jegyzetek", "Mérés az első naptól", "Közérthető riportok"]
+  need_h: "Amire Öntől szükségünk van"
+  need: ["Hozzáférés azokhoz a fiókokhoz vagy platformokhoz, amelyekben dolgozunk", "Márkaelemek, például logó, színek, fotók és termékadatok", "Egy személy, aki visszajelzést ad és jóváhagyja a munkát"]
+  keep_h: "Hogyan tájékoztatjuk"
+  keep: ["Egy kapcsolattartó a teljes projekt alatt", "Tájékoztatás minden mérföldkőnél, nem csak a végén", "Válasz egy munkanapon belül"]

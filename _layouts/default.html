@@ -47,8 +47,9 @@
 {%- if lang == "hu" -%}{%- assign portfolio_url = "/hu/portfolio/" -%}{%- else -%}{%- assign portfolio_url = "/portfolio/" -%}{%- endif -%}
 {%- if lang == "hu" -%}{%- assign about_url = "/hu/about/" -%}{%- else -%}{%- assign about_url = "/about/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
-<link rel="stylesheet" href="/assets/css/chrome.css?v=6">
-<link rel="stylesheet" href="/assets/css/blog.css?v=18">
+<link rel="stylesheet" href="/assets/css/chrome.css?v=7">
+<link rel="stylesheet" href="/assets/css/blog.css?v=19">
+{% include analytics.html %}
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>

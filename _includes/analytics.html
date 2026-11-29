@@ -1,0 +1,2 @@
+{%- comment -%}Google Analytics 4. Set ga_id in _config.yml (for example ga_id: G-XXXXXXXXXX) to switch it on.{%- endcomment -%}
+{% if site.ga_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_id }}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.ga_id }}',{anonymize_ip:true});</script>{% endif %}
