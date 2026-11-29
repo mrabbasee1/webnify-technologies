@@ -1,7 +1,7 @@
 {%- assign L = include.lang -%}
 {%- if L == "hu" -%}
   {%- assign s_eyebrow = "Szolgáltatások" -%}{%- assign s_h1 = "Minden, amire márkájának szüksége van az online növekedéshez" -%}{%- assign s_lead = "Öt szakterület egy csapattól. Válasszon egyetlen szolgáltatást, vagy kombináljon többet egy közös cél érdekében." -%}
-  {%- assign s_quote = "Ajánlatot kérek" -%}{%- assign s_count = "szolgáltatás" -%}{%- assign s_jump = "Szakterületek" -%}
+  {%- assign s_quote = "Ajánlatot kérek" -%}{%- assign s_more = "Részletek" -%}{%- assign s_base = "/hu/services/" -%}{%- assign s_count = "szolgáltatás" -%}{%- assign s_jump = "Szakterületek" -%}
   {%- assign w_h = "Miért a Webnify?" -%}
   {%- assign w1_h = "Egy csapat, egy kapcsolattartó" -%}{%- assign w1_p = "Az áruház, a marketing, a dizájn és a fejlesztés egy helyen van, így nem kell több beszállítót összehangolnia." -%}
   {%- assign w2_h = "Világos feladatkör" -%}{%- assign w2_p = "Minden munka jóváhagyott feladatkörrel és ütemtervvel indul, meglepetések nélkül." -%}
@@ -9,7 +9,7 @@
   {%- assign contact_url = "/hu/contact/" -%}
 {%- else -%}
   {%- assign s_eyebrow = "Services" -%}{%- assign s_h1 = "Everything your brand needs to sell and grow online" -%}{%- assign s_lead = "Five areas of work from one team. Pick a single service or combine several around one goal." -%}
-  {%- assign s_quote = "Get a Quote" -%}{%- assign s_count = "services" -%}{%- assign s_jump = "Service areas" -%}
+  {%- assign s_quote = "Get a Quote" -%}{%- assign s_more = "Learn More" -%}{%- assign s_base = "/services/" -%}{%- assign s_count = "services" -%}{%- assign s_jump = "Service areas" -%}
   {%- assign w_h = "Why work with Webnify?" -%}
   {%- assign w1_h = "One team, one point of contact" -%}{%- assign w1_p = "Store, marketing, design and development sit in one place, so you do not have to coordinate several vendors." -%}
   {%- assign w2_h = "A clear scope" -%}{%- assign w2_p = "Every job starts with an agreed scope and timeline, with no surprises." -%}
@@ -35,7 +35,7 @@
   </div>
   <div class="sgrid">
   {%- for sub in s.subs -%}
-    <article class="sc" id="{{ sub.slug }}"><span class="sc-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ sub[L] }}</h3><p>{{ site.data.service_details[sub.slug][L] }}</p><a class="sc-link" href="{{ contact_url }}?service={{ sub.slug }}" aria-label="{{ s_quote }}: {{ sub[L] }}">{{ s_quote }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
+    <article class="sc" id="{{ sub.slug }}"><span class="sc-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3><a href="{{ s_base }}{{ sub.slug }}/">{{ sub[L] }}</a></h3><p>{{ site.data.service_details[sub.slug][L] }}</p><div class="sc-links"><a class="sc-link" href="{{ s_base }}{{ sub.slug }}/" aria-label="{{ s_more }}: {{ sub[L] }}">{{ s_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="sc-link sc-link--2" href="{{ contact_url }}?service={{ sub.slug }}" aria-label="{{ s_quote }}: {{ sub[L] }}">{{ s_quote }}</a></div></article>
   {%- endfor -%}
   </div>
 </div></section>

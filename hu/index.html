@@ -463,7 +463,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 </style><style>@media(min-width:981px){.hero h1{font-size:58px}.hero p.lead{font-size:17px}.hero-eyebrow{font-size:11.5px;letter-spacing:.1em}.hero-rate .rt{font-size:13.5px}.hero-cta .btn,.btn{font-size:14.5px}.eyebrow{font-size:12px;letter-spacing:.15em}.sec-head h2{font-size:48px}.sec-head p{font-size:17px}.nav ul a{font-size:14.5px}.statband span{font-size:14px}.svc h3{font-size:20px}.svc p{font-size:14px}.svcx-card h3{font-size:27px}.svcx-it b{font-size:17.5px}.svcx-card p{font-size:15px}.svcx-it em{font-size:13px}.svcx .sec-head h2{font-size:38px}.work-head h3{font-size:19.5px}.step h3{font-size:18.5px}.step p{font-size:13.5px}.about h2{font-size:44px}.about p{font-size:15.5px}.tm-meta b{font-size:18px}.tm-role{font-size:13px}.rev blockquote{font-size:15.5px}.rev figcaption b{font-size:14px}.cta h2{font-size:44px}.cta p{font-size:17px}.contact h2{font-size:44px}.contact .lead{font-size:15.5px}.fld label{font-size:13px}.fld input,.fld select,.fld textarea{font-size:14px}.qm-side h3{font-size:25px}.foot p{font-size:13.5px}.foot ul a{font-size:13.5px}.mnav-links a{font-size:17px}}</style><noscript><style>.ws-teuton{background-image:url(../assets/img/work-teuton.webp)}.ws-onoure{background-image:url(../assets/img/work-onoure.webp)}.ws-koralora{background-image:url(../assets/img/work-koralora.webp)}.ws-driftly{background-image:url(../assets/img/work-driftly.webp)}.ws-instinct{background-image:url(../assets/img/work-instinct.webp)}.ws-ecg{background-image:url(../assets/img/work-ecg.webp)}.ws-bheppo{background-image:url(../assets/img/work-bheppo.webp)}</style></noscript></head><body>
 <header id="hdr"><div class="wrap nav">
   <a href="#home"><img class="lg" src="../assets/img/logo.svg" width="1221" height="266" alt="Webnify Technologies"></a>
-  <ul><li><a href="#home">Főoldal</a></li><li class="has-mega"><a href="#services" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Szolgáltatások <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>{% include svc-mega.html lang="hu" %}</li><li><a href="#work">Portfólió</a></li>{% assign nav_posts = site.blog | where: "lang", "hu" | where_exp: "p", "p.unlisted != true" %}{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="#about">Rólunk</a></li><li><a href="#contact">Kapcsolat</a></li></ul>
+  <ul><li><a href="#home">Főoldal</a></li><li class="has-mega"><a href="/hu/services/" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Szolgáltatások <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>{% include svc-mega.html lang="hu" %}</li><li><a href="/hu/portfolio/">Portfólió</a></li>{% assign nav_posts = site.blog | where: "lang", "hu" | where_exp: "p", "p.unlisted != true" %}{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="/hu/about/">Rólunk</a></li><li><a href="/hu/contact/">Kapcsolat</a></li></ul>
   <div class="nav-right"><div class="langsw" aria-label="Language"><a class="lsw" href="../" onclick="wl('en')">EN</a><a class="lsw active" href="./" onclick="wl('hu')">HU</a></div><button class="btn btn-primary" onclick="openQuote()">Ajánlatkérés</button><button class="burger" onclick="openM()" aria-label="Menü megnyitása">
 <svg
   class="lucide lucide-menu"
@@ -507,10 +507,10 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   </div>
   <nav class="mnav-links">
     <a href="#home" onclick="closeM()">Főoldal</a>
-    <details class="mnav-svc"><summary>Szolgáltatások <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mnav-sub">{% for s in site.data.services %}<a href="#svc-{{ s.id }}" data-svc="{{ forloop.index0 }}" onclick="closeM()">{{ s.hu.name }}</a>{% endfor %}<a href="/hu/services/">Összes szolgáltatás</a></div></details>
-    <a href="#work" onclick="closeM()">Portfólió</a>
-    <a href="#about" onclick="closeM()">Rólunk</a>
-    {% if nav_posts.size > 0 %}<a href="/hu/blog/">Blog</a> {% endif %}<a href="#contact" onclick="closeM()">Kapcsolat</a>
+    <details class="mnav-svc"><summary>Szolgáltatások <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mnav-sub">{% for s in site.data.services %}<a href="/hu/services/#{{ s.id }}" onclick="closeM()">{{ s.hu.name }}</a>{% endfor %}<a href="/hu/services/">Összes szolgáltatás</a></div></details>
+    <a href="/hu/portfolio/" onclick="closeM()">Portfólió</a>
+    <a href="/hu/about/" onclick="closeM()">Rólunk</a>
+    {% if nav_posts.size > 0 %}<a href="/hu/blog/">Blog</a> {% endif %}<a href="/hu/contact/" onclick="closeM()">Kapcsolat</a>
   </nav>
   <div class="mnav-lang"><span class="mnav-lang-l">Nyelv</span><div class="langsw" aria-label="Language"><a class="lsw" href="../" onclick="wl('en')">EN</a><a class="lsw active" href="./" onclick="wl('hu')">HU</a></div></div>
   <div class="mnav-contact">
@@ -2251,8 +2251,8 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
 </svg>
 </a></div></div>
-    <div><h4>Szolgáltatások</h4><ul>{% for s in site.data.services %}<li><a href="#svc-{{ s.id }}" data-svc="{{ forloop.index0 }}">{{ s.hu.name }}</a></li>{% endfor %}</ul></div>
-    <div><h4>Cég</h4><ul><li><a href="#work">Munkáink</a></li>{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="#process">Folyamat</a></li><li><a href="#about">Rólunk</a></li><li><a href="#contact">Kapcsolat</a></li></ul></div>
+    <div><h4>Szolgáltatások</h4><ul>{% for s in site.data.services %}<li><a href="/hu/services/#{{ s.id }}">{{ s.hu.name }}</a></li>{% endfor %}</ul></div>
+    <div><h4>Cég</h4><ul><li><a href="/hu/portfolio/">Munkáink</a></li>{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="#process">Folyamat</a></li><li><a href="/hu/about/">Rólunk</a></li><li><a href="/hu/contact/">Kapcsolat</a></li></ul></div>
     <div><h4>Kapcsolat</h4><ul class="foot-ci"><li><span class="fc-ic">
 <svg
   class="lucide lucide-mail"

@@ -1,0 +1,100 @@
+# "What is included" bullets per sub-service, keyed by slug (EN + HU).
+amazon-account-management:
+  en: ["Listing creation and optimization", "Inventory, pricing and Buy Box monitoring", "Account health and case management", "Sponsored ads and monthly reports"]
+  hu: ["Terméklisták létrehozása és optimalizálása", "Készlet, árazás és Buy Box figyelése", "Fiókállapot és ügyek kezelése", "Szponzorált hirdetések és havi riportok"]
+amazon-private-label:
+  en: ["Product and niche research", "Supplier sourcing and samples", "Brand, packaging and listing creation", "Launch plan with ads and reviews strategy"]
+  hu: ["Termék- és piackutatás", "Beszállítók felkutatása és minták", "Márka, csomagolás és terméklista elkészítése", "Bevezetési terv hirdetésekkel és értékelési stratégiával"]
+amazon-wholesale-fba:
+  en: ["Brand and distributor outreach", "Profitability analysis per product", "Category and brand approvals", "FBA shipment plans and replenishment"]
+  hu: ["Márkák és forgalmazók megkeresése", "Termékenkénti jövedelmezőségi elemzés", "Kategória- és márkajóváhagyások", "FBA-szállítási tervek és utánrendelés"]
+walmart-account-management:
+  en: ["Seller Center setup and listings", "Pricing and inventory updates", "Order and performance monitoring", "Walmart Connect advertising"]
+  hu: ["Seller Center beállítása és terméklisták", "Árak és készlet frissítése", "Rendelések és teljesítmény figyelése", "Walmart Connect hirdetések"]
+walmart-private-label:
+  en: ["Product selection for Walmart shoppers", "Supplier and packaging coordination", "Optimized titles, images and content", "Launch and review-building plan"]
+  hu: ["Termékválasztás a Walmart vásárlóihoz", "Beszállítók és csomagolás egyeztetése", "Optimalizált címek, képek és tartalom", "Bevezetési és értékelésépítési terv"]
+walmart-dropshipping:
+  en: ["Approved supplier setup", "Product research and listing", "Order routing and tracking uploads", "Returns and customer messages"]
+  hu: ["Jóváhagyott beszállítók beállítása", "Termékkutatás és feltöltés", "Rendelések továbbítása és követési adatok", "Visszaküldések és vásárlói üzenetek"]
+walmart-wholesale:
+  en: ["Authorised distributor sourcing", "Margin and demand analysis", "Listing and inventory management", "Repricing and restock planning"]
+  hu: ["Engedélyezett forgalmazók felkutatása", "Árrés- és keresletelemzés", "Terméklisták és készlet kezelése", "Átárazás és utánrendelés tervezése"]
+ebay-store-management:
+  en: ["Store design and categories", "Listing templates and item specifics", "Promotions and Promoted Listings", "Messages, returns and feedback"]
+  hu: ["Áruházdizájn és kategóriák", "Listázási sablonok és termékjellemzők", "Promóciók és Promoted Listings", "Üzenetek, visszaküldések és értékelések"]
+etsy-store-management:
+  en: ["Shop setup, banner and policies", "Listing titles, tags and descriptions", "Photo guidance for each product", "Etsy Ads and order handling"]
+  hu: ["Bolt, banner és szabályzatok beállítása", "Termékcímek, címkék és leírások", "Fotózási útmutató minden termékhez", "Etsy Ads és rendeléskezelés"]
+shopify-store-development:
+  en: ["Custom theme design and development", "Product, collection and landing pages", "Apps, payments and shipping setup", "Speed and conversion optimization"]
+  hu: ["Egyedi sablon tervezése és fejlesztése", "Termék-, kollekció- és landing oldalak", "Alkalmazások, fizetés és szállítás beállítása", "Sebesség- és konverzióoptimalizálás"]
+tiktok-shop-development:
+  en: ["Shop registration and setup", "Product catalogue and listings", "Creator and affiliate programme", "Content plan for shoppable videos"]
+  hu: ["Bolt regisztrációja és beállítása", "Termékkatalógus és terméklisták", "Alkotói és affiliate program", "Tartalomterv vásárolható videókhoz"]
+seo:
+  en: ["Technical SEO audit and fixes", "Keyword research and mapping", "On-page optimization", "Content plan and monthly reporting"]
+  hu: ["Technikai SEO audit és javítások", "Kulcsszókutatás és -kiosztás", "On-page optimalizálás", "Tartalomterv és havi riport"]
+ppc-campaigns:
+  en: ["Account and conversion tracking setup", "Campaign structure and ad copy", "Bid, budget and keyword management", "Weekly optimization and reporting"]
+  hu: ["Fiók és konverziókövetés beállítása", "Kampánystruktúra és hirdetésszövegek", "Ajánlatok, költségkeret és kulcsszavak kezelése", "Heti optimalizálás és riport"]
+social-media-marketing:
+  en: ["Monthly content calendar", "Post design and copywriting", "Community replies and moderation", "Growth and engagement reports"]
+  hu: ["Havi tartalomnaptár", "Bejegyzések tervezése és szövegírása", "Közösségi válaszok és moderálás", "Növekedési és aktivitási riportok"]
+content-marketing:
+  en: ["Topic and keyword planning", "Blog articles and guides", "Landing page copy", "Publishing and internal linking"]
+  hu: ["Téma- és kulcsszótervezés", "Blogcikkek és útmutatók", "Landing oldalak szövege", "Közzététel és belső linkelés"]
+email-marketing:
+  en: ["Platform setup and list import", "Welcome, cart and win-back flows", "Campaign design and copy", "Segmentation, testing and reports"]
+  hu: ["Platform beállítása és lista importálása", "Üdvözlő, kosárelhagyó és visszahívó automatizmusok", "Kampányok tervezése és szövege", "Szegmentálás, tesztelés és riportok"]
+conversion-rate-optimization:
+  en: ["Analytics and funnel review", "Heatmaps and user recordings", "Page and checkout improvements", "A/B tests with clear results"]
+  hu: ["Analitika és tölcsér átvizsgálása", "Hőtérképek és felhasználói felvételek", "Oldalak és fizetési folyamat javítása", "A/B tesztek világos eredménnyel"]
+a-plus-ebc-content-design:
+  en: ["Module layout and storyboard", "Custom graphics and lifestyle images", "Benefit-led copy", "Upload and approval support"]
+  hu: ["Modulelrendezés és forgatókönyv", "Egyedi grafikák és életképek", "Előnyökre épülő szöveg", "Feltöltés és jóváhagyás támogatása"]
+listing-store-optimization:
+  en: ["Main image and infographic design", "Keyword-rich titles and bullet points", "Storefront layout", "Competitor review"]
+  hu: ["Főkép és infografikák tervezése", "Kulcsszavas címek és felsorolások", "Áruházoldal elrendezése", "Versenytársak áttekintése"]
+brand-story-design:
+  en: ["Brand Story module design", "About-the-brand copy", "Product range showcase", "Consistent look across listings"]
+  hu: ["Brand Story modulok tervezése", "Márkabemutató szöveg", "Termékkínálat bemutatása", "Egységes megjelenés a terméklistákon"]
+custom-marketing-materials:
+  en: ["Brochures and flyers", "Packaging inserts and thank-you cards", "Banners and presentations", "Print-ready and digital files"]
+  hu: ["Brosúrák és szórólapok", "Csomagolásba helyezhető és köszönőkártyák", "Bannerek és prezentációk", "Nyomdakész és digitális fájlok"]
+social-media-ad-graphics:
+  en: ["Post and story templates", "Ad creatives for each platform", "Carousel and highlight covers", "Editable source files"]
+  hu: ["Bejegyzés- és sztorisablonok", "Hirdetési kreatívok minden platformra", "Körhinták és kiemelésborítók", "Szerkeszthető forrásfájlok"]
+brand-identity-design:
+  en: ["Logo design and variations", "Colour palette and typography", "Brand guidelines document", "Stationery and social kit"]
+  hu: ["Logótervezés és változatok", "Színpaletta és tipográfia", "Arculati kézikönyv", "Levélpapír- és közösségimédia-csomag"]
+custom-website-development:
+  en: ["Design approved before development", "Hand-coded, responsive pages", "SEO basics and analytics setup", "Training so your team can edit it"]
+  hu: ["Fejlesztés előtt jóváhagyott dizájn", "Egyedileg kódolt, reszponzív oldalak", "SEO-alapok és analitika beállítása", "Betanítás, hogy csapata szerkeszteni tudja"]
+ecommerce-store-development:
+  en: ["Shopify or WooCommerce build", "Product catalogue and filters", "Payments, shipping and tax setup", "Checkout and speed optimization"]
+  hu: ["Shopify- vagy WooCommerce-áruház építése", "Termékkatalógus és szűrők", "Fizetés, szállítás és adó beállítása", "Fizetési folyamat és sebesség optimalizálása"]
+website-maintenance-optimization:
+  en: ["Core, theme and plugin updates", "Backups and security checks", "Speed and Core Web Vitals work", "Fixes and small changes each month"]
+  hu: ["Rendszer-, sablon- és bővítményfrissítések", "Biztonsági mentések és ellenőrzések", "Sebesség és Core Web Vitals javítása", "Havi javítások és kisebb módosítások"]
+website-builder-integration:
+  en: ["Platform choice and setup", "Template customisation to your brand", "Forms, CRM and email connections", "Domain, SSL and launch"]
+  hu: ["Platformválasztás és beállítás", "Sablon testreszabása a márkájához", "Űrlapok, CRM és e-mail összekötése", "Domain, SSL és indulás"]
+ai-powered-website-design:
+  en: ["AI-assisted layouts and copy drafts", "Chat assistant trained on your content", "Smart search and recommendations", "Human review of every page"]
+  hu: ["MI-vel támogatott elrendezések és szövegvázlatok", "A tartalmaira betanított chat asszisztens", "Intelligens keresés és ajánlások", "Minden oldal emberi ellenőrzése"]
+crm-pipeline-setup:
+  en: ["Account and user setup", "Pipelines and deal stages", "Custom fields and tags", "Contact import and clean-up"]
+  hu: ["Fiók és felhasználók beállítása", "Értékesítési folyamatok és szakaszok", "Egyedi mezők és címkék", "Kapcsolatok importálása és tisztítása"]
+lead-capture-funnels:
+  en: ["Landing pages and forms", "Surveys and booking steps", "Thank-you pages and tracking", "Leads sent to the right pipeline"]
+  hu: ["Landing oldalak és űrlapok", "Kérdőívek és foglalási lépések", "Köszönőoldalak és mérés", "Érdeklődők a megfelelő folyamatba irányítva"]
+follow-up-automation:
+  en: ["Instant reply to new leads", "Email, SMS and WhatsApp sequences", "Missed-call text back", "Task reminders for your team"]
+  hu: ["Azonnali válasz az új érdeklődőknek", "E-mail-, SMS- és WhatsApp-sorozatok", "Visszaírás nem fogadott hívás után", "Feladatemlékeztetők a csapatnak"]
+appointment-booking:
+  en: ["Calendar and availability setup", "Booking pages for each service", "Confirmations and reminders", "Rescheduling and no-show follow-up"]
+  hu: ["Naptár és elérhetőség beállítása", "Foglalási oldal minden szolgáltatáshoz", "Visszaigazolások és emlékeztetők", "Átütemezés és utánkövetés meg nem jelenés esetén"]
+reviews-reputation:
+  en: ["Automatic review requests", "Review links by email and SMS", "One inbox for all reviews", "Reply templates and reports"]
+  hu: ["Automatikus értékeléskérés", "Értékelési linkek e-mailben és SMS-ben", "Egy postafiók az összes értékeléshez", "Válaszsablonok és riportok"]

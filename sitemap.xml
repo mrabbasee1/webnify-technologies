@@ -17,6 +17,10 @@ layout: null
   <url><loc>{{ site.url }}/hu/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>{{ site.url }}/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>{{ site.url }}/hu/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+{%- for c in site.data.services -%}{%- for x in c.subs %}
+  <url><loc>{{ site.url }}/services/{{ x.slug }}/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/services/{{ x.slug }}/"/><xhtml:link rel="alternate" hreflang="hu" href="{{ site.url }}/hu/services/{{ x.slug }}/"/><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>{{ site.url }}/hu/services/{{ x.slug }}/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/services/{{ x.slug }}/"/><xhtml:link rel="alternate" hreflang="hu" href="{{ site.url }}/hu/services/{{ x.slug }}/"/><changefreq>monthly</changefreq><priority>0.6</priority></url>
+{%- endfor -%}{%- endfor %}
 {%- assign sm_posts = site.blog | where_exp: "p", "p.unlisted != true" -%}
 {%- if sm_posts.size > 0 %}
   <url><loc>{{ site.url }}/blog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>

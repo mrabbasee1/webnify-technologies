@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{%- assign L = page.lang -%}
+{%- for c in site.data.services -%}{%- if c.id == page.cat -%}{%- assign cat = c -%}{%- for x in c.subs -%}{%- if x.slug == page.svc -%}{%- assign sub = x -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endfor -%}
+{%- if L == "hu" -%}
+  {%- assign base = "/hu/services/" -%}{%- assign contact_url = "/hu/contact/" -%}{%- assign t_svc = "Szolgáltatások" -%}{%- assign t_inc = "Mit tartalmaz" -%}{%- assign t_quote = "Ajánlatot kérek" -%}{%- assign t_side_h = "Kérjen ajánlatot erre a szolgáltatásra" -%}{%- assign t_side_p = "Írja meg, hol tart most és mit szeretne elérni. Egy munkanapon belül válaszolunk, tervvel és ajánlattal." -%}
+  {%- assign t_how = "Hogyan dolgozunk" -%}{%- assign h1 = "Felmérés" -%}{%- assign h1p = "Megismerjük a céljait, és átnézzük a jelenlegi fiókját, áruházát vagy weboldalát." -%}{%- assign h2 = "Terv és jóváhagyás" -%}{%- assign h2p = "Világos feladatkört, ütemtervet és ajánlatot kap, amelyet a kezdés előtt hagy jóvá." -%}{%- assign h3 = "Megvalósítás és riport" -%}{%- assign h3p = "Elvégezzük a munkát, rendszeresen tájékoztatjuk, és megmutatjuk az eredményeket." -%}
+  {%- assign t_rel = "További szolgáltatások ebben a kategóriában" -%}{%- assign t_more = "Részletek" -%}{%- assign t_all = "Összes szolgáltatás" -%}{%- assign t_b1 = "Válasz egy munkanapon belül" -%}{%- assign t_b2 = "Jóváhagyott feladatkör a kezdés előtt" -%}{%- assign t_b3 = "Egy csapat, egy kapcsolattartó" -%}
+{%- else -%}
+  {%- assign base = "/services/" -%}{%- assign contact_url = "/contact/" -%}{%- assign t_svc = "Services" -%}{%- assign t_inc = "What is included" -%}{%- assign t_quote = "Get a Quote" -%}{%- assign t_side_h = "Get a quote for this service" -%}{%- assign t_side_p = "Tell us where you are now and what you want to achieve. We reply within one business day with a plan and a quote." -%}
+  {%- assign t_how = "How we work" -%}{%- assign h1 = "Discovery" -%}{%- assign h1p = "We learn your goals and review your current account, store or website." -%}{%- assign h2 = "Plan and approval" -%}{%- assign h2p = "You get a clear scope, timeline and quote, and approve them before we start." -%}{%- assign h3 = "Delivery and reporting" -%}{%- assign h3p = "We do the work, keep you updated and show you the results." -%}
+  {%- assign t_rel = "More services in this category" -%}{%- assign t_more = "Learn More" -%}{%- assign t_all = "All Services" -%}{%- assign t_b1 = "Reply within one business day" -%}{%- assign t_b2 = "Scope approved before we start" -%}{%- assign t_b3 = "One team, one point of contact" -%}
+{%- endif -%}
+{%- assign det = site.data.service_details[sub.slug][L] -%}{%- assign inc = site.data.service_includes[sub.slug][L] -%}
+<div class="phead"><div class="wrap wrap-n">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ base }}">{{ t_svc }}</a><span aria-hidden="true">/</span><a href="{{ base }}#{{ cat.id }}">{{ cat[L].name }}</a></nav>
+  <h1>{{ sub[L] }}</h1>
+  <p class="plede">{{ det }}</p>
+</div></div>
+<section class="sv"><div class="wrap sv-grid">
+  <div class="sv-main">
+    <span class="eyebrow eyebrow-ink">{{ cat[L].name }}</span>
+    <h2>{{ t_inc }}</h2>
+    <ul class="sv-list">{% for i in inc %}<li><span class="sv-ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>{{ i }}</li>{% endfor %}</ul>
+    <p class="sv-cat">{{ cat[L].desc }}</p>
+  </div>
+  <aside class="sv-side">
+    <h2>{{ t_side_h }}</h2>
+    <p>{{ t_side_p }}</p>
+    <ul><li>{{ t_b1 }}</li><li>{{ t_b2 }}</li><li>{{ t_b3 }}</li></ul>
+    <a class="btn btn-primary" href="{{ contact_url }}?service={{ sub.slug }}">{{ t_quote }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </aside>
+</div></section>
+<section class="cnext"><div class="wrap">
+  <h2>{{ t_how }}</h2>
+  <div class="cnext-grid">
+    <div class="cnext-c"><span>01</span><h3>{{ h1 }}</h3><p>{{ h1p }}</p></div>
+    <div class="cnext-c"><span>02</span><h3>{{ h2 }}</h3><p>{{ h2p }}</p></div>
+    <div class="cnext-c"><span>03</span><h3>{{ h3 }}</h3><p>{{ h3p }}</p></div>
+  </div>
+</div></section>
+<section class="scat"><div class="wrap">
+  <h2 class="sv-rel-h">{{ t_rel }}</h2>
+  <div class="sgrid">
+  {%- assign shown = 0 -%}
+  {%- for x in cat.subs -%}{%- if x.slug != sub.slug and shown < 3 -%}{%- assign shown = shown | plus: 1 -%}
+    <article class="sc"><h3><a href="{{ base }}{{ x.slug }}/">{{ x[L] }}</a></h3><p>{{ site.data.service_details[x.slug][L] }}</p><a class="sc-link" href="{{ base }}{{ x.slug }}/" aria-label="{{ t_more }}: {{ x[L] }}">{{ t_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
+  {%- endif -%}{%- endfor -%}
+  </div>
+  <div class="hb-cta"><a class="btn btn-line" href="{{ base }}">{{ t_all }}</a></div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Service","name":{{ sub[L] | jsonify }},"description":{{ det | jsonify }},"serviceType":{{ cat.en.name | jsonify }},"url":"{{ site.url }}{{ page.url }}","areaServed":"Worldwide","provider":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ t_svc | jsonify }},"item":"{{ site.url }}{{ base }}"},{"@type":"ListItem","position":2,"name":{{ cat[L].name | jsonify }},"item":"{{ site.url }}{{ base }}#{{ cat.id }}"},{"@type":"ListItem","position":3,"name":{{ sub[L] | jsonify }}}]}]}
+</script>
