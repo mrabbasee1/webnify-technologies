@@ -6,7 +6,7 @@
   {%- assign w1_h = "Egy csapat, egy kapcsolattartó" -%}{%- assign w1_p = "Az áruház, a marketing, a dizájn és a fejlesztés egy helyen van, így nem kell több beszállítót összehangolnia." -%}
   {%- assign w2_h = "Világos feladatkör" -%}{%- assign w2_p = "Minden munka jóváhagyott feladatkörrel és ütemtervvel indul, meglepetések nélkül." -%}
   {%- assign w3_h = "Közérthető riportok" -%}{%- assign w3_p = "Rendszeresen megmutatjuk, mi készült el, és milyen eredményt hozott." -%}
-  {%- assign contact_url = "/hu/contact/" -%}
+  {%- assign c_h = "Nem biztos benne, melyik szolgáltatás illik Önhöz?" -%}{%- assign c_p = "Írja meg a célját, és javaslatot teszünk a megfelelő kombinációra." -%}{%- assign c_b = "Beszéljünk" -%}{%- assign contact_url = "/hu/contact/" -%}
 {%- else -%}
   {%- assign s_eyebrow = "Services" -%}{%- assign s_h1 = "Everything your brand needs to sell and grow online" -%}{%- assign s_lead = "Five areas of work from one team. Pick a single service or combine several around one goal." -%}
   {%- assign s_quote = "Get a Quote" -%}{%- assign s_more = "Learn More" -%}{%- assign s_base = "/services/" -%}{%- assign s_count = "services" -%}{%- assign s_jump = "Service areas" -%}
@@ -14,7 +14,7 @@
   {%- assign w1_h = "One team, one point of contact" -%}{%- assign w1_p = "Store, marketing, design and development sit in one place, so you do not have to coordinate several vendors." -%}
   {%- assign w2_h = "A clear scope" -%}{%- assign w2_p = "Every job starts with an agreed scope and timeline, with no surprises." -%}
   {%- assign w3_h = "Plain-language reporting" -%}{%- assign w3_p = "You see regularly what was done and what it brought in." -%}
-  {%- assign contact_url = "/contact/" -%}
+  {%- assign c_h = "Not sure which service fits?" -%}{%- assign c_p = "Tell us your goal and we will recommend the right mix for it." -%}{%- assign c_b = "Talk to Us" -%}{%- assign contact_url = "/contact/" -%}
 {%- endif -%}
 <section class="bhero"><div class="wrap">
   <span class="eyebrow">{{ s_eyebrow }}</span>
@@ -28,15 +28,24 @@
 </div></nav>
 {%- for s in site.data.services -%}
 <section class="scat{% cycle '', ' scat-alt' %}" id="{{ s.id }}"><div class="wrap">
-  <div class="scat-head">
-    <div class="scat-title"><span class="scat-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icon }}</svg></span><div><span class="scat-n">0{{ forloop.index }} · {{ s.subs.size }} {{ s_count }}</span><h2>{{ s[L].name }}</h2></div></div>
-    <p>{{ s[L].desc }}</p>
-    <a class="btn btn-primary" href="{{ contact_url }}?service={{ s.id }}">{{ s_quote }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  {%- assign odd = forloop.index | modulo: 2 -%}
+  <div class="scat-hero{% if odd == 0 %} rev{% endif %}">
+    <div class="scat-panel">
+      <div class="scat-title"><span class="scat-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icon }}</svg></span><span class="scat-n">0{{ forloop.index }} · {{ s.subs.size }} {{ s_count }}</span></div>
+      <h2>{{ s[L].name }}</h2>
+      <p>{{ s[L].desc }}</p>
+      <a class="btn btn-primary" href="{{ contact_url }}?service={{ s.id }}">{{ s_quote }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <figure class="scat-fig"><img src="/assets/img/pages/svc-{{ s.id }}.webp" alt="{{ s[L].name }}" loading="lazy" decoding="async" width="1200" height="750"></figure>
   </div>
   <div class="sgrid">
   {%- for sub in s.subs -%}
-    <article class="sc" id="{{ sub.slug }}"><span class="sc-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3><a href="{{ s_base }}{{ sub.slug }}/">{{ sub[L] }}</a></h3><p>{{ site.data.service_details[sub.slug][L] }}</p><div class="sc-links"><a class="sc-link" href="{{ s_base }}{{ sub.slug }}/" aria-label="{{ s_more }}: {{ sub[L] }}">{{ s_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="sc-link sc-link--2" href="{{ contact_url }}?service={{ sub.slug }}" aria-label="{{ s_quote }}: {{ sub[L] }}">{{ s_quote }}</a></div></article>
+    <article class="sc" id="{{ sub.slug }}"><div class="sc-top"><span class="sc-n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><a class="sc-go" href="{{ s_base }}{{ sub.slug }}/" tabindex="-1" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div><h3><a href="{{ s_base }}{{ sub.slug }}/">{{ sub[L] }}</a></h3><p>{{ site.data.service_details[sub.slug][L] }}</p><div class="sc-links"><a class="sc-link" href="{{ s_base }}{{ sub.slug }}/" aria-label="{{ s_more }}: {{ sub[L] }}">{{ s_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="sc-link sc-link--2" href="{{ contact_url }}?service={{ sub.slug }}" aria-label="{{ s_quote }}: {{ sub[L] }}">{{ s_quote }}</a></div></article>
   {%- endfor -%}
+  {%- assign rem = s.subs.size | modulo: 3 -%}
+  {%- if rem != 0 -%}
+    <article class="sc sc-cta"><h3>{{ c_h }}</h3><p>{{ c_p }}</p><a class="btn btn-primary" href="{{ contact_url }}?service={{ s.id }}">{{ c_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
+  {%- endif -%}
   </div>
 </div></section>
 {%- endfor -%}
