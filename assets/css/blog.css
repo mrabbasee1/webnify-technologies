@@ -269,7 +269,7 @@ html{scroll-padding-top:150px}
 @media(max-width:480px){.ab-stats{grid-template-columns:1fr 1fr 1fr;gap:10px}.ab-stats span{font-size:12px}}
 /* ---- legal pages ---- */
 .legal{padding:var(--sec) 0;background:#fff}
-.legal .prose{max-width:900px;margin:0 auto;padding:0;font-size:17px}
+.legal .prose{max-width:none;margin:0;padding:0;font-size:17px}
 .legal .prose h2{font-size:24px;margin-top:1.9em}
 .legal .prose>p:first-child{font-size:18.5px;color:var(--navy);font-weight:500}
 /* ---- single service page ---- */

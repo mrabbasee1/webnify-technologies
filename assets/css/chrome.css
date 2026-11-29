@@ -124,7 +124,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 .mnav-svc .chev{transition:transform .25s}
 .mnav-sub{display:flex;flex-direction:column;padding:2px 0 8px 14px;margin-left:14px;border-left:1px solid rgba(255,255,255,.12)}
 .mnav-links .mnav-sub a{font-size:15.5px;font-weight:600;padding:10px 12px}
-.foot-legal{display:flex;gap:22px;flex-wrap:wrap;margin-right:auto;margin-left:26px}
+.foot-legal{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto;margin-right:10px}
 .foot-legal a{color:#9FB2CC;font-weight:500;transition:color .2s}
 .foot-legal a:hover{color:var(--accent-hi)}
 @media(max-width:640px){.foot-legal{margin-left:0;width:100%;flex-direction:column;gap:10px}}
