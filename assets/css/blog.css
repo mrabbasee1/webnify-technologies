@@ -102,3 +102,6 @@ h1,h2,h3{font-family:'Sora',sans-serif;color:var(--navy);line-height:1.18;letter
 @media(max-width:980px){.pgrid{grid-template-columns:repeat(2,1fr)}.bh-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#040F26;flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid rgba(255,255,255,.1)}.bh-nav a{padding:13px 0;font-size:16px;border-bottom:1px solid rgba(255,255,255,.06)}.bh.open .bh-nav{display:flex}.bh-burger{display:flex}.bh-right{margin-left:auto}.bh-cta{display:none}.bf-in{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.pgrid{grid-template-columns:1fr}.wrap{padding:0 18px}.bhero{padding:48px 0 44px}.phead{padding:40px 0 44px}.prose{font-size:16.5px;padding-top:32px}.prose h2{font-size:24px}.pcover{margin-top:-22px;border-radius:14px}.bf-in{grid-template-columns:1fr;gap:26px}.bcta-in{padding:42px 20px}.bh-logo img{height:34px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* English pages: buttons and navigation links in title case */
+html[lang="en"] .btn,html[lang="en"] .bh-nav a,html[lang="en"] .pc-link,html[lang="en"] .pback,html[lang="en"] .bf-links a{text-transform:capitalize}
