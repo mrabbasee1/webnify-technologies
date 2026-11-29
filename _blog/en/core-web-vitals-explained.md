@@ -5,7 +5,7 @@ description: "LCP, INP and CLS in plain language, the targets Google recommends,
 date: 2026-11-18 09:00:00 +0100
 categories: [Web Development]
 tags: [performance, Core Web Vitals, page speed]
-image: /assets/img/blog/web-photo.jpg
+image: /assets/img/blog/cover-core-web-vitals-explained.jpg
 image_alt: "Developer working on code across two monitors"
 ---
 Core Web Vitals are three measurements Google uses to describe how a page feels to a real visitor: how fast it shows up, how quickly it reacts, and how steady it stays while loading.

@@ -1,90 +1,139 @@
+# Five questions per service, EN + HU. Shown on the service page and in FAQPage schema.
 seo:
   en:
-    - q: "How long does SEO take to show results?"
-      a: "It depends on the site's age, the competition and the starting point. Technical fixes can show within weeks, while rankings for competitive terms usually take several months of steady work."
-    - q: "What do you work on first?"
-      a: "A technical and content audit. We fix crawling, indexing and speed problems first, then improve the pages closest to ranking, then plan new content."
-    - q: "Do you guarantee first-page rankings?"
-      a: "No. Nobody controls search results, so we do not promise positions. We report on rankings, traffic and enquiries so you can judge the progress."
+  - q: How long does SEO take to show results?
+    a: It depends on the site's age, the competition and the starting point. Technical fixes can show within weeks, while rankings for competitive terms usually take several months of steady work.
+  - q: What do you work on first?
+    a: A technical and content audit. We fix crawling, indexing and speed problems first, then improve the pages closest to ranking, then plan new content.
+  - q: Do you guarantee first-page rankings?
+    a: No. Nobody controls search results, so we do not promise positions. We report on rankings, traffic and enquiries so you can judge the progress.
+  - q: Do you do local SEO as well?
+    a: Yes. We optimise your Google Business Profile, local pages and listings so nearby customers can find you.
+  - q: What do the monthly reports show?
+    a: Rankings for agreed keywords, organic traffic, enquiries or sales from search, the work completed and the plan for next month.
   hu:
-    - q: "Mennyi idő alatt hoz eredményt a SEO?"
-      a: "Ez az oldal korától, a versenytől és a kiindulási állapottól függ. A technikai javítások hetek alatt látszhatnak, a versengő kifejezésekre elért helyezésekhez általában több hónap folyamatos munka kell."
-    - q: "Mivel kezdik a munkát?"
-      a: "Technikai és tartalmi audittal. Először a feltérképezési, indexelési és sebességproblémákat javítjuk, majd a helyezéshez legközelebb álló oldalakat fejlesztjük, végül új tartalmat tervezünk."
-    - q: "Garantálják az első oldalas helyezést?"
-      a: "Nem. A keresési találatokat senki sem irányítja, ezért helyezést nem ígérünk. A helyezésekről, a forgalomról és az érdeklődésekről riportot adunk, így Ön is megítélheti a haladást."
+  - q: Mennyi idő alatt hoz eredményt a SEO?
+    a: Ez az oldal korától, a versenytől és a kiindulási állapottól függ. A technikai javítások hetek alatt látszhatnak, a versengő kifejezésekre elért helyezésekhez általában több hónap folyamatos munka kell.
+  - q: Mivel kezdik a munkát?
+    a: Technikai és tartalmi audittal. Először a feltérképezési, indexelési és sebességproblémákat javítjuk, majd a helyezéshez legközelebb álló oldalakat fejlesztjük, végül új tartalmat tervezünk.
+  - q: Garantálják az első oldalas helyezést?
+    a: Nem. A keresési találatokat senki sem irányítja, ezért helyezést nem ígérünk. A helyezésekről, a forgalomról és az érdeklődésekről riportot adunk, így Ön is megítélheti a haladást.
+  - q: Helyi SEO-val is foglalkoznak?
+    a: Igen. Optimalizáljuk a Google Cégprofilt, a helyi oldalakat és a listázásokat, hogy a közeli vásárlók megtalálják.
+  - q: Mit mutatnak a havi riportok?
+    a: Az egyeztetett kulcsszavak helyezéseit, az organikus forgalmat, a keresésből érkező érdeklődéseket vagy eladásokat, az elvégzett munkát és a következő havi tervet.
 ppc-campaigns:
   en:
-    - q: "Which ad platforms do you manage?"
-      a: "Google Ads, Microsoft Ads, Meta, TikTok and marketplace advertising such as Amazon and Walmart ads. We recommend the platforms that fit your product and budget."
-    - q: "How much ad budget do I need?"
-      a: "Enough to collect meaningful data in your market. We suggest a starting budget after reviewing click costs for your keywords, and you decide the limit."
-    - q: "Who owns the ad accounts?"
-      a: "You do. Campaigns run in your own accounts, the ad spend is billed to you directly, and all the data stays with you."
+  - q: Which ad platforms do you manage?
+    a: Google Ads, Microsoft Ads, Meta, TikTok and marketplace advertising such as Amazon and Walmart ads. We recommend the platforms that fit your product and budget.
+  - q: How much ad budget do I need?
+    a: Enough to collect meaningful data in your market. We suggest a starting budget after reviewing click costs for your keywords, and you decide the limit.
+  - q: Who owns the ad accounts?
+    a: You do. Campaigns run in your own accounts, the ad spend is billed to you directly, and all the data stays with you.
+  - q: How soon can campaigns start?
+    a: Once tracking is confirmed and the ads are approved. We prepare the account structure, keywords and ad copy first and show them to you.
+  - q: Do you also improve the landing pages?
+    a: We review them and recommend changes, because the page affects the cost of every sale. Building the changes can be added to the scope.
   hu:
-    - q: "Mely hirdetési platformokat kezelik?"
-      a: "A Google Ads, a Microsoft Ads, a Meta, a TikTok és a piactéri hirdetések, például az Amazon és a Walmart felületeit. A termékhez és a kerethez illő platformokat javasoljuk."
-    - q: "Mekkora hirdetési keretre van szükségem?"
-      a: "Akkorára, amely az Ön piacán értékelhető adatot hoz. A kulcsszavak kattintási költségeinek áttekintése után javaslunk induló keretet, a felső határról Ön dönt."
-    - q: "Kié a hirdetési fiók?"
-      a: "Az Öné. A kampányok az Ön fiókjaiban futnak, a hirdetési költést közvetlenül Önnek számlázzák, és minden adat Önnél marad."
+  - q: Mely hirdetési platformokat kezelik?
+    a: A Google Ads, a Microsoft Ads, a Meta, a TikTok és a piactéri hirdetések, például az Amazon és a Walmart felületeit. A termékhez és a kerethez illő platformokat javasoljuk.
+  - q: Mekkora hirdetési keretre van szükségem?
+    a: Akkorára, amely az Ön piacán értékelhető adatot hoz. A kulcsszavak kattintási költségeinek áttekintése után javaslunk induló keretet, a felső határról Ön dönt.
+  - q: Kié a hirdetési fiók?
+    a: Az Öné. A kampányok az Ön fiókjaiban futnak, a hirdetési költést közvetlenül Önnek számlázzák, és minden adat Önnél marad.
+  - q: Milyen hamar indulhatnak a kampányok?
+    a: Amint a követés ellenőrzött, és a hirdetések jóváhagyottak. Előbb elkészítjük a fiókszerkezetet, a kulcsszavakat és a hirdetésszövegeket, és megmutatjuk Önnek.
+  - q: A landing oldalakat is javítják?
+    a: Átnézzük őket, és módosításokat javaslunk, mert az oldal minden eladás költségét befolyásolja. A módosítások megvalósítása felvehető a feladatkörbe.
 social-media-marketing:
   en:
-    - q: "Which social platforms should my business be on?"
-      a: "The ones your customers already use. We look at your audience and product, then focus on one or two platforms instead of posting thinly on all of them."
-    - q: "Do you create the content or do I?"
-      a: "We plan the calendar, write captions and design the graphics. Photos and videos of your products or team work best when they come from you, and we guide what to capture."
-    - q: "How do you measure results?"
-      a: "By reach, engagement, profile visits, website clicks and enquiries, reported monthly against the goals agreed at the start."
+  - q: Which social platforms should my business be on?
+    a: The ones your customers already use. We look at your audience and product, then focus on one or two platforms instead of posting thinly on all of them.
+  - q: Do you create the content or do I?
+    a: We plan the calendar, write captions and design the graphics. Photos and videos of your products or team work best when they come from you, and we guide what to capture.
+  - q: How do you measure results?
+    a: By reach, engagement, profile visits, website clicks and enquiries, reported monthly against the goals agreed at the start.
+  - q: How often will you post?
+    a: That is agreed in the plan. A steady schedule you can keep up matters more than a high number of posts.
+  - q: Do you reply to comments and messages?
+    a: We can handle community replies using guidelines you approve, and pass sales or support questions to your team.
   hu:
-    - q: "Mely közösségi platformokon legyen jelen a vállalkozásom?"
-      a: "Azokon, amelyeket a vásárlói már használnak. Megvizsgáljuk a célközönséget és a terméket, majd egy-két platformra összpontosítunk, ahelyett hogy mindenhol felületesen posztolnánk."
-    - q: "Önök készítik a tartalmat, vagy én?"
-      a: "Mi tervezzük a naptárat, írjuk a szövegeket és készítjük a grafikákat. A termékekről és a csapatról készült fotók és videók akkor a legjobbak, ha Öntől érkeznek, ehhez útmutatót adunk."
-    - q: "Hogyan mérik az eredményeket?"
-      a: "Eléréssel, aktivitással, profillátogatásokkal, weboldalra érkező kattintásokkal és érdeklődésekkel, havonta, az induláskor egyeztetett célokhoz viszonyítva."
+  - q: Mely közösségi platformokon legyen jelen a vállalkozásom?
+    a: Azokon, amelyeket a vásárlói már használnak. Megvizsgáljuk a célközönséget és a terméket, majd egy-két platformra összpontosítunk, ahelyett hogy mindenhol felületesen posztolnánk.
+  - q: Önök készítik a tartalmat, vagy én?
+    a: Mi tervezzük a naptárat, írjuk a szövegeket és készítjük a grafikákat. A termékekről és a csapatról készült fotók és videók akkor a legjobbak, ha Öntől érkeznek, ehhez útmutatót adunk.
+  - q: Hogyan mérik az eredményeket?
+    a: Eléréssel, aktivitással, profillátogatásokkal, weboldalra érkező kattintásokkal és érdeklődésekkel, havonta, az induláskor egyeztetett célokhoz viszonyítva.
+  - q: Milyen gyakran posztolnak?
+    a: Ezt a tervben rögzítjük. Egy tartható, egyenletes ütemezés többet ér, mint a sok poszt.
+  - q: Válaszolnak a hozzászólásokra és az üzenetekre?
+    a: Az Ön által jóváhagyott irányelvek szerint kezeljük a közösségi válaszokat, az értékesítési vagy ügyfélszolgálati kérdéseket pedig továbbítjuk a csapatának.
 content-marketing:
   en:
-    - q: "What kinds of content do you produce?"
-      a: "Blog articles, guides, landing page copy, product descriptions, case studies and email content, all planned around what your customers search for."
-    - q: "How do you choose topics?"
-      a: "From keyword research, questions your customers ask and gaps in what competitors cover. Each piece is tied to a search term and a stage in the buying decision."
-    - q: "Is the content written by people or by AI?"
-      a: "AI tools help with research and outlines. A person writes, fact-checks and edits every piece, and you approve it before it is published."
+  - q: What kinds of content do you produce?
+    a: Blog articles, guides, landing page copy, product descriptions, case studies and email content, all planned around what your customers search for.
+  - q: How do you choose topics?
+    a: From keyword research, questions your customers ask and gaps in what competitors cover. Each piece is tied to a search term and a stage in the buying decision.
+  - q: Is the content written by people or by AI?
+    a: AI tools help with research and outlines. A person writes, fact-checks and edits every piece, and you approve it before it is published.
+  - q: How long before content brings traffic?
+    a: New articles usually need weeks to be indexed and months to build rankings. We also reuse each piece in email and social so it works sooner.
+  - q: Can you update our existing articles?
+    a: Yes. Refreshing pages that already rank is often the fastest win, so we review existing content before writing new pieces.
   hu:
-    - q: "Milyen típusú tartalmat készítenek?"
-      a: "Blogcikkeket, útmutatókat, landing oldali szövegeket, termékleírásokat, esettanulmányokat és e-mail tartalmat, mindet a vásárlók kereséseire tervezve."
-    - q: "Hogyan választanak témát?"
-      a: "Kulcsszókutatásból, a vásárlók kérdéseiből és a versenytársak által lefedetlen területekből. Minden tartalom egy keresési kifejezéshez és a vásárlási döntés egy szakaszához kapcsolódik."
-    - q: "Ember vagy mesterséges intelligencia írja a tartalmat?"
-      a: "Az MI-eszközök a kutatásban és a vázlatokban segítenek. Minden anyagot ember ír, ellenőriz és szerkeszt, és Ön hagyja jóvá megjelenés előtt."
+  - q: Milyen típusú tartalmat készítenek?
+    a: Blogcikkeket, útmutatókat, landing oldali szövegeket, termékleírásokat, esettanulmányokat és e-mail tartalmat, mindet a vásárlók kereséseire tervezve.
+  - q: Hogyan választanak témát?
+    a: Kulcsszókutatásból, a vásárlók kérdéseiből és a versenytársak által lefedetlen területekből. Minden tartalom egy keresési kifejezéshez és a vásárlási döntés egy szakaszához kapcsolódik.
+  - q: Ember vagy mesterséges intelligencia írja a tartalmat?
+    a: Az MI-eszközök a kutatásban és a vázlatokban segítenek. Minden anyagot ember ír, ellenőriz és szerkeszt, és Ön hagyja jóvá megjelenés előtt.
+  - q: Mennyi idő, amíg a tartalom forgalmat hoz?
+    a: Az új cikkek indexeléséhez általában hetek, a helyezések felépítéséhez hónapok kellenek. Minden anyagot e-mailben és a közösségi médiában is felhasználunk, hogy hamarabb dolgozzon.
+  - q: Frissíteni tudják a meglévő cikkeinket?
+    a: Igen. A már rangsorolt oldalak frissítése gyakran a leggyorsabb eredmény, ezért új anyag írása előtt átnézzük a meglévő tartalmat.
 email-marketing:
   en:
-    - q: "Which email platforms do you work with?"
-      a: "Klaviyo, Mailchimp, Shopify Email, GoHighLevel and similar tools. If you already use one, we work inside it."
-    - q: "What automated emails should a store have?"
-      a: "A welcome series, abandoned cart and browse reminders, a post-purchase follow-up and a win-back flow for customers who have gone quiet."
-    - q: "How do you keep emails out of the spam folder?"
-      a: "By authenticating your sending domain, mailing only people who opted in, cleaning inactive contacts and watching bounce and complaint rates."
+  - q: Which email platforms do you work with?
+    a: Klaviyo, Mailchimp, Shopify Email, GoHighLevel and similar tools. If you already use one, we work inside it.
+  - q: What automated emails should a store have?
+    a: A welcome series, abandoned cart and browse reminders, a post-purchase follow-up and a win-back flow for customers who have gone quiet.
+  - q: How do you keep emails out of the spam folder?
+    a: By authenticating your sending domain, mailing only people who opted in, cleaning inactive contacts and watching bounce and complaint rates.
+  - q: How do you grow an email list properly?
+    a: With sign-up forms, checkout opt-ins and offers that give people a reason to subscribe. We do not buy lists.
+  - q: How often should I email my customers?
+    a: Often enough to stay remembered, not so often that people unsubscribe. We start with a modest schedule and adjust from the results.
   hu:
-    - q: "Mely e-mail platformokkal dolgoznak?"
-      a: "A Klaviyo, a Mailchimp, a Shopify Email, a GoHighLevel és hasonló eszközök felületeivel. Ha már használ valamelyiket, abban dolgozunk."
-    - q: "Milyen automatizált e-mailekre van szüksége egy webáruháznak?"
-      a: "Üdvözlő sorozatra, kosárelhagyási és böngészési emlékeztetőkre, vásárlás utáni utánkövetésre és visszahívó sorozatra az inaktív vásárlóknak."
-    - q: "Hogyan kerülik el, hogy a levelek a spam mappába kerüljenek?"
-      a: "A küldő domain hitelesítésével, kizárólag feliratkozott címzetteknek küldéssel, az inaktív kontaktok törlésével, valamint a visszapattanási és panaszarány figyelésével."
+  - q: Mely e-mail platformokkal dolgoznak?
+    a: A Klaviyo, a Mailchimp, a Shopify Email, a GoHighLevel és hasonló eszközök felületeivel. Ha már használ valamelyiket, abban dolgozunk.
+  - q: Milyen automatizált e-mailekre van szüksége egy webáruháznak?
+    a: Üdvözlő sorozatra, kosárelhagyási és böngészési emlékeztetőkre, vásárlás utáni utánkövetésre és visszahívó sorozatra az inaktív vásárlóknak.
+  - q: Hogyan kerülik el, hogy a levelek a spam mappába kerüljenek?
+    a: A küldő domain hitelesítésével, kizárólag feliratkozott címzetteknek küldéssel, az inaktív kontaktok törlésével, valamint a visszapattanási és panaszarány figyelésével.
+  - q: Hogyan lehet szabályosan építeni e-mail listát?
+    a: Feliratkozó űrlapokkal, pénztári hozzájárulással és olyan ajánlatokkal, amelyek okot adnak a feliratkozásra. Listát nem vásárolunk.
+  - q: Milyen gyakran küldjek e-mailt a vásárlóimnak?
+    a: Elég gyakran ahhoz, hogy emlékezzenek Önre, de ne olyan sűrűn, hogy leiratkozzanak. Mérsékelt ütemezéssel indulunk, és az eredmények alapján igazítunk.
 conversion-rate-optimization:
   en:
-    - q: "What is conversion rate optimization?"
-      a: "Improving the share of visitors who buy, enquire or sign up, by finding where people drop off and testing changes to those pages."
-    - q: "Do I need a lot of traffic to run tests?"
-      a: "A/B tests need enough visitors to give a reliable answer. With lower traffic we rely on analytics, session recordings and best-practice fixes instead of split tests."
-    - q: "Which pages do you look at first?"
-      a: "The pages closest to the sale: product pages, cart, checkout and the main landing pages, because improvements there affect revenue fastest."
+  - q: What is conversion rate optimization?
+    a: Improving the share of visitors who buy, enquire or sign up, by finding where people drop off and testing changes to those pages.
+  - q: Do I need a lot of traffic to run tests?
+    a: A/B tests need enough visitors to give a reliable answer. With lower traffic we rely on analytics, session recordings and best-practice fixes instead of split tests.
+  - q: Which pages do you look at first?
+    a: 'The pages closest to the sale: product pages, cart, checkout and the main landing pages, because improvements there affect revenue fastest.'
+  - q: What tools do you use to find problems?
+    a: Analytics, heatmaps, session recordings and short customer surveys, combined with a manual review of the buying journey.
+  - q: What happens after a test finishes?
+    a: The winning version is built into the site, the result is documented and the next test is chosen from the backlog.
   hu:
-    - q: "Mi a konverzióoptimalizálás?"
-      a: "A vásárló, érdeklődő vagy feliratkozó látogatók arányának növelése: megkeressük, hol lépnek ki a látogatók, és teszteljük az adott oldalak módosításait."
-    - q: "Sok forgalom kell a tesztekhez?"
-      a: "Az A/B tesztekhez elegendő látogató kell a megbízható eredményhez. Kisebb forgalomnál az analitikára, a munkamenet-felvételekre és a bevált javításokra támaszkodunk."
-    - q: "Mely oldalakat vizsgálják először?"
-      a: "A vásárláshoz legközelebb eső oldalakat: a termékoldalakat, a kosarat, a pénztárat és a fő landing oldalakat, mert az itteni javítások hatnak leggyorsabban a bevételre."
+  - q: Mi a konverzióoptimalizálás?
+    a: 'A vásárló, érdeklődő vagy feliratkozó látogatók arányának növelése: megkeressük, hol lépnek ki a látogatók, és teszteljük az adott oldalak módosításait.'
+  - q: Sok forgalom kell a tesztekhez?
+    a: Az A/B tesztekhez elegendő látogató kell a megbízható eredményhez. Kisebb forgalomnál az analitikára, a munkamenet-felvételekre és a bevált javításokra támaszkodunk.
+  - q: Mely oldalakat vizsgálják először?
+    a: 'A vásárláshoz legközelebb eső oldalakat: a termékoldalakat, a kosarat, a pénztárat és a fő landing oldalakat, mert az itteni javítások hatnak leggyorsabban a bevételre.'
+  - q: Milyen eszközökkel keresik a problémákat?
+    a: Analitikával, hőtérképekkel, munkamenet-felvételekkel és rövid vásárlói kérdőívekkel, a vásárlási út kézi átnézésével kiegészítve.
+  - q: Mi történik egy teszt lezárása után?
+    a: A nyertes változat beépül az oldalba, az eredményt dokumentáljuk, és a listáról kiválasztjuk a következő tesztet.

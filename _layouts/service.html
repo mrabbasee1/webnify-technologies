@@ -18,6 +18,7 @@ layout: default
   <h1>{{ sub[L] }}</h1>
   <p class="plede">{{ det }}</p>
 </div></div>
+<div class="sv-strip"><div class="wrap"><ul class="sv-strip-in"><li><span class="sv-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>{{ t_b1 }}</li><li><span class="sv-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>{{ t_b2 }}</li><li><span class="sv-ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>{{ t_b3 }}</li></ul></div></div>
 <section class="sv"><div class="wrap sv-grid">
   <div class="sv-main">
     <figure class="sv-img"><img src="/assets/img/pages/svc-{{ cat.id }}.webp" alt="{{ sub[L] }}" decoding="async" width="1200" height="750"></figure>
@@ -33,7 +34,7 @@ layout: default
     <a class="btn btn-primary" href="{{ contact_url }}?service={{ sub.slug }}">{{ t_quote }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
   </aside>
 </div></section>
-<section class="cnext"><div class="wrap">
+<section class="cnext svhow"><div class="wrap">
   <h2>{{ t_how }}</h2>
   <div class="cnext-grid">
     <div class="cnext-c"><span>01</span><h3>{{ h1 }}</h3><p>{{ h1p }}</p></div>
@@ -46,7 +47,7 @@ layout: default
   <div><span class="eyebrow eyebrow-ink">FAQ</span><h2>{{ t_faq }}</h2><p class="sfaq-lead">{{ t_faq_p }}</p></div>
   <div class="sfaq-list">{% for f in faqs %}<details class="fq"{% if forloop.first %} open{% endif %}><summary>{{ f.q }}<span class="fq-ic" aria-hidden="true"></span></summary><p>{{ f.a }}</p></details>{% endfor %}</div>
 </div></section>{% endif %}
-<section class="scat"><div class="wrap">
+<section class="scat svrel"><div class="wrap">
   <h2 class="sv-rel-h">{{ t_rel }}</h2>
   <div class="sgrid">
   {%- assign shown = 0 -%}

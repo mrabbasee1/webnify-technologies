@@ -144,3 +144,9 @@ files in this repository.
 - `_includes/consent.html` shows the cookie banner and `_includes/analytics.html` loads GA4 only after the visitor accepts. Both are off until `ga_id` is set in `_config.yml`.
 - The loading screen is on the two homepages only and shows once per browser session (`#pl`, inline in `index.html` and `hu/index.html`).
 - Blog covers named `assets/img/blog/cover-<slug>.jpg` are generated placeholders. Replace with a photo and update `image:` in the post.
+
+## FAQ page and menu order
+
+- `faq/` and `hu/faq/` render `_includes/faq-page.html` from `_data/site_faqs.yml` (general questions, grouped).
+- Header menu order: Home, About, Services, Portfolio, FAQs, Blog. Contact is reached through the header button, the mobile menu and the footer.
+- Every blog post uses a generated branded cover in `assets/img/blog/cover-<slug>[-hu].jpg`.

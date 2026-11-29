@@ -5,7 +5,7 @@ description: "A technikai és oldalon belüli alapok, amelyek segítik egy új w
 date: 2026-11-14 09:00:00 +0100
 categories: [Keresőoptimalizálás]
 tags: [SEO, on-page SEO, technikai SEO]
-image: /assets/img/blog/seo-photo.jpg
+image: /assets/img/blog/cover-seo-checklist-for-a-new-website-hu.jpg
 image_alt: "Nyomtatott analitikai grafikonok egy laptop mellett"
 ---
 Egy új weboldal nem kerül az első napon a találatok élére, de az első napi beállítás dönti el, milyen gyorsan értik meg a keresőmotorok. Ezen a listán megyünk végig indulás előtt.

@@ -1,90 +1,139 @@
+# Five questions per service, EN + HU. Shown on the service page and in FAQPage schema.
 a-plus-ebc-content-design:
   en:
-    - q: "What is A+ content?"
-      a: "The image and text modules below the bullet points on an Amazon product page. They let a brand explain features, show the product in use and compare its range."
-    - q: "Who can use A+ content?"
-      a: "Sellers enrolled in Amazon Brand Registry. If your brand is not registered yet, we can explain the steps before the design work starts."
-    - q: "What do you need from me to design it?"
-      a: "Product photos, key features, brand colours and logo files. If photos are missing, we tell you exactly which shots are needed."
+  - q: What is A+ content?
+    a: The image and text modules below the bullet points on an Amazon product page. They let a brand explain features, show the product in use and compare its range.
+  - q: Who can use A+ content?
+    a: Sellers enrolled in Amazon Brand Registry. If your brand is not registered yet, we can explain the steps before the design work starts.
+  - q: What do you need from me to design it?
+    a: Product photos, key features, brand colours and logo files. If photos are missing, we tell you exactly which shots are needed.
+  - q: How many modules does an A+ page have?
+    a: Amazon limits the number of modules per page. We plan the layout within that limit so the most important points come first.
+  - q: Can the same design be used in other marketplaces?
+    a: The images can be adapted. Each marketplace has its own sizes and rules, so we resize and rearrange instead of copying.
   hu:
-    - q: "Mi az A+ tartalom?"
-      a: "Az Amazon termékoldalán a felsoroláspontok alatt megjelenő képes és szöveges modulok. Ezekkel a márka bemutathatja a funkciókat, a használatot és a termékcsaládot."
-    - q: "Ki használhat A+ tartalmat?"
-      a: "Az Amazon Brand Registry programba felvett eladók. Ha a márka még nincs regisztrálva, a tervezés előtt elmagyarázzuk a lépéseket."
-    - q: "Mire van szükségük tőlem a tervezéshez?"
-      a: "Termékfotókra, a fő jellemzőkre, a márkaszínekre és a logófájlokra. Ha hiányoznak fotók, pontosan megmondjuk, milyen képekre van szükség."
+  - q: Mi az A+ tartalom?
+    a: Az Amazon termékoldalán a felsoroláspontok alatt megjelenő képes és szöveges modulok. Ezekkel a márka bemutathatja a funkciókat, a használatot és a termékcsaládot.
+  - q: Ki használhat A+ tartalmat?
+    a: Az Amazon Brand Registry programba felvett eladók. Ha a márka még nincs regisztrálva, a tervezés előtt elmagyarázzuk a lépéseket.
+  - q: Mire van szükségük tőlem a tervezéshez?
+    a: Termékfotókra, a fő jellemzőkre, a márkaszínekre és a logófájlokra. Ha hiányoznak fotók, pontosan megmondjuk, milyen képekre van szükség.
+  - q: Hány modulból áll egy A+ oldal?
+    a: Az Amazon korlátozza az oldalankénti modulok számát. Ezen a kereten belül tervezzük az elrendezést, hogy a legfontosabb pontok kerüljenek előre.
+  - q: Felhasználható ugyanaz a dizájn más piactereken is?
+    a: A képek átalakíthatók. Minden piactérnek saját méretei és szabályai vannak, ezért másolás helyett átméretezünk és átrendezünk.
 listing-store-optimization:
   en:
-    - q: "What is optimised in a listing?"
-      a: "The title, bullet points, description, backend keywords, images and attributes, so the product is found for the right searches and the page answers buyer questions."
-    - q: "Do you design the brand storefront as well?"
-      a: "Yes. We lay out the storefront pages, category navigation and banners so customers can browse the full range in one place."
-    - q: "Which marketplaces do you optimise listings for?"
-      a: "Amazon, Walmart, eBay, Etsy and TikTok Shop. Each has its own image sizes and content rules, and we follow them."
+  - q: What is optimised in a listing?
+    a: The title, bullet points, description, backend keywords, images and attributes, so the product is found for the right searches and the page answers buyer questions.
+  - q: Do you design the brand storefront as well?
+    a: Yes. We lay out the storefront pages, category navigation and banners so customers can browse the full range in one place.
+  - q: Which marketplaces do you optimise listings for?
+    a: Amazon, Walmart, eBay, Etsy and TikTok Shop. Each has its own image sizes and content rules, and we follow them.
+  - q: Do you rewrite the text or only the images?
+    a: Both. Titles, bullets and descriptions are rewritten alongside the images so the message is the same everywhere.
+  - q: How do you choose the keywords?
+    a: From marketplace search data, competitor listings and your own advertising reports, then we place them where they read naturally.
   hu:
-    - q: "Mit optimalizálnak egy terméklistában?"
-      a: "A címet, a felsoroláspontokat, a leírást, a háttérkulcsszavakat, a képeket és az attribútumokat, hogy a termék a megfelelő keresésekre jelenjen meg, és az oldal megválaszolja a vásárlók kérdéseit."
-    - q: "A márkaáruházat is megtervezik?"
-      a: "Igen. Megtervezzük az áruházoldalakat, a kategórianavigációt és a bannereket, hogy a vásárlók egy helyen böngészhessék a teljes kínálatot."
-    - q: "Mely piacterekre optimalizálnak terméklistákat?"
-      a: "Az Amazon, a Walmart, az eBay, az Etsy és a TikTok Shop felületeire. Mindegyiknek saját képméretei és tartalmi szabályai vannak, ezeket követjük."
+  - q: Mit optimalizálnak egy terméklistában?
+    a: A címet, a felsoroláspontokat, a leírást, a háttérkulcsszavakat, a képeket és az attribútumokat, hogy a termék a megfelelő keresésekre jelenjen meg, és az oldal megválaszolja a vásárlók kérdéseit.
+  - q: A márkaáruházat is megtervezik?
+    a: Igen. Megtervezzük az áruházoldalakat, a kategórianavigációt és a bannereket, hogy a vásárlók egy helyen böngészhessék a teljes kínálatot.
+  - q: Mely piacterekre optimalizálnak terméklistákat?
+    a: Az Amazon, a Walmart, az eBay, az Etsy és a TikTok Shop felületeire. Mindegyiknek saját képméretei és tartalmi szabályai vannak, ezeket követjük.
+  - q: A szöveget is átírják, vagy csak a képeket?
+    a: Mindkettőt. A címeket, a felsoroláspontokat és a leírásokat a képekkel együtt írjuk át, hogy az üzenet mindenhol ugyanaz legyen.
+  - q: Hogyan választják ki a kulcsszavakat?
+    a: A piactér keresési adataiból, a versenytársak terméklistáiból és az Ön hirdetési riportjaiból, majd oda helyezzük őket, ahol természetesen olvashatók.
 brand-story-design:
   en:
-    - q: "What is the Brand Story section?"
-      a: "A scrolling carousel on Amazon product pages that introduces the brand itself: who you are, what you stand for and what else you sell."
-    - q: "How is it different from A+ content?"
-      a: "A+ content explains one product. Brand Story is about the brand and appears across all your listings, so it is designed once and reused."
-    - q: "Can you write the brand story text too?"
-      a: "Yes. We write short copy from the background you give us and fit it to the character limits of each card."
+  - q: What is the Brand Story section?
+    a: 'A scrolling carousel on Amazon product pages that introduces the brand itself: who you are, what you stand for and what else you sell.'
+  - q: How is it different from A+ content?
+    a: A+ content explains one product. Brand Story is about the brand and appears across all your listings, so it is designed once and reused.
+  - q: Can you write the brand story text too?
+    a: Yes. We write short copy from the background you give us and fit it to the character limits of each card.
+  - q: What do you need from us to start?
+    a: A short background on the brand, your logo and colours, product photos and any lifestyle images you already have.
+  - q: Can it be updated later?
+    a: Yes. Cards can be changed when you add products or a new season starts, without rebuilding the whole section.
   hu:
-    - q: "Mi a Brand Story szekció?"
-      a: "Görgethető körhinta az Amazon termékoldalain, amely magát a márkát mutatja be: kik Önök, mit képviselnek, és mit kínálnak még."
-    - q: "Miben különbözik az A+ tartalomtól?"
-      a: "Az A+ tartalom egy terméket mutat be. A Brand Story a márkáról szól, és minden terméklistán megjelenik, így egyszer készül el, és többször használható."
-    - q: "A márkatörténet szövegét is megírják?"
-      a: "Igen. Az Öntől kapott háttéranyagból rövid szöveget írunk, és az egyes kártyák karakterkorlátjához igazítjuk."
+  - q: Mi a Brand Story szekció?
+    a: 'Görgethető körhinta az Amazon termékoldalain, amely magát a márkát mutatja be: kik Önök, mit képviselnek, és mit kínálnak még.'
+  - q: Miben különbözik az A+ tartalomtól?
+    a: Az A+ tartalom egy terméket mutat be. A Brand Story a márkáról szól, és minden terméklistán megjelenik, így egyszer készül el, és többször használható.
+  - q: A márkatörténet szövegét is megírják?
+    a: Igen. Az Öntől kapott háttéranyagból rövid szöveget írunk, és az egyes kártyák karakterkorlátjához igazítjuk.
+  - q: Mire van szükségük tőlünk az induláshoz?
+    a: Rövid háttérre a márkáról, a logóra és a színekre, termékfotókra és a már meglévő életképekre.
+  - q: Később frissíthető?
+    a: Igen. A kártyák módosíthatók új termékek vagy szezon esetén, a teljes szekció újraépítése nélkül.
 custom-marketing-materials:
   en:
-    - q: "What kinds of marketing materials do you design?"
-      a: "Brochures, flyers, product inserts, packaging labels, presentations, banners and company profiles, for print and for screen."
-    - q: "Do you supply print-ready files?"
-      a: "Yes. Files are delivered in the format, size, bleed and colour mode your printer asks for, along with web versions if you need them."
-    - q: "Can you follow our existing brand guidelines?"
-      a: "Yes. Send the guidelines or existing materials and we match fonts, colours and tone. If there are none, we agree a simple style first."
+  - q: What kinds of marketing materials do you design?
+    a: Brochures, flyers, product inserts, packaging labels, presentations, banners and company profiles, for print and for screen.
+  - q: Do you supply print-ready files?
+    a: Yes. Files are delivered in the format, size, bleed and colour mode your printer asks for, along with web versions if you need them.
+  - q: Can you follow our existing brand guidelines?
+    a: Yes. Send the guidelines or existing materials and we match fonts, colours and tone. If there are none, we agree a simple style first.
+  - q: Can you write the text as well as design it?
+    a: Yes. We can write headlines and body copy from your notes, or lay out text you supply.
+  - q: How many revision rounds are included?
+    a: The number is stated in the scope before we start, so you know what is covered.
   hu:
-    - q: "Milyen marketinganyagokat terveznek?"
-      a: "Brosúrákat, szórólapokat, termékmellékleteket, csomagolási címkéket, prezentációkat, bannereket és cégbemutatókat, nyomtatásra és képernyőre egyaránt."
-    - q: "Nyomdakész fájlokat adnak?"
-      a: "Igen. A fájlokat a nyomda által kért formátumban, méretben, kifutóval és színmódban adjuk át, igény szerint webes változattal együtt."
-    - q: "Követni tudják a meglévő arculati útmutatónkat?"
-      a: "Igen. Küldje el az útmutatót vagy a meglévő anyagokat, és ezekhez igazítjuk a betűtípusokat, a színeket és a hangnemet. Ha nincs ilyen, először egy egyszerű stílusban állapodunk meg."
+  - q: Milyen marketinganyagokat terveznek?
+    a: Brosúrákat, szórólapokat, termékmellékleteket, csomagolási címkéket, prezentációkat, bannereket és cégbemutatókat, nyomtatásra és képernyőre egyaránt.
+  - q: Nyomdakész fájlokat adnak?
+    a: Igen. A fájlokat a nyomda által kért formátumban, méretben, kifutóval és színmódban adjuk át, igény szerint webes változattal együtt.
+  - q: Követni tudják a meglévő arculati útmutatónkat?
+    a: Igen. Küldje el az útmutatót vagy a meglévő anyagokat, és ezekhez igazítjuk a betűtípusokat, a színeket és a hangnemet. Ha nincs ilyen, először egy egyszerű stílusban állapodunk meg.
+  - q: A szöveget is megírják a tervezés mellett?
+    a: Igen. A jegyzetei alapján megírjuk a címsorokat és a törzsszöveget, vagy az Ön által adott szöveget tördeljük.
+  - q: Hány módosítási kör jár?
+    a: A számot a feladatkörben rögzítjük a kezdés előtt, így tudja, mit tartalmaz a munka.
 social-media-ad-graphics:
   en:
-    - q: "Which formats do you design?"
-      a: "Feed posts, stories, reels covers, carousels and ad creatives in the sizes each platform requires."
-    - q: "Do you make several versions of an ad for testing?"
-      a: "Yes. We usually prepare a few variations of the headline, image and call to action so the ad platform can find the best performer."
-    - q: "Can you create templates my team can reuse?"
-      a: "Yes. We can deliver editable templates so your team can produce new posts in the same style."
+  - q: Which formats do you design?
+    a: Feed posts, stories, reels covers, carousels and ad creatives in the sizes each platform requires.
+  - q: Do you make several versions of an ad for testing?
+    a: Yes. We usually prepare a few variations of the headline, image and call to action so the ad platform can find the best performer.
+  - q: Can you create templates my team can reuse?
+    a: Yes. We can deliver editable templates so your team can produce new posts in the same style.
+  - q: Do you make animated or video ads?
+    a: Yes. Short animations and simple video edits can be produced alongside static graphics.
+  - q: What do you need to begin?
+    a: Product images, brand colours and fonts, the offer or message, and the platforms the ads will run on.
   hu:
-    - q: "Milyen formátumokat terveznek?"
-      a: "Hírfolyam-posztokat, történeteket, reels borítókat, körhintákat és hirdetési kreatívokat az egyes platformok által megkövetelt méretekben."
-    - q: "Készítenek több változatot egy hirdetésből teszteléshez?"
-      a: "Igen. Általában néhány változatot készítünk a címsorból, a képből és a cselekvésre ösztönzésből, hogy a hirdetési rendszer megtalálja a legjobban teljesítőt."
-    - q: "Készítenek újrahasználható sablonokat a csapatomnak?"
-      a: "Igen. Szerkeszthető sablonokat adunk át, így a csapata azonos stílusban készíthet új posztokat."
+  - q: Milyen formátumokat terveznek?
+    a: Hírfolyam-posztokat, történeteket, reels borítókat, körhintákat és hirdetési kreatívokat az egyes platformok által megkövetelt méretekben.
+  - q: Készítenek több változatot egy hirdetésből teszteléshez?
+    a: Igen. Általában néhány változatot készítünk a címsorból, a képből és a cselekvésre ösztönzésből, hogy a hirdetési rendszer megtalálja a legjobban teljesítőt.
+  - q: Készítenek újrahasználható sablonokat a csapatomnak?
+    a: Igen. Szerkeszthető sablonokat adunk át, így a csapata azonos stílusban készíthet új posztokat.
+  - q: Készítenek animált vagy videós hirdetéseket?
+    a: Igen. Rövid animációk és egyszerű videóvágások is készülhetnek a statikus grafikák mellett.
+  - q: Mire van szükségük a kezdéshez?
+    a: Termékképekre, a márka színeire és betűtípusaira, az ajánlatra vagy üzenetre, és a platformokra, ahol a hirdetések futnak.
 brand-identity-design:
   en:
-    - q: "What is included in a brand identity?"
-      a: "A logo with its variations, a colour palette, typography, basic graphic elements and a short guideline document that shows how to use them."
-    - q: "How many logo concepts will I see?"
-      a: "That is agreed in the scope before work starts. You see distinct directions first, then we refine the one you choose."
-    - q: "Which files do I receive at the end?"
-      a: "Vector and image versions of the logo for print and web, colour codes, font details and the brand guidelines as a PDF."
+  - q: What is included in a brand identity?
+    a: A logo with its variations, a colour palette, typography, basic graphic elements and a short guideline document that shows how to use them.
+  - q: How many logo concepts will I see?
+    a: That is agreed in the scope before work starts. You see distinct directions first, then we refine the one you choose.
+  - q: Which files do I receive at the end?
+    a: Vector and image versions of the logo for print and web, colour codes, font details and the brand guidelines as a PDF.
+  - q: Can you refresh an existing logo instead of starting again?
+    a: Yes. A refresh keeps what customers already recognise and fixes what no longer works.
+  - q: Do you also design packaging and the website?
+    a: Yes. Once the identity is agreed, the same team can apply it to packaging, listings, social templates and the website.
   hu:
-    - q: "Mit tartalmaz egy márkaarculat?"
-      a: "Logót és annak változatait, színpalettát, tipográfiát, alapvető grafikai elemeket és egy rövid arculati útmutatót a használatukról."
-    - q: "Hány logókoncepciót fogok látni?"
-      a: "Ezt a feladatkörben rögzítjük a munka megkezdése előtt. Először eltérő irányokat lát, majd a kiválasztottat finomítjuk."
-    - q: "Milyen fájlokat kapok a végén?"
-      a: "A logó vektoros és képes változatait nyomtatásra és webre, a színkódokat, a betűtípusok adatait és az arculati útmutatót PDF-ben."
+  - q: Mit tartalmaz egy márkaarculat?
+    a: Logót és annak változatait, színpalettát, tipográfiát, alapvető grafikai elemeket és egy rövid arculati útmutatót a használatukról.
+  - q: Hány logókoncepciót fogok látni?
+    a: Ezt a feladatkörben rögzítjük a munka megkezdése előtt. Először eltérő irányokat lát, majd a kiválasztottat finomítjuk.
+  - q: Milyen fájlokat kapok a végén?
+    a: A logó vektoros és képes változatait nyomtatásra és webre, a színkódokat, a betűtípusok adatait és az arculati útmutatót PDF-ben.
+  - q: Fel tudják frissíteni a meglévő logót újrakezdés helyett?
+    a: Igen. A frissítés megtartja, amit a vásárlók már felismernek, és kijavítja, ami már nem működik.
+  - q: Csomagolást és weboldalt is terveznek?
+    a: Igen. Az arculat jóváhagyása után ugyanaz a csapat alkalmazza a csomagoláson, a terméklistákon, a közösségi sablonokon és a weboldalon.

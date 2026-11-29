@@ -1,0 +1,23 @@
+{%- assign L = include.lang -%}{%- assign groups = site.data.site_faqs[L] -%}
+{%- if L == "hu" -%}{%- assign f_eyebrow = "GYIK" -%}{%- assign f_h1 = "Gyakori kérdések" -%}{%- assign f_lead = "Rövid válaszok arra, hogyan dolgozunk, mennyibe kerül, és mi történik az indulás után." -%}{%- assign f_more_h = "Nem találta a választ?" -%}{%- assign f_more_p = "Írjon nekünk, és egy munkanapon belül válaszolunk. Az egyes szolgáltatások saját kérdései a szolgáltatásoldalakon találhatók." -%}{%- assign f_b1 = "Kapcsolat" -%}{%- assign f_b2 = "Szolgáltatások" -%}{%- assign contact_url = "/hu/contact/" -%}{%- assign services_url = "/hu/services/" -%}
+{%- else -%}{%- assign f_eyebrow = "FAQs" -%}{%- assign f_h1 = "Frequently asked questions" -%}{%- assign f_lead = "Short answers on how we work, what it costs and what happens after launch." -%}{%- assign f_more_h = "Did not find your answer?" -%}{%- assign f_more_p = "Send us a message and we will reply within one business day. Questions about a specific service are answered on each service page." -%}{%- assign f_b1 = "Get in Touch" -%}{%- assign f_b2 = "View Services" -%}{%- assign contact_url = "/contact/" -%}{%- assign services_url = "/services/" -%}{%- endif -%}
+<section class="bhero"><div class="wrap">
+  <span class="eyebrow">{{ f_eyebrow }}</span>
+  <h1>{{ f_h1 }}</h1>
+  <p>{{ f_lead }}</p>
+</div></section>
+<section class="fqp"><div class="wrap fqp-grid">
+  <nav class="fqp-nav" aria-label="{{ f_eyebrow }}">{% for g in groups %}<a href="#faq-{{ forloop.index }}"><span>0{{ forloop.index }}</span>{{ g.group }}</a>{% endfor %}
+    <div class="fqp-help"><b>{{ f_more_h }}</b><p>{{ f_more_p }}</p><a class="btn btn-primary" href="{{ contact_url }}">{{ f_b1 }}</a><a class="fqp-l" href="{{ services_url }}">{{ f_b2 }} <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+  </nav>
+  <div class="fqp-main">
+  {%- for g in groups %}
+    {% assign gi = forloop.index %}<div class="fqp-g" id="faq-{{ forloop.index }}"><h2><span>0{{ forloop.index }}</span>{{ g.group }}</h2>
+    {% for f in g.items %}<details class="fq"{% if forloop.first and gi == 1 %} open{% endif %}><summary>{{ f.q }}<span class="fq-ic" aria-hidden="true"></span></summary><p>{{ f.a }}</p></details>{% endfor %}
+    </div>
+  {%- endfor %}
+  </div>
+</div></section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"{{ L }}","url":"{{ site.url }}{{ page.url }}","mainEntity":[{% for g in groups %}{% assign gl = forloop.last %}{% for f in g.items %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless gl and forloop.last %},{% endunless %}{% endfor %}{% endfor %}]}
+</script>

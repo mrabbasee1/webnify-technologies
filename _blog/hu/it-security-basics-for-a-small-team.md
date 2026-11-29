@@ -5,7 +5,7 @@ description: "A kisvállalkozásokat érő betörések többsége egyszerű rés
 date: 2026-11-22 09:00:00 +0100
 categories: [Informatika]
 tags: [biztonság, biztonsági mentés, jelszavak]
-image: /assets/img/blog/it-photo.jpg
+image: /assets/img/blog/cover-it-security-basics-for-a-small-team-hu.jpg
 image_alt: "Lakatot és pajzsot mutató laptop, mellette biztonsági kulcs és telefon"
 ---
 A támadók ritkán választanak ki név szerint egy kisvállalkozást. Könnyű réseket keresnek: újrahasznált jelszót, elavult bővítményt, kétlépcsős belépés nélküli postafiókot. Az alábbi hét szokás a leggyakoribbakat bezárja.

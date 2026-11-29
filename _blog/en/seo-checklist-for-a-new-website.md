@@ -5,7 +5,7 @@ description: "The technical and on-page basics that help a new site get indexed 
 date: 2026-11-14 09:00:00 +0100
 categories: [Search Engine Optimization]
 tags: [SEO, on-page SEO, technical SEO]
-image: /assets/img/blog/seo-photo.jpg
+image: /assets/img/blog/cover-seo-checklist-for-a-new-website.jpg
 image_alt: "Printed analytics charts next to a laptop"
 ---
 A new website does not rank on day one, but the setup on day one decides how quickly search engines can understand it. This is the list we work through before a launch.

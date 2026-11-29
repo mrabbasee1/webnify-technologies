@@ -5,7 +5,7 @@ description: "How your own store compares with Amazon, Walmart, eBay, Etsy and T
 date: 2026-11-10 09:00:00 +0100
 categories: [E-Commerce]
 tags: [Shopify, WooCommerce, marketplaces]
-image: /assets/img/blog/ecommerce-photo.jpg
+image: /assets/img/blog/cover-choosing-where-to-sell-online.jpg
 image_alt: "Two shop owners looking at a laptop in a clothing store"
 ---
 There are two ways to sell online: on your own store, or on a marketplace that already has the buyers. Most growing brands end up using both, but the order matters.

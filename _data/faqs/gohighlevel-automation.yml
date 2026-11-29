@@ -1,75 +1,116 @@
+# Five questions per service, EN + HU. Shown on the service page and in FAQPage schema.
 crm-pipeline-setup:
   en:
-    - q: "What is a pipeline in GoHighLevel?"
-      a: "A board that shows every lead by stage, for example new, contacted, booked and won, so the team can see what needs attention."
-    - q: "Can you import my existing contacts?"
-      a: "Yes. We clean and import contacts from spreadsheets or another CRM, with tags and custom fields mapped so nothing is lost."
-    - q: "Will my team be shown how to use it?"
-      a: "Yes. We hand over with a walkthrough and short written notes for the tasks your team does every day."
+  - q: What is a pipeline in GoHighLevel?
+    a: A board that shows every lead by stage, for example new, contacted, booked and won, so the team can see what needs attention.
+  - q: Can you import my existing contacts?
+    a: Yes. We clean and import contacts from spreadsheets or another CRM, with tags and custom fields mapped so nothing is lost.
+  - q: Will my team be shown how to use it?
+    a: Yes. We hand over with a walkthrough and short written notes for the tasks your team does every day.
+  - q: Can GoHighLevel replace the tools I use now?
+    a: Often it can replace separate tools for forms, email, texting and booking. We map your current tools first and only move what makes sense.
+  - q: Can each team member have their own access?
+    a: Yes. Users get their own login with permissions that match their role.
   hu:
-    - q: "Mi az a pipeline a GoHighLevelben?"
-      a: "Olyan tábla, amely minden érdeklődőt szakasz szerint mutat, például új, megkeresett, időpontot foglalt és megnyert, így a csapat látja, mivel kell foglalkozni."
-    - q: "Importálni tudják a meglévő kontaktjaimat?"
-      a: "Igen. Táblázatból vagy más CRM-ből megtisztítva importáljuk a kontaktokat, a címkék és az egyedi mezők megfeleltetésével, hogy semmi ne vesszen el."
-    - q: "Megmutatják a csapatomnak a használatát?"
-      a: "Igen. Az átadáskor végigvezetjük a rendszeren, és rövid írásos útmutatót adunk a napi feladatokhoz."
+  - q: Mi az a pipeline a GoHighLevelben?
+    a: Olyan tábla, amely minden érdeklődőt szakasz szerint mutat, például új, megkeresett, időpontot foglalt és megnyert, így a csapat látja, mivel kell foglalkozni.
+  - q: Importálni tudják a meglévő kontaktjaimat?
+    a: Igen. Táblázatból vagy más CRM-ből megtisztítva importáljuk a kontaktokat, a címkék és az egyedi mezők megfeleltetésével, hogy semmi ne vesszen el.
+  - q: Megmutatják a csapatomnak a használatát?
+    a: Igen. Az átadáskor végigvezetjük a rendszeren, és rövid írásos útmutatót adunk a napi feladatokhoz.
+  - q: Kiválthatja a GoHighLevel a jelenlegi eszközeimet?
+    a: Gyakran kiváltja a külön űrlap-, e-mail-, SMS- és foglalási eszközöket. Előbb feltérképezzük a jelenlegi eszközeit, és csak azt költöztetjük, aminek értelme van.
+  - q: Kaphat minden csapattag saját hozzáférést?
+    a: Igen. A felhasználók saját belépést kapnak, a szerepükhöz illő jogosultságokkal.
 lead-capture-funnels:
   en:
-    - q: "What is a lead capture funnel?"
-      a: "A short sequence of pages, usually a landing page, a form and a thank-you page, built to turn a visitor into an enquiry."
-    - q: "Do you write the page copy as well?"
-      a: "Yes. We write the headline, offer and form questions, and you approve the text before the funnel goes live."
-    - q: "Where do the leads go after the form?"
-      a: "Straight into your CRM pipeline with the source recorded, and an automatic email or text confirms the enquiry."
+  - q: What is a lead capture funnel?
+    a: A short sequence of pages, usually a landing page, a form and a thank-you page, built to turn a visitor into an enquiry.
+  - q: Do you write the page copy as well?
+    a: Yes. We write the headline, offer and form questions, and you approve the text before the funnel goes live.
+  - q: Where do the leads go after the form?
+    a: Straight into your CRM pipeline with the source recorded, and an automatic email or text confirms the enquiry.
+  - q: Can the funnel connect to my ads?
+    a: Yes. We add tracking so each lead is tied to the campaign it came from.
+  - q: Do you test different versions of the page?
+    a: Yes. Headlines, offers and form length can be tested against each other once there is enough traffic.
   hu:
-    - q: "Mi az az érdeklődőgyűjtő tölcsér?"
-      a: "Rövid oldalsorozat, általában landing oldal, űrlap és köszönőoldal, amely a látogatóból érdeklődőt csinál."
-    - q: "Az oldalak szövegét is megírják?"
-      a: "Igen. Megírjuk a címsort, az ajánlatot és az űrlap kérdéseit, a szöveget pedig Ön hagyja jóvá az élesítés előtt."
-    - q: "Hová kerülnek az érdeklődők az űrlap után?"
-      a: "Közvetlenül a CRM értékesítési folyamatába, a forrás rögzítésével, az érdeklődést pedig automatikus e-mail vagy SMS igazolja vissza."
+  - q: Mi az az érdeklődőgyűjtő tölcsér?
+    a: Rövid oldalsorozat, általában landing oldal, űrlap és köszönőoldal, amely a látogatóból érdeklődőt csinál.
+  - q: Az oldalak szövegét is megírják?
+    a: Igen. Megírjuk a címsort, az ajánlatot és az űrlap kérdéseit, a szöveget pedig Ön hagyja jóvá az élesítés előtt.
+  - q: Hová kerülnek az érdeklődők az űrlap után?
+    a: Közvetlenül a CRM értékesítési folyamatába, a forrás rögzítésével, az érdeklődést pedig automatikus e-mail vagy SMS igazolja vissza.
+  - q: Összeköthető a tölcsér a hirdetéseimmel?
+    a: Igen. Követést állítunk be, így minden érdeklődő ahhoz a kampányhoz kapcsolódik, amelyből érkezett.
+  - q: Tesztelik az oldal különböző változatait?
+    a: Igen. A címsorok, az ajánlatok és az űrlap hossza összevethető, amint elegendő a forgalom.
 follow-up-automation:
   en:
-    - q: "What can be automated in follow-up?"
-      a: "Replies to new enquiries, reminders, missed-call text-backs, quote follow-ups and re-engagement messages for old leads."
-    - q: "Will automated messages sound robotic?"
-      a: "They should not. We write them in your tone, keep them short and stop the sequence as soon as the person replies."
-    - q: "Is automated texting and emailing legal?"
-      a: "It is when people have consented and can opt out. Rules differ by country, so we build consent and unsubscribe steps in and recommend checking local requirements."
+  - q: What can be automated in follow-up?
+    a: Replies to new enquiries, reminders, missed-call text-backs, quote follow-ups and re-engagement messages for old leads.
+  - q: Will automated messages sound robotic?
+    a: They should not. We write them in your tone, keep them short and stop the sequence as soon as the person replies.
+  - q: Is automated texting and emailing legal?
+    a: It is when people have consented and can opt out. Rules differ by country, so we build consent and unsubscribe steps in and recommend checking local requirements.
+  - q: Which channels can the follow-up use?
+    a: Email, text messages, WhatsApp where available, voicemail drops and tasks for your team.
+  - q: Can I see every conversation in one place?
+    a: Yes. Messages from all channels appear in one inbox per contact, so anyone on the team can pick up the thread.
   hu:
-    - q: "Mit lehet automatizálni az utánkövetésben?"
-      a: "Az új érdeklődésekre adott válaszokat, az emlékeztetőket, a nem fogadott hívás utáni SMS-t, az ajánlatok utánkövetését és a régi érdeklődők újraaktiváló üzeneteit."
-    - q: "Gépiesnek hatnak majd az automatizált üzenetek?"
-      a: "Nem szabad, hogy így legyen. Az Ön hangnemében, röviden írjuk meg őket, és a sorozat leáll, amint a címzett válaszol."
-    - q: "Jogszerű az automatizált SMS- és e-mail-küldés?"
-      a: "Igen, ha a címzett hozzájárult, és le tud iratkozni. A szabályok országonként eltérnek, ezért beépítjük a hozzájárulási és leiratkozási lépéseket, és javasoljuk a helyi előírások ellenőrzését."
+  - q: Mit lehet automatizálni az utánkövetésben?
+    a: Az új érdeklődésekre adott válaszokat, az emlékeztetőket, a nem fogadott hívás utáni SMS-t, az ajánlatok utánkövetését és a régi érdeklődők újraaktiváló üzeneteit.
+  - q: Gépiesnek hatnak majd az automatizált üzenetek?
+    a: Nem szabad, hogy így legyen. Az Ön hangnemében, röviden írjuk meg őket, és a sorozat leáll, amint a címzett válaszol.
+  - q: Jogszerű az automatizált SMS- és e-mail-küldés?
+    a: Igen, ha a címzett hozzájárult, és le tud iratkozni. A szabályok országonként eltérnek, ezért beépítjük a hozzájárulási és leiratkozási lépéseket, és javasoljuk a helyi előírások ellenőrzését.
+  - q: Mely csatornákat használhatja az utánkövetés?
+    a: E-mailt, SMS-t, ahol elérhető, WhatsAppot, hangposta-üzenetet és a csapatnak szóló feladatokat.
+  - q: Láthatok minden beszélgetést egy helyen?
+    a: Igen. Minden csatorna üzenetei kontaktonként egy beérkező mappában jelennek meg, így a csapat bármely tagja folytathatja a beszélgetést.
 appointment-booking:
   en:
-    - q: "Can the booking calendar sync with my own calendar?"
-      a: "Yes. It connects with Google and Outlook calendars, so booked slots and your existing events block each other."
-    - q: "Can you reduce no-shows?"
-      a: "Automatic confirmations and reminders by email or text help, along with an easy reschedule link."
-    - q: "Can clients pay when they book?"
-      a: "Yes. A payment step can be added to the booking form for deposits or full payment."
+  - q: Can the booking calendar sync with my own calendar?
+    a: Yes. It connects with Google and Outlook calendars, so booked slots and your existing events block each other.
+  - q: Can you reduce no-shows?
+    a: Automatic confirmations and reminders by email or text help, along with an easy reschedule link.
+  - q: Can clients pay when they book?
+    a: Yes. A payment step can be added to the booking form for deposits or full payment.
+  - q: Can bookings be shared between team members?
+    a: Yes. Round-robin calendars spread bookings across the team, or clients can choose a specific person.
+  - q: Can I set buffers and limits?
+    a: Yes. You control working hours, gaps between appointments, minimum notice and the number of bookings per day.
   hu:
-    - q: "Szinkronizálható a foglalási naptár a saját naptárammal?"
-      a: "Igen. Összekapcsolható a Google és az Outlook naptárral, így a lefoglalt időpontok és a meglévő események kölcsönösen blokkolják egymást."
-    - q: "Csökkenthető a meg nem jelenések száma?"
-      a: "Az automatikus visszaigazolások és az e-mailes vagy SMS-es emlékeztetők segítenek, egy egyszerű átütemezési hivatkozással együtt."
-    - q: "Fizethetnek az ügyfelek foglaláskor?"
-      a: "Igen. A foglalási űrlaphoz fizetési lépés adható előleghez vagy teljes összeghez."
+  - q: Szinkronizálható a foglalási naptár a saját naptárammal?
+    a: Igen. Összekapcsolható a Google és az Outlook naptárral, így a lefoglalt időpontok és a meglévő események kölcsönösen blokkolják egymást.
+  - q: Csökkenthető a meg nem jelenések száma?
+    a: Az automatikus visszaigazolások és az e-mailes vagy SMS-es emlékeztetők segítenek, egy egyszerű átütemezési hivatkozással együtt.
+  - q: Fizethetnek az ügyfelek foglaláskor?
+    a: Igen. A foglalási űrlaphoz fizetési lépés adható előleghez vagy teljes összeghez.
+  - q: Megoszthatók a foglalások a csapattagok között?
+    a: Igen. A körforgó naptár elosztja a foglalásokat a csapatban, vagy az ügyfél konkrét személyt választhat.
+  - q: Beállíthatok szüneteket és korlátokat?
+    a: Igen. Ön szabja meg a munkaidőt, az időpontok közötti szünetet, a minimális előzetes időt és a napi foglalások számát.
 reviews-reputation:
   en:
-    - q: "How do you get more customer reviews?"
-      a: "By sending a review request automatically after a completed job or order, at a time when the customer is most likely to respond."
-    - q: "Do you only ask happy customers for reviews?"
-      a: "No. Review platforms such as Google do not allow filtering, so every customer gets the same request. We do not write or buy reviews."
-    - q: "Can I reply to reviews from one place?"
-      a: "Yes. Reviews from connected profiles appear in one inbox, where you can answer them and be alerted to new ones."
+  - q: How do you get more customer reviews?
+    a: By sending a review request automatically after a completed job or order, at a time when the customer is most likely to respond.
+  - q: Do you only ask happy customers for reviews?
+    a: No. Review platforms such as Google do not allow filtering, so every customer gets the same request. We do not write or buy reviews.
+  - q: Can I reply to reviews from one place?
+    a: Yes. Reviews from connected profiles appear in one inbox, where you can answer them and be alerted to new ones.
+  - q: What do you do about a negative review?
+    a: You are alerted straight away. We help you write a calm, factual reply and follow up with the customer privately.
+  - q: Which review sites can you connect?
+    a: Google and Facebook profiles are supported directly. Other platforms can be linked from the review request message.
   hu:
-    - q: "Hogyan szereznek több vásárlói értékelést?"
-      a: "A teljesített munka vagy rendelés után automatikusan értékeléskérést küldünk, akkor, amikor a vásárló a legnagyobb eséllyel válaszol."
-    - q: "Csak az elégedett vásárlóktól kérnek értékelést?"
-      a: "Nem. Az értékelőplatformok, például a Google, nem engedik a szűrést, ezért minden vásárló ugyanazt a kérést kapja. Értékelést nem írunk és nem vásárolunk."
-    - q: "Egy helyről válaszolhatok az értékelésekre?"
-      a: "Igen. Az összekapcsolt profilok értékelései egy beérkező mappában jelennek meg, ahol válaszolhat rájuk, és értesítést kap az újakról."
+  - q: Hogyan szereznek több vásárlói értékelést?
+    a: A teljesített munka vagy rendelés után automatikusan értékeléskérést küldünk, akkor, amikor a vásárló a legnagyobb eséllyel válaszol.
+  - q: Csak az elégedett vásárlóktól kérnek értékelést?
+    a: Nem. Az értékelőplatformok, például a Google, nem engedik a szűrést, ezért minden vásárló ugyanazt a kérést kapja. Értékelést nem írunk és nem vásárolunk.
+  - q: Egy helyről válaszolhatok az értékelésekre?
+    a: Igen. Az összekapcsolt profilok értékelései egy beérkező mappában jelennek meg, ahol válaszolhat rájuk, és értesítést kap az újakról.
+  - q: Mit tesznek egy negatív értékelés esetén?
+    a: Azonnal értesítést kap. Segítünk nyugodt, tényszerű választ írni, és külön megkeressük a vásárlót.
+  - q: Mely értékelőoldalak köthetők össze?
+    a: A Google- és a Facebook-profil közvetlenül támogatott. Más platformok az értékeléskérő üzenetből hivatkozhatók.

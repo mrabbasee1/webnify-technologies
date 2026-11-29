@@ -464,7 +464,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 <div id="pl" role="status" aria-label="Loading"><div class="pl-m"><img src="assets/img/site-icon.svg?v=4" width="74" height="74" alt=""></div><div class="pl-b"><i></i></div></div><script>(function(){var p=document.getElementById('pl'),t=Date.now();function go(){setTimeout(function(){p.className='go';setTimeout(function(){p.style.display='none'},500)},Math.max(0,650-(Date.now()-t)))}if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <header id="hdr"><div class="wrap nav">
   <a href="#home"><img class="lg" src="assets/img/logo.svg" width="1221" height="266" alt="Webnify Technologies"></a>
-  <ul><li><a href="#home">Home</a></li><li class="has-mega"><a href="/services/" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Services <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>{% include svc-mega.html lang="en" %}</li><li><a href="/portfolio/">Portfolio</a></li>{% assign nav_posts = site.blog | where: "lang", "en" | where_exp: "p", "p.unlisted != true" %}{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul>
+  <ul><li><a href="#home">Home</a></li><li><a href="/about/">About</a></li><li class="has-mega"><a href="/services/" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Services <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>{% include svc-mega.html lang="en" %}</li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/faq/">FAQs</a></li>{% assign nav_posts = site.blog | where: "lang", "en" | where_exp: "p", "p.unlisted != true" %}{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}</ul>
   <div class="nav-right"><div class="langsw" aria-label="Language"><a class="lsw active" href="./" onclick="wl('en')">EN</a><a class="lsw" href="hu/" onclick="wl('hu')">HU</a></div><button class="btn btn-primary" onclick="openQuote()">Get a Quote</button><button class="burger" onclick="openM()" aria-label="Open menu">
 <svg
   class="lucide lucide-menu"
@@ -508,9 +508,10 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   </div>
   <nav class="mnav-links">
     <a href="#home" onclick="closeM()">Home</a>
+    <a href="/about/" onclick="closeM()">About</a>
     <details class="mnav-svc"><summary>Services <svg class="chev" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mnav-sub">{% for s in site.data.services %}<a href="/services/#{{ s.id }}" onclick="closeM()">{{ s.en.name }}</a>{% endfor %}<a href="/services/">All Services</a></div></details>
     <a href="/portfolio/" onclick="closeM()">Portfolio</a>
-    <a href="/about/" onclick="closeM()">About</a>
+    <a href="/faq/" onclick="closeM()">FAQs</a>
     {% if nav_posts.size > 0 %}<a href="/blog/">Blog</a> {% endif %}<a href="/contact/" onclick="closeM()">Contact</a>
   </nav>
   <div class="mnav-lang"><span class="mnav-lang-l">Language</span><div class="langsw" aria-label="Language"><a class="lsw active" href="./" onclick="wl('en')">EN</a><a class="lsw" href="hu/" onclick="wl('hu')">HU</a></div></div>
@@ -2253,7 +2254,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 </svg>
 </a></div></div>
     <div><h4>Services</h4><ul>{% for s in site.data.services %}<li><a href="/services/#{{ s.id }}">{{ s.en.name }}</a></li>{% endfor %}</ul></div>
-    <div><h4>Company</h4><ul><li><a href="/portfolio/">Our Work</a></li>{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="/process/">Process</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="/portfolio/">Our Work</a></li>{% if nav_posts.size > 0 %}<li><a href="/blog/">Blog</a></li>{% endif %}<li><a href="/faq/">FAQs</a></li><li><a href="/process/">Process</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     <div><h4>Contact</h4><ul class="foot-ci"><li><span class="fc-ic">
 <svg
   class="lucide lucide-mail"

@@ -5,7 +5,7 @@ description: "Gyakorlati áttekintés: mely mindennapi feladatoknál térül meg
 date: 2026-11-26 09:00:00 +0100
 categories: [Mesterséges intelligencia]
 tags: [MI eszközök, automatizálás, hatékonyság]
-image: /assets/img/blog/ai-photo.jpg
+image: /assets/img/blog/cover-where-ai-saves-time-in-a-small-business-hu.jpg
 image_alt: "Három kolléga egy MI-vizualizációt néz egy laptopon"
 ---
 A legtöbb kis csapatnak nincs szüksége MI-stratégiára. Arra van szüksége, hogy két-három ismétlődő feladat kevesebb időt vegyen el. Érdemes itt kezdeni, megmérni az eredményt, és csak utána dönteni a folytatásról.

@@ -57,6 +57,7 @@
     <div class="cnext-c"><span>03</span><h3>{{ w3_h }}</h3><p>{{ w3_p }}</p></div>
   </div>
 </div></section>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('.sjump a')),bar=document.querySelector('.sjump-in');if(!links.length||!('IntersectionObserver' in window))return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;links.forEach(function(a){a.classList.remove('active')});var a=map[e.target.id];if(a){a.classList.add('active');if(bar.scrollWidth>bar.clientWidth)bar.scrollTo({left:a.offsetLeft-16,behavior:'smooth'})}})},{rootMargin:'-35% 0px -60% 0px'});document.querySelectorAll('section.scat[id]').forEach(function(s){io.observe(s)})})();</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":{{ page.title | jsonify }},"itemListElement":[{% for s in site.data.services %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Service","name":{{ s[L].name | jsonify }},"description":{{ s[L].desc | jsonify }},"url":"{{ site.url }}{{ page.url }}#{{ s.id }}","provider":{"@type":"Organization","name":"Webnify Technologies","url":"{{ site.url }}/"}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>
