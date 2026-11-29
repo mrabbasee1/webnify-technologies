@@ -13,6 +13,10 @@ layout: null
   <url><loc>{{ site.url }}/hu/about/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/about/"/><xhtml:link rel="alternate" hreflang="hu" href="{{ site.url }}/hu/about/"/><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/contact/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/contact/"/><xhtml:link rel="alternate" hreflang="hu" href="{{ site.url }}/hu/contact/"/><changefreq>yearly</changefreq><priority>0.8</priority></url>
   <url><loc>{{ site.url }}/hu/contact/</loc><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/contact/"/><xhtml:link rel="alternate" hreflang="hu" href="{{ site.url }}/hu/contact/"/><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>{{ site.url }}/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>{{ site.url }}/hu/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>{{ site.url }}/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>{{ site.url }}/hu/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 {%- assign sm_posts = site.blog | where_exp: "p", "p.unlisted != true" -%}
 {%- if sm_posts.size > 0 %}
   <url><loc>{{ site.url }}/blog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
