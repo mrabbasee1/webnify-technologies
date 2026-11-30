@@ -32,7 +32,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 .foot{position:relative;z-index:2;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.1)}
 .foot .lg{height:44px;margin-bottom:18px}
 .foot p{color:#9FB2CC;font-weight:500;font-size:14.5px;max-width:280px}
-.foot h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+.foot h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:18px}
 .foot ul{list-style:none;display:grid;gap:12px}
 .foot ul a{color:#9FB2CC;font-size:14.5px;font-weight:500}
 .foot ul a:hover{color:var(--accent-hi)}
@@ -111,7 +111,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 .qm-form form{background:none;border:0;box-shadow:none;padding:0}
 .qm-x{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:11px;border:0;background:var(--gray);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
 .qm-x:hover{background:#E6EBF1}
-.qm-form h4{font-size:22px;margin-bottom:6px}
+.qm-form h3{font-size:22px;margin-bottom:6px}
 .qm-form .sub{color:var(--muted);font-size:14px;font-weight:500;margin-bottom:22px}
 @media(max-width:980px){.nav .lg{height:36px}.hero-cta .btn{flex:1 1 150px;padding:13px 12px;font-size:13.5px;justify-content:center;white-space:normal;line-height:1.2}.wk-cta .btn{width:100%;justify-content:center}.nav ul,.nav-right .btn{display:none}.burger{display:block}.foot{grid-template-columns:1fr 1fr}.qm-box{grid-template-columns:1fr;max-width:460px}.qm-side{display:none}.qm{padding:16px 14px}.qm-form{padding:26px 22px}}
 @media(max-width:560px){.foot{grid-template-columns:1fr 1fr;gap:30px 24px}.foot>div:first-child,.foot>div:last-child{grid-column:1/-1}.fld input,.fld select,.fld textarea,.wa-input input{font-size:16px}}

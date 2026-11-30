@@ -289,7 +289,7 @@ form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36p
 footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;overflow:hidden}
 .foot{position:relative;z-index:2;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.1)}
 .foot .lg{height:44px;margin-bottom:18px}.foot p{color:#9FB2CC;font-weight:500;font-size:14.5px;max-width:280px}
-.foot h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+.foot h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:18px}
 .foot ul{list-style:none;display:grid;gap:12px}.foot ul a{color:#9FB2CC;font-size:14.5px;font-weight:500}.foot ul a:hover{color:var(--accent-hi)}
 .foot-soc{display:flex;gap:12px;margin-top:20px}
 .foot-soc a{width:40px;height:40px;border-radius:11px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}.foot-soc a:hover{background:var(--accent2)}
@@ -365,7 +365,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
 .qm-form form{background:none;border:0;box-shadow:none;padding:0}
 .qm-x{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:11px;border:0;background:var(--gray);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
 .qm-x:hover{background:#E6EBF1}
-.qm-form h4{font-size:22px;margin-bottom:6px}.qm-form .sub{color:var(--muted);font-size:14px;font-weight:500;margin-bottom:22px}
+.qm-form h3{font-size:22px;margin-bottom:6px}.qm-form .sub{color:var(--muted);font-size:14px;font-weight:500;margin-bottom:22px}
 @media(max-width:980px){
  .wk{width:300px;margin-right:16px}.wk-view{height:210px;overflow-y:auto;-webkit-overflow-scrolling:touch;cursor:auto}.wk-img{transform:none!important}.wk-hint{opacity:1;bottom:8px;left:8px;font-size:10px;padding:5px 9px}.wk-meta{padding:16px 18px 20px}.wk .work-head h3{font-size:18px}.wk-meta p{font-size:13.5px}
  .marq{padding:16px 0}.marq-row{flex-direction:column;gap:12px}.marq-lbl{font-size:11px}.marq-lbl::after{display:none}.mq-item{padding:0 18px;gap:9px}.mq-item b{font-size:14.5px}.mq-item svg{width:20px;height:20px}
@@ -2253,9 +2253,9 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
 </svg>
 </a></div></div>
-    <div><h4>Szolgáltatások</h4><ul>{% for s in site.data.services %}<li><a href="/hu/services/#{{ s.id }}">{{ s.hu.name }}</a></li>{% endfor %}</ul></div>
-    <div><h4>Cég</h4><ul><li><a href="/hu/portfolio/">Munkáink</a></li>{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="/hu/faq/">GYIK</a></li><li><a href="/hu/process/">Folyamat</a></li><li><a href="/hu/about/">Rólunk</a></li><li><a href="/hu/contact/">Kapcsolat</a></li></ul></div>
-    <div><h4>Kapcsolat</h4><ul class="foot-ci"><li><span class="fc-ic">
+    <div><h3>Szolgáltatások</h3><ul>{% for s in site.data.services %}<li><a href="/hu/services/#{{ s.id }}">{{ s.hu.name }}</a></li>{% endfor %}</ul></div>
+    <div><h3>Cég</h3><ul><li><a href="/hu/portfolio/">Munkáink</a></li>{% if nav_posts.size > 0 %}<li><a href="/hu/blog/">Blog</a></li>{% endif %}<li><a href="/hu/faq/">GYIK</a></li><li><a href="/hu/process/">Folyamat</a></li><li><a href="/hu/about/">Rólunk</a></li><li><a href="/hu/contact/">Kapcsolat</a></li></ul></div>
+    <div><h3>Kapcsolat</h3><ul class="foot-ci"><li><span class="fc-ic">
 <svg
   class="lucide lucide-mail"
   xmlns="http://www.w3.org/2000/svg"
@@ -2433,7 +2433,7 @@ footer{background:var(--navy3);color:#fff;padding:76px 0 32px;position:relative;
   <path d="m6 6 12 12" />
 </svg>
 </button>
-      <h4>Ajánlatkérés</h4><p class="sub">Néhány gyors adat, a többit ránk bízhatja.</p>
+      <h3>Ajánlatkérés</h3><p class="sub">Néhány gyors adat, a többit ránk bízhatja.</p>
       <form id="qform" class="js-form" onsubmit="event.preventDefault();sendForm(this)">
         <input type="hidden" name="_subject" value="New quote request — Webnify Technologies">
         <input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">

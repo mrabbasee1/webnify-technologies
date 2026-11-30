@@ -52,7 +52,7 @@ layout: default
   <div class="sgrid">
   {%- assign shown = 0 -%}
   {%- for x in cat.subs -%}{%- if x.slug != sub.slug and shown < 3 -%}{%- assign shown = shown | plus: 1 -%}
-    <article class="sc"><h3><a href="{{ base }}{{ x.slug }}/">{{ x[L] }}</a></h3><p>{{ site.data.service_details[x.slug][L] }}</p><a class="sc-link" href="{{ base }}{{ x.slug }}/" aria-label="{{ t_more }}: {{ x[L] }}">{{ t_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
+    <article class="sc"><h3><a href="{{ base }}{{ x.slug }}/">{{ x[L] }}</a></h3><p>{{ site.data.service_details[x.slug][L] }}</p><a class="sc-link" href="{{ base }}{{ x.slug }}/" >{{ t_more }}<span class="vh">: {{ x[L] }}</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></article>
   {%- endif -%}{%- endfor -%}
   </div>
   <div class="hb-cta"><a class="btn btn-line" href="{{ base }}">{{ t_all }}</a></div>
