@@ -426,3 +426,6 @@ main:has(> section.svrel:last-of-type)+.bcta{background:var(--gray);padding-top:
 .cp-fig{margin:0 0 30px;border-radius:22px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 24px 56px rgba(11,45,91,.14);background:var(--gray)}.cp-fig img{width:100%;height:100%;object-fit:cover}
 @media(max-width:980px){.ab-grid,.fd-grid,.sv-grid,.cp-grid,.sfaq-grid,.fqp-grid{gap:40px}.pr-fig{aspect-ratio:16/9;margin-bottom:40px;border-radius:20px}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+main:has(> section.fqp)+.bcta{padding-top:0}
+.ab-stats b.ab-w{font-size:26px;line-height:1.3}
+@media(max-width:980px){.cnext h2,.abs-head,.pr-h,.sv-rel-h,.pmore>.wrap>h2{margin-bottom:40px}.ab-stats b.ab-w{font-size:19px;line-height:1.4}}

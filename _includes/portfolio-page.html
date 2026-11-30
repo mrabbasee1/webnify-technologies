@@ -16,7 +16,6 @@
   <p>{{ p_lead }}</p>
 </div></section>
 <section class="blist"><div class="wrap">
-  <div class="pstats"><div><b>{{ items.size }}</b><span>{{ s1 }}</span></div><div><b>{{ plats.size }}</b><span>{{ s2 }}</span></div><div><b>12</b><span>{{ s3 }}</span></div></div>
   <div class="bfilter" id="pfilter" role="group" aria-label="{{ p_tabs }}"><button type="button" class="fchip active" data-f="">{{ p_all }} <span class="fchip-n">{{ items.size }}</span></button>{% for k in plats %}{% assign kn = 0 %}{% for p in items %}{% assign pk = p.platform | split: " " | first %}{% if pk == k %}{% assign kn = kn | plus: 1 %}{% endif %}{% endfor %}<button type="button" class="fchip" data-f="{{ k | slugify }}">{{ k | escape }} <span class="fchip-n">{{ kn }}</span></button>{% endfor %}</div>
   <div class="wgrid" id="wgrid">
   {%- for p in items -%}{%- assign pk = p.platform | split: " " | first -%}
