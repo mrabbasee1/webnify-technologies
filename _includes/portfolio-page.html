@@ -1,10 +1,10 @@
 {%- assign L = include.lang -%}
 {%- if L == "hu" -%}
   {%- assign p_eyebrow = "Portfólió" -%}{%- assign p_h1 = "Élő weboldalak és áruházak, amelyeket építettünk" -%}{%- assign p_lead = "Valódi, éles projektek márkáknak Európában, Észak-Amerikában és Ausztráliában. Szűrjön platform szerint, és nézze meg élőben." -%}
-  {%- assign p_all = "Összes" -%}{%- assign p_visit = "Élő oldal megtekintése" -%}{%- assign p_live = "élő" -%}{%- assign p_alt = " weboldal, amelyet a Webnify Technologies épített" -%}{%- assign p_tabs = "Platformok" -%}{%- assign p_hint = "Vigye fölé az egeret a teljes oldalhoz" -%}{%- assign p_feat = "Kiemelt projekt" -%}{%- assign p_scroll = "Görgessen a felfedezéshez" -%}{%- assign s1 = "Élő projekt" -%}{%- assign s2 = "Platform" -%}{%- assign s3 = "Kiszolgált ország" -%}
+  {%- assign p_all = "Összes" -%}{%- assign p_prev = "Előző oldal" -%}{%- assign p_next = "Következő oldal" -%}{%- assign p_nav = "Portfólióoldalak" -%}{%- assign p_visit = "Élő oldal megtekintése" -%}{%- assign p_live = "élő" -%}{%- assign p_alt = " weboldal, amelyet a Webnify Technologies épített" -%}{%- assign p_tabs = "Platformok" -%}{%- assign p_hint = "Vigye fölé az egeret a teljes oldalhoz" -%}{%- assign p_feat = "Kiemelt projekt" -%}{%- assign p_scroll = "Görgessen a felfedezéshez" -%}{%- assign s1 = "Élő projekt" -%}{%- assign s2 = "Platform" -%}{%- assign s3 = "Kiszolgált ország" -%}
 {%- else -%}
   {%- assign p_eyebrow = "Portfolio" -%}{%- assign p_h1 = "Live websites and stores we have built" -%}{%- assign p_lead = "Real, in-production projects for brands across Europe, North America and Australia. Filter by platform and open each one live." -%}
-  {%- assign p_all = "All" -%}{%- assign p_visit = "Visit Live Site" -%}{%- assign p_live = "live" -%}{%- assign p_alt = " website built by Webnify Technologies" -%}{%- assign p_tabs = "Platforms" -%}{%- assign p_hint = "Hover to see the full page" -%}{%- assign p_feat = "Featured project" -%}{%- assign p_scroll = "Scroll to explore" -%}{%- assign s1 = "Live projects" -%}{%- assign s2 = "Platforms" -%}{%- assign s3 = "Countries served" -%}
+  {%- assign p_all = "All" -%}{%- assign p_prev = "Previous page" -%}{%- assign p_next = "Next page" -%}{%- assign p_nav = "Portfolio pages" -%}{%- assign p_visit = "Visit Live Site" -%}{%- assign p_live = "live" -%}{%- assign p_alt = " website built by Webnify Technologies" -%}{%- assign p_tabs = "Platforms" -%}{%- assign p_hint = "Hover to see the full page" -%}{%- assign p_feat = "Featured project" -%}{%- assign p_scroll = "Scroll to explore" -%}{%- assign s1 = "Live projects" -%}{%- assign s2 = "Platforms" -%}{%- assign s3 = "Countries served" -%}
 {%- endif -%}
 {%- assign items = site.projects | sort: "order" -%}
 {%- assign plat_str = "" -%}
@@ -28,11 +28,21 @@
     </article>
   {%- endfor -%}
   </div>
+<nav class="bpager" id="ppager" aria-label="{{ p_nav }}" data-prev="{{ p_prev }}" data-next="{{ p_next }}" hidden></nav>
 <script>
-(function(){var cards=[].slice.call(document.querySelectorAll('#wgrid .wc')),chips=[].slice.call(document.querySelectorAll('#pfilter .fchip'));
-function apply(v){cards.forEach(function(c){c.hidden=!!v&&c.getAttribute('data-plat')!==v});chips.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-f')===(v||''))})}
-chips.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-f');apply(v);try{history.replaceState(null,'',v?'?platform='+encodeURIComponent(v):location.pathname)}catch(e){}})});
-var q=new URLSearchParams(location.search).get('platform');apply(q||'');})();
+(function(){var grid=document.getElementById('wgrid'),cards=[].slice.call(document.querySelectorAll('#wgrid .wc')),chips=[].slice.call(document.querySelectorAll('#pfilter .fchip')),pager=document.getElementById('ppager'),PER=9,st={v:'',page:1};
+var AR='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+function url(){var q=[];if(st.v)q.push('platform='+encodeURIComponent(st.v));if(st.page>1)q.push('page='+st.page);try{history.replaceState(null,'',q.length?'?'+q.join('&'):location.pathname)}catch(e){}}
+function btn(label,page,o){var b=document.createElement('button');b.type='button';b.className='bpg'+(o&&o.cur?' cur':'')+(o&&o.arrow==='prev'?' bpg-p':'');if(o&&o.arrow){b.innerHTML=AR;b.setAttribute('aria-label',label)}else{b.textContent=label}if(o&&o.cur)b.setAttribute('aria-current','page');if(o&&o.dis)b.disabled=true;b.addEventListener('click',function(){st.page=page;render();url();window.scrollTo({top:document.getElementById('pfilter').getBoundingClientRect().top+window.pageYOffset-110,behavior:'smooth'})});return b}
+function render(){var list=cards.filter(function(c){return !st.v||c.getAttribute('data-plat')===st.v}),pages=Math.max(1,Math.ceil(list.length/PER));if(st.page>pages)st.page=pages;if(st.page<1)st.page=1;
+cards.forEach(function(c){c.hidden=true});list.slice((st.page-1)*PER,st.page*PER).forEach(function(c){c.hidden=false});
+chips.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-f')===st.v)});
+pager.innerHTML='';pager.hidden=pages<2;if(pages<2)return;
+pager.appendChild(btn(pager.getAttribute('data-prev'),st.page-1,{arrow:'prev',dis:st.page===1}));
+for(var i=1;i<=pages;i++)pager.appendChild(btn(String(i),i,{cur:i===st.page}));
+pager.appendChild(btn(pager.getAttribute('data-next'),st.page+1,{arrow:'next',dis:st.page===pages}))}
+chips.forEach(function(b){b.addEventListener('click',function(){st.v=b.getAttribute('data-f')||'';st.page=1;render();url()})});
+var q=new URLSearchParams(location.search);st.v=q.get('platform')||'';st.page=parseInt(q.get('page'),10)||1;render();})();
 </script>
 </div></section>
 <script type="application/ld+json">
