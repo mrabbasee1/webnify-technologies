@@ -1,0 +1,8 @@
+---
+layout: null
+lang: hu
+---
+{%- assign L = page.lang -%}{"faqs":[{%- assign first = true -%}
+{%- for g in site.data.site_faqs[L] -%}{%- for it in g.items -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"q":{{ it.q | jsonify }},"a":{{ it.a | jsonify }},"s":"","u":""}{%- endfor -%}{%- endfor -%}
+{%- for c in site.data.services -%}{%- for sub in c.subs -%}{%- assign fq = site.data.faqs[c.id][sub.slug][L] -%}{%- for it in fq -%},{"q":{{ it.q | jsonify }},"a":{{ it.a | jsonify }},"s":{{ sub[L] | jsonify }},"u":"{% if L == 'hu' %}/hu{% endif %}/services/{{ sub.slug }}/"}{%- endfor -%}{%- endfor -%}{%- endfor -%}
+],"services":[{%- for c in site.data.services -%}{%- for sub in c.subs -%}{"n":{{ sub[L] | jsonify }},"c":{{ c[L].name | jsonify }},"d":{{ site.data.service_details[sub.slug][L] | jsonify }},"u":"{% if L == 'hu' %}/hu{% endif %}/services/{{ sub.slug }}/"}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}
