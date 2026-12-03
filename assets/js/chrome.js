@@ -42,8 +42,20 @@ function toTop(){scrollTo({top:0,behavior:'smooth'})}
 })();
 /* forms on inner pages: same endpoint as the homepage form */
 function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.style.opacity='.7'}
-  var done=function(){var d=document.createElement('div');d.className='cp-done';var h=document.createElement('h3');var hu=document.documentElement.lang==='hu';h.textContent=f.getAttribute('data-ok-h')||(hu?'Köszönjük!':'Thank you!');var p=document.createElement('p');p.textContent=f.getAttribute('data-ok-p')||(hu?'Megkaptuk üzenetét, és egy munkanapon belül jelentkezünk.':'We have received your message and will be in touch within one business day.');d.appendChild(h);d.appendChild(p);f.replaceWith(d)};
-  fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(done,done)}
+  var hu=document.documentElement.lang==='hu',inQ=!!(f.closest&&f.closest('#qm'));
+  var T=hu?{h:'Köszönjük!',p:'Megkaptuk az üzenetét, és egy munkanapon belül jelentkezünk.',n:'Mi történik ezután',s:['Átnézzük a megadott adatokat','Egy munkanapon belül válaszolunk','Tervet és fix árajánlatot kap'],wa:'Írjon WhatsAppon',x:'Bezárás',eh:'Az üzenet nem ment el',ep:'Az üzenetet most nem sikerült elküldeni. Próbálja újra, vagy írjon nekünk közvetlenül.',r:'Újrapróbálom',m:'E-mail küldése'}:{h:'Thank you!',p:'We have received your message and will be in touch within one business day.',n:'What happens next',s:['We review your details','We reply within one business day','You get a plan and a fixed quote'],wa:'Chat on WhatsApp',x:'Close',eh:'Your message was not sent',ep:'We could not send your message just now. Please try again, or contact us directly.',r:'Try again',m:'Send an email'};
+  var el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+  var WA='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.400L3 21l2.1-5.400A8.5 8.5 0 1 1 21 11.500Z"/></svg>';
+  var show=function(ok){var o=f.parentNode.querySelector('.fok');if(o)o.remove();var d=el('div','fok'+(ok?'':' fok-err'));d.setAttribute('role','status');d.setAttribute('aria-live','polite');
+    var ic=el('div','fok-ic');ic.innerHTML=ok?'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M15.5 27l7 7 14-15"/></svg>':'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M26 15v14M26 36.500v.500"/></svg>';d.appendChild(ic);
+    d.appendChild(el('h3','',ok?(f.getAttribute('data-ok-h')||T.h):T.eh));d.appendChild(el('p','fok-p',ok?(f.getAttribute('data-ok-p')||T.p):T.ep));
+    if(ok){var w=el('div','fok-next');w.appendChild(el('span','fok-n',T.n));var ol=el('ol');T.s.forEach(function(s,i){var li=el('li');li.appendChild(el('b','',String(i+1)));li.appendChild(el('span','',s));ol.appendChild(li)});w.appendChild(ol);d.appendChild(w)}
+    var a=el('div','fok-act');
+    if(!ok){var r=el('button','fok-b1',T.r);r.type='button';r.onclick=function(){d.remove();f.hidden=false;if(b){b.disabled=false;b.style.opacity=''}};a.appendChild(r);var m=el('a','fok-b2',T.m);m.href='mailto:info@webnifytechnologies.com';a.appendChild(m)}
+    var wa=el('a',ok?'fok-b1':'fok-b2');wa.href='https://wa.me/923251491501';wa.target='_blank';wa.rel='noopener';wa.innerHTML=WA;wa.appendChild(el('span','',T.wa));a.appendChild(wa);
+    if(ok&&inQ){var x=el('button','fok-b2',T.x);x.type='button';x.onclick=function(){closeQuote()};a.appendChild(x)}
+    d.appendChild(a);f.hidden=true;f.parentNode.insertBefore(d,f.nextSibling);if(ok){try{f.reset()}catch(e){}}};
+  fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.ok?r.json().then(function(j){show(String(j&&j.success)!=='false')},function(){show(true)}):show(false)},function(){show(false)})}
 /* WhatsApp chat widget */
 function waToggle(){document.getElementById('wa').classList.toggle('open')}
 function waSend(){var w=document.getElementById('wa'),i=document.getElementById('waMsg'),m=(i.value||'').trim(),t=m||w.getAttribute('data-text')||'';window.open('https://wa.me/923251491501?text='+encodeURIComponent(t),'_blank','noopener');i.value=''}
