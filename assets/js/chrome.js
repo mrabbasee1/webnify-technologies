@@ -59,7 +59,7 @@ function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabl
   var sj=fd.get('_subject');['_honey','_subject','_template','_captcha'].forEach(function(k){fd.delete(k)});
   fd.append('access_key','cb6d1a01-c0fc-4226-9cfb-922ede55951e');fd.append('subject',sj||'New enquiry — Webnify Technologies');fd.append('from_name','Webnify Website');fd.append('page',location.href);var em=fd.get('Email')||fd.get('email');if(em)fd.append('replyto',em);
   var ac=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ac)ac.abort()},20000);
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(tm);return r.json().then(function(j){show(!!(j&&j.success))},function(){show(false)})},function(){show(false)})}
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(tm);return r.json().then(function(j){var ok=!!(j&&j.success);show(ok);if(ok){try{document.dispatchEvent(new CustomEvent('wn:lead',{detail:{where:f.closest&&f.closest('#qm')?'quote_popup':(f.id||'page_form')}}))}catch(e){}}},function(){show(false)})},function(){show(false)})}
 /* WhatsApp chat widget */
 function waToggle(){document.getElementById('wa').classList.toggle('open')}
 function waSend(){var w=document.getElementById('wa'),i=document.getElementById('waMsg'),m=(i.value||'').trim(),t=m||w.getAttribute('data-text')||'';window.open('https://wa.me/923251491501?text='+encodeURIComponent(t),'_blank','noopener');i.value=''}
