@@ -55,7 +55,11 @@ function sendForm(f){var b=f.querySelector('button[type=submit]');if(b){b.disabl
     var wa=el('a',ok?'fok-b1':'fok-b2');wa.href='https://wa.me/923251491501';wa.target='_blank';wa.rel='noopener';wa.innerHTML=WA;wa.appendChild(el('span','',T.wa));a.appendChild(wa);
     if(ok&&inQ){var x=el('button','fok-b2',T.x);x.type='button';x.onclick=function(){closeQuote()};a.appendChild(x)}
     d.appendChild(a);f.hidden=true;f.parentNode.insertBefore(d,f.nextSibling);if(ok){try{f.reset()}catch(e){}}};
-  var ac=window.AbortController?new AbortController():null,slow=false,tm=setTimeout(function(){slow=true;if(ac)ac.abort()},8000);fetch('https://formsubmit.co/ajax/info@webnifytechnologies.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f),signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(tm);return r}).then(function(r){return r.ok?r.json().then(function(j){show(String(j&&j.success)!=='false')},function(){show(true)}):show(false)},function(){show(slow)})}
+  var fd=new FormData(f);if(fd.get('_honey')){show(true);return}
+  var sj=fd.get('_subject');['_honey','_subject','_template','_captcha'].forEach(function(k){fd.delete(k)});
+  fd.append('access_key','cb6d1a01-c0fc-4226-9cfb-922ede55951e');fd.append('subject',sj||'New enquiry — Webnify Technologies');fd.append('from_name','Webnify Website');fd.append('page',location.href);var em=fd.get('Email')||fd.get('email');if(em)fd.append('replyto',em);
+  var ac=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ac)ac.abort()},20000);
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(tm);return r.json().then(function(j){show(!!(j&&j.success))},function(){show(false)})},function(){show(false)})}
 /* WhatsApp chat widget */
 function waToggle(){document.getElementById('wa').classList.toggle('open')}
 function waSend(){var w=document.getElementById('wa'),i=document.getElementById('waMsg'),m=(i.value||'').trim(),t=m||w.getAttribute('data-text')||'';window.open('https://wa.me/923251491501?text='+encodeURIComponent(t),'_blank','noopener');i.value=''}
