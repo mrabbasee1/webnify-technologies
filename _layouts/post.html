@@ -14,7 +14,7 @@ layout: default
   <div class="wrap wrap-n">
     {% if page.image %}<figure class="pcover"><img src="{{ page.image | escape }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high" decoding="async" width="1280" height="720"></figure>{% endif %}
     <div class="prose">
-{{ content }}
+{{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}
     </div>
     {% if page.tags and page.tags.size > 0 %}<div class="ptags"><span>{{ t.tags }}:</span>{% for g in page.tags %}<a href="{{ blog_url }}?tag={{ g | slugify }}">#{{ g | escape }}</a>{% endfor %}</div>{% endif %}
     <a class="pback" href="{{ blog_url }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> {{ t.back }}</a>
