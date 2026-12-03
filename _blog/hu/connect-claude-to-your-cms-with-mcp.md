@@ -6,6 +6,7 @@ date: 2026-12-03 12:00:00 +0100
 categories: [Mesterséges intelligencia]
 tags: [Claude, MCP, Shopify, WordPress, Webflow, Wix]
 image: /assets/img/blog/cover-connect-claude-to-your-cms-with-mcp-hu.jpg
+services: [website-builder-integration, ecommerce-store-development, website-maintenance-optimization]
 image_alt: "Claude és a CMS összekapcsolása borító"
 ---
 Hasznos az az MI-asszisztens, amely csak beszélni tud a weboldaláról. Még hasznosabb az, amely megnyitja az áruházat, elolvassa a rendeléseket, és megírja a termékoldal vázlatát. Ezt a Model Context Protocol, röviden MCP teszi lehetővé, és a fő weboldalplatformok már támogatják. Ez az útmutató megmutatja, hogyan kapcsolható össze a Claude mindegyikkel.

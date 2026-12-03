@@ -6,6 +6,7 @@ date: 2026-12-03 12:00:00 +0100
 categories: [Artificial Intelligence]
 tags: [Claude, MCP, Shopify, WordPress, Webflow, Wix]
 image: /assets/img/blog/cover-connect-claude-to-your-cms-with-mcp.jpg
+services: [website-builder-integration, ecommerce-store-development, website-maintenance-optimization]
 image_alt: "Connect Claude to your CMS cover"
 ---
 An AI assistant that can only talk about your website is useful. One that can open the store, read the orders and draft the product page is more useful. The Model Context Protocol, or MCP, is the standard that makes this possible, and the main website platforms now support it. This guide shows how to connect Claude to each one.

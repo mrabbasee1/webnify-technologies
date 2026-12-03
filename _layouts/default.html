@@ -48,7 +48,7 @@
 {%- if lang == "hu" -%}{%- assign about_url = "/hu/about/" -%}{%- else -%}{%- assign about_url = "/about/" -%}{%- endif -%}
 {%- assign alt_en_url = alt_en | default: "/blog/" -%}{%- assign alt_hu_url = alt_hu | default: "/hu/blog/" -%}
 <link rel="stylesheet" href="/assets/css/chrome.css?v=10">
-<link rel="stylesheet" href="/assets/css/blog.css?v=28">
+<link rel="stylesheet" href="/assets/css/blog.css?v=29">
 {% include analytics.html %}
 </head>
 <body>
@@ -60,9 +60,10 @@
 {% unless page.hide_cta %}<section class="bcta"><div class="wrap"><div class="bcta-in">
   <h2>{{ t.cta_h }}</h2><p>{{ t.cta_p }}</p>
   <a class="btn btn-primary" href="{{ contact_url }}">{{ t.cta_b }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  <a class="bcta-alt" href="{% if lang == 'hu' %}/hu/free-audit/{% else %}/free-audit/{% endif %}">{{ t.cta_audit }}</a>
 </div></div></section>{% endunless %}
 {% include site-footer.html lang=lang home=home contact=contact_url services=services_url portfolio=portfolio_url about=about_url %}
-<script src="/assets/js/chrome.js?v=11" defer></script>
+<script src="/assets/js/chrome.js?v=12" defer></script>
 {% include consent.html lang=lang %}
 </body>
 </html>

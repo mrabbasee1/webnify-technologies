@@ -1,0 +1,17 @@
+# Blog category name (EN and HU) -> three service slugs shown under each post. A post can override with `services: [slug, slug]`.
+"E-Commerce": &ec [ecommerce-store-development, amazon-account-management, listing-store-optimization]
+"E-kereskedelem": *ec
+"Digital Marketing": &dm [ppc-campaigns, email-marketing, social-media-marketing]
+"Digitális marketing": *dm
+"Search Engine Optimization": &seo [seo, content-marketing, conversion-rate-optimization]
+"Keresőoptimalizálás": *seo
+"Graphic Design": &gd [brand-identity-design, social-media-ad-graphics, custom-marketing-materials]
+"Grafikai tervezés": *gd
+"Web Development": &wd [custom-website-development, website-maintenance-optimization, ecommerce-store-development]
+"Webfejlesztés": *wd
+"Automation": &au [follow-up-automation, appointment-booking, lead-capture-funnels]
+"Automatizálás": *au
+"Artificial Intelligence": &ai [ai-powered-website-design, follow-up-automation, custom-website-development]
+"Mesterséges intelligencia": *ai
+"Information Technology": &it [website-maintenance-optimization, custom-website-development, website-builder-integration]
+"Informatika": *it
