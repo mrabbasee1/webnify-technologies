@@ -1,4 +1,4 @@
-{%- assign wk_items = site.projects | sort: "order" -%}
+{%- assign wk_items = site.projects | where_exp: "p", "p.hide_home != true" | sort: "order" -%}
 {%- for wk_pass in (1..2) -%}
 {%- for p in wk_items -%}
 {%- if include.lang == "hu" -%}

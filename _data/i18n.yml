@@ -14,6 +14,10 @@ en:
   empty: New articles are on the way. Check back soon.
   no_match: No articles in this topic yet.
   read: Read Article
+  featured: Featured article
+  pg_prev: Previous page
+  pg_next: Next page
+  pg_nav: Blog pages
   min: min read
   by: By
   tags: Tags
@@ -41,6 +45,10 @@ hu:
   empty: Hamarosan új cikkekkel jelentkezünk.
   no_match: Ebben a témában még nincs cikk.
   read: Cikk elolvasása
+  featured: Kiemelt cikk
+  pg_prev: Előző oldal
+  pg_next: Következő oldal
+  pg_nav: Blogoldalak
   min: perc olvasás
   by: Szerző
   tags: Címkék

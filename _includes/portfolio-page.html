@@ -22,9 +22,9 @@
     {%- if L == "hu" -%}{%- assign p_desc = p.description_hu | default: p.description_en -%}{%- else -%}{%- assign p_desc = p.description_en -%}{%- endif -%}
     <article class="wc" data-plat="{{ pk | slugify }}">
       <div class="wc-bar"><span></span><span></span><span></span><i>{{ p.link | remove: "https://" | escape }}</i><em>{{ p_live }}</em></div>
-      <div class="wc-frame"><a class="wc-view" href="{{ p.link | escape }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" title="{{ p_hint }}">{% if p.image %}<img src="{{ p.image | escape }}" alt="{{ p.title | escape }}{{ p_alt }}" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" width="{{ p.img_w | default: 600 }}" height="{{ p.img_h | default: 1600 }}">{% endif %}</a><span class="wc-hint">{{ p_scroll }}</span></div>
+      <div class="wc-frame"><a class="wc-view" href="{{ p.link | escape }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" title="{{ p_hint }}">{% if p.image %}<img src="{{ p.image | escape }}" alt="{{ p.title | escape }}{{ p_alt }}" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" width="{{ p.img_w | default: 600 }}" height="{{ p.img_h | default: 1600 }}">{% endif %}</a><span class="wc-hint">{{ p_scroll }}</span>{% if p.link %}<a class="wc-go" href="{{ p.link | escape }}" target="_blank" rel="noopener" aria-label="{{ p_visit }}: {{ p.title | escape }}" title="{{ p_visit }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>{% endif %}</div>
       <div class="wc-body"><span class="wc-feat-l">{{ p_feat }}</span><div class="wc-head"><h2>{{ p.title | escape }}</h2><span class="chip">{{ p.platform | escape }}</span></div><p>{{ p_desc | escape }}</p>
-      {% if p.link %}<a class="pc-link" href="{{ p.link | escape }}" target="_blank" rel="noopener">{{ p_visit }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>{% endif %}</div>
+      </div>
     </article>
   {%- endfor -%}
   </div>

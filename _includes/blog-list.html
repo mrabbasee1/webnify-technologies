@@ -12,17 +12,38 @@
 {% if posts.size > 0 %}
   {% if cats.size > 0 %}<div class="bfilter" id="bfilter" role="group" aria-label="{{ t.blog }}"><button type="button" class="fchip active" data-f="">{{ t.all }} <span class="fchip-n">{{ posts.size }}</span></button>{% for c in cats %}{% assign cn = 0 %}{% for p in posts %}{% if p.categories contains c %}{% assign cn = cn | plus: 1 %}{% endif %}{% endfor %}<button type="button" class="fchip" data-f="{{ c | slugify }}">{{ c | escape }} <span class="fchip-n">{{ cn }}</span></button>{% endfor %}</div>{% endif %}
   <p class="bnote" id="bnote" hidden></p>
+  {%- assign f = posts.first -%}
+  <article class="bfeat" id="bfeat">
+    <a class="bfeat-img" href="{{ f.url }}" tabindex="-1" aria-hidden="true">{% if f.image %}<img src="{{ f.image | escape }}" alt="" fetchpriority="high" decoding="async" width="1280" height="720">{% endif %}<span class="bfeat-tag">{{ t.featured }}</span></a>
+    <div class="bfeat-body">
+      <div class="bfeat-meta">{% if f.categories and f.categories.size > 0 %}<span>{{ f.categories | first | escape }}</span>{% endif %}<time datetime="{{ f.date | date: '%Y-%m-%d' }}">{% if lang == "hu" %}{{ f.date | date: "%Y. %m. %d." }}{% else %}{{ f.date | date: "%B %-d, %Y" }}{% endif %}</time></div>
+      <h2><a href="{{ f.url }}">{{ f.title | escape }}</a></h2>
+      {% if f.description %}<p>{{ f.description | strip_html | escape }}</p>{% endif %}
+      <a class="bfeat-btn" href="{{ f.url }}" aria-label="{{ t.read }}: {{ f.title | escape }}">{{ t.read }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </article>
   <div class="pgrid" id="pgrid">
   {% for p in posts %}{% include post-card.html post=p lang=lang read=t.read %}{% endfor %}
   </div>
   <p class="bempty" id="bempty" hidden>{{ t.no_match }}</p>
+  <nav class="bpager" id="bpager" aria-label="{{ t.pg_nav }}" data-prev="{{ t.pg_prev }}" data-next="{{ t.pg_next }}" hidden></nav>
 <script>
-(function(){var g=document.getElementById('pgrid'),cards=[].slice.call(g.children),chips=[].slice.call(document.querySelectorAll('.fchip')),note=document.getElementById('bnote'),empty=document.getElementById('bempty');
-function apply(kind,val){var n=0;cards.forEach(function(c){var ok=!val||(c.getAttribute(kind==='tag'?'data-tags':'data-cats').indexOf('|'+val+'|')>-1);c.hidden=!ok;if(ok)n++});empty.hidden=n>0;
-chips.forEach(function(b){b.classList.toggle('active',kind!=='tag'&&b.getAttribute('data-f')===(val||''))});
-if(kind==='tag'&&val){note.hidden=false;note.textContent='#'+val}else{note.hidden=true}}
-chips.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-f');apply('category',v);try{history.replaceState(null,'',v?'?category='+encodeURIComponent(v):location.pathname)}catch(e){}})});
-var q=new URLSearchParams(location.search);if(q.get('tag'))apply('tag',q.get('tag'));else if(q.get('category'))apply('category',q.get('category'));})();
+(function(){var g=document.getElementById('pgrid'),cards=[].slice.call(g.children),chips=[].slice.call(document.querySelectorAll('.fchip')),note=document.getElementById('bnote'),empty=document.getElementById('bempty'),feat=document.getElementById('bfeat'),pager=document.getElementById('bpager'),PER=9,st={kind:'category',val:'',page:1};
+var AR='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+function url(){var p=[];if(st.val)p.push((st.kind==='tag'?'tag=':'category=')+encodeURIComponent(st.val));if(st.page>1)p.push('page='+st.page);try{history.replaceState(null,'',p.length?'?'+p.join('&'):location.pathname)}catch(e){}}
+function btn(label,page,o){var b=document.createElement('button');b.type='button';b.className='bpg'+(o&&o.cur?' cur':'')+(o&&o.arrow?' bpg-a'+(o.arrow==='prev'?' bpg-p':''):'');if(o&&o.arrow){b.innerHTML=AR;b.setAttribute('aria-label',label)}else{b.textContent=label}if(o&&o.cur)b.setAttribute('aria-current','page');if(o&&o.dis)b.disabled=true;b.addEventListener('click',function(){st.page=page;render();url();var y=(st.page===1&&!st.val?feat:g).getBoundingClientRect().top+window.pageYOffset-110;window.scrollTo({top:y,behavior:'smooth'})});return b}
+function render(){var plain=!st.val,list=cards.filter(function(c,i){if(plain)return i>0;return c.getAttribute(st.kind==='tag'?'data-tags':'data-cats').indexOf('|'+st.val+'|')>-1});
+var pages=Math.max(1,Math.ceil(list.length/PER));if(st.page>pages)st.page=pages;if(st.page<1)st.page=1;
+cards.forEach(function(c){c.hidden=true});list.slice((st.page-1)*PER,st.page*PER).forEach(function(c){c.hidden=false});
+feat.hidden=!(plain&&st.page===1);empty.hidden=list.length>0||plain;
+chips.forEach(function(b){b.classList.toggle('active',st.kind!=='tag'&&b.getAttribute('data-f')===(st.val||''))});
+if(st.kind==='tag'&&st.val){note.hidden=false;note.textContent='#'+st.val}else{note.hidden=true}
+pager.innerHTML='';pager.hidden=pages<2;if(pages<2)return;
+pager.appendChild(btn(pager.getAttribute('data-prev'),st.page-1,{arrow:'prev',dis:st.page===1}));
+for(var i=1;i<=pages;i++){if(pages>7&&i>1&&i<pages&&Math.abs(i-st.page)>1){if(i===2||i===pages-1){var d=document.createElement('span');d.className='bpg-d';d.textContent='…';pager.appendChild(d)}continue}pager.appendChild(btn(String(i),i,{cur:i===st.page}))}
+pager.appendChild(btn(pager.getAttribute('data-next'),st.page+1,{arrow:'next',dis:st.page===pages}))}
+chips.forEach(function(b){b.addEventListener('click',function(){st.kind='category';st.val=b.getAttribute('data-f')||'';st.page=1;render();url()})});
+var q=new URLSearchParams(location.search);if(q.get('tag')){st.kind='tag';st.val=q.get('tag')}else if(q.get('category')){st.val=q.get('category')}st.page=parseInt(q.get('page'),10)||1;render();})();
 </script>
 {% else %}
   <p class="bempty">{{ t.empty }}</p>
