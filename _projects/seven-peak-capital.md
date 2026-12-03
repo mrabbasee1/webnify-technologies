@@ -1,6 +1,6 @@
 ---
 title: "Seven Peak Capital"
-platform: "Custom"
+platform: "WordPress"
 link: "https://sevenpeakcapital.com"
 image: /assets/img/work-seven-peak-capital.webp
 img_w: 600

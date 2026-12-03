@@ -1,6 +1,6 @@
 ---
 title: "MH Energiestrukturen"
-platform: "Custom"
+platform: "WordPress"
 link: "https://mh-gmbh.at"
 image: /assets/img/work-mh-gmbh.webp
 img_w: 600
